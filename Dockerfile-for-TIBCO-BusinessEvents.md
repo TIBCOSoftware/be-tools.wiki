@@ -6,23 +6,17 @@ The Dockerfiles for different platforms and components provided with TIBCO Busin
 
 |Files Location|Dockerfile|Platform|Used for Creating the Docker Image of|Associated Script File|
 |--------------|----------|--------|-------------------------------------|----------------------|
-|BE\_HOME/cloud/docker/bin \(*For the Docker image based on software installers*\)
-
-|Dockerfile|Ubuntu|TIBCO BusinessEvents application|build\_app\_image.sh|
-|Dockerfile.rhel|Red Hat Enterprise Linux|TIBCO BusinessEvents application|build\_app\_image.sh|
-|Dockerfile.win|Microsoft Windows|TIBCO BusinessEvents application|build\_app\_image.bat|
-|Dockerfile-rms|Ubuntu|Rule Management Server \(RMS\)|build\_rms\_image.sh|
-|Dockerfile-rms.win|Microsoft Windows|Rule Management Server \(RMS\)|build\_rms\_image.bat|
-|Dockerfile-teagent|Ubuntu **Note:** The same Dockerfile is used on both Linux and Windows platforms, and creates a Linux container.
-
-|TIBCO BusinessEvents Enterprise Administrator Agent|build\_teagent\_image.sh build\_teagent\_image.bat|
-|BE\_HOME/cloud/docker/frominstall \(*For the Docker image based on the existing TIBCO BusinessEvents installation*\)
-
-|Dockerfile\_fromtar|Ubuntu|TIBCO BusinessEvents application|build\_app\_image.sh|
-|Dockerfile\_fromtar.win|Microsoft Windows|TIBCO BusinessEvents application|build\_app\_image.bat|
-|Dockerfile-rms\_fromtar|Ubuntu|Rule Management Server \(RMS\)|build\_rms\_image.sh|
-|Dockerfile-rms\_fromtar.win|Microsoft Windows|Rule Management Server \(RMS\)|build\_rms\_image.bat|
-|Dockerfile-teagent\_fromtar|Ubuntu|TIBCO BusinessEvents Enterprise Administrator Agent|build\_teagent\_image.sh|
+|BE\_HOME/cloud/docker/bin \(*For the Docker image based on software installers*\)|Dockerfile|Ubuntu|TIBCO BusinessEvents application|build\_app\_image.sh|
+||Dockerfile.rhel|Red Hat Enterprise Linux|TIBCO BusinessEvents application|build\_app\_image.sh|
+||Dockerfile.win|Microsoft Windows|TIBCO BusinessEvents application|build\_app\_image.bat|
+||Dockerfile-rms|Ubuntu|Rule Management Server \(RMS\)|build\_rms\_image.sh|
+||Dockerfile-rms.win|Microsoft Windows|Rule Management Server \(RMS\)|build\_rms\_image.bat|
+||Dockerfile-teagent|Ubuntu **Note:** The same Dockerfile is used on both Linux and Windows platforms, and creates a Linux container.|TIBCO BusinessEvents Enterprise Administrator Agent|build\_teagent\_image.sh build\_teagent\_image.bat|
+|BE\_HOME/cloud/docker/frominstall \(*For the Docker image based on the existing TIBCO BusinessEvents installation*\)|Dockerfile\_fromtar|Ubuntu|TIBCO BusinessEvents application|build\_app\_image.sh|
+||Dockerfile\_fromtar.win|Microsoft Windows|TIBCO BusinessEvents application|build\_app\_image.bat|
+||Dockerfile-rms\_fromtar|Ubuntu|Rule Management Server \(RMS\)|build\_rms\_image.sh|
+||Dockerfile-rms\_fromtar.win|Microsoft Windows|Rule Management Server \(RMS\)|build\_rms\_image.bat|
+||Dockerfile-teagent\_fromtar|Ubuntu|TIBCO BusinessEvents Enterprise Administrator Agent|build\_teagent\_image.sh|
 
 **Note:** When building the Red Hat Enterprise Linux based Docker image, update the dockerfile \(`Dockerfile.rhel`\) with your subscribed Red Hat Docker image before running the Docker build script. In the Dockerfile, replace the `<RHEL_IMAGE>` placeholder with the Red Hat Enterprise Linux Docker image name.
 
@@ -69,16 +63,10 @@ Using data volumes, you can persist the data across Docker runs. For example, in
 
 |Volumes|Dockerfiles|Description|
 |-------|-----------|-----------|
-|/mnt/tibco/be/logs|`Dockerfile` `Dockerfile-rms`
-
-|Directory where log files are stored.|
-|/mnt/tibco/be/data-store|`Dockerfile` `Dockerfile-rms`
-
-|Directory where shared nothing data is stored.|
+|/mnt/tibco/be/logs|`Dockerfile` `Dockerfile-rms`|Directory where log files are stored.|
+|/mnt/tibco/be/data-store|`Dockerfile` `Dockerfile-rms`|Directory where shared nothing data is stored.|
 |`/opt/tibco/be/${BE_SHORT_VERSION}/rms/config/security`|`Dockerfile-rms`|Directory which holds the RMS application’s ACL \(permission configuration\) and user.pwd files.|
-|`/opt/tibco/be/${BE_SHORT_VERSION}/examples/standard/WebStudio`
-
-|`Dockerfile-rms`|The repository directory for BusinessEvents WebStudio where all projects are stored.|
+|`/opt/tibco/be/${BE_SHORT_VERSION}/examples/standard/WebStudio`|`Dockerfile-rms`|The repository directory for BusinessEvents WebStudio where all projects are stored.|
 |`/opt/tibco/be/${BE_SHORT_VERSION}/rms/config/notify`|`Dockerfile-rms`|Directory where email notification configuration files are stored.|
 |`/opt/tibco/be/${BE_SHORT_VERSION}/rms/shared`|`Dockerfile-rms`|Directory where RMS applications exported files are stored.|
 |`/opt/tibco/be/${BE_SHORT_VERSION}/rms/locale`|`Dockerfile-rms`|Directory where the user locale configuration is stored.|
@@ -106,5 +94,5 @@ By default the following ports are exposed by the TIBCO BusinessEvents Dockerfil
 
 These ports can be mapped during Docker run.
 
-**Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents.md)
+**Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents)
 
