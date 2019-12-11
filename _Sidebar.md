@@ -3,5 +3,6 @@
 * [Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents)
   * [Dockerfile for TIBCO BusinessEvents](Dockerfile%20for%20TIBCO%20BusinessEvents)
   * [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing%20TIBCO%20BusinessEvents%20Application%20in%20Docker)
-     - [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image)
-     - [Running a TIBCO BusinessEvents Application in Docker](Running%20TIBCO%20BusinessEvents%20Application%20in%20Docker)
+    * [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image)
+    * [Running a TIBCO BusinessEvents Application in Docker](Running%20TIBCO%20BusinessEvents%20Application%20in%20Docker)
+  * [Docker Run Command Reference](Docker%20Run%20Command%20Reference)
