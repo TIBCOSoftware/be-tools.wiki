@@ -1,5 +1,3 @@
-# Dockerfile for TIBCO BusinessEvents
-
 TIBCO BusinessEvents provides the Dockerfiles for creating Docker image of the TIBCO BusinessEvents application and components.
 
 The Dockerfiles for different platforms and components provided with TIBCO BusinessEvents to build Docker image by using either software installers or by using the existing TIBCO BusinessEvents installation. The following table lists Dockerfiles provided with the TIBCO BusinessEvents installation, along with the list of the script files that are using the Dockerfile and type of the container:
