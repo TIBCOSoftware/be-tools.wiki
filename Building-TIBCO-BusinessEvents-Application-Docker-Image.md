@@ -52,20 +52,12 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin)
 |`-l/--installers-location` \(*For the Docker image based on software installers*\)|Required|The location where installers for TIBCO BusinessEvents, TIBCO ActiveSpaces \(optional\), and TIBCO BusinessEvents add-ons \(optional\) are stored. This option is available for scripts that are run from BE\_HOME/cloud/docker/bin.|
 |`-l/--be-home` \(*For the Docker image based on the existing TIBCO BusinessEvents installation*\)|Optional|Specify TIBCO BusinessEvents installation \(BE\_HOME\) location. This is optional if the script runs from its default location \(BE\_HOME/cloud/docker/frominstall\).|
 |`-a/-app-location`|Required|The location where the application CDD file, enterprise archive \(EAR\) file, and external JAR files are stored.|
-|`-r/-repo`|Required|Name that you want to assign to application Docker image. Optionally, you can provide the version number for the Docker image. Use the following naming convention for the application Docker image:
-
-```
-<image-name\>:\[version-number\]
-```
-
-For example, `fdc:1.0`.|
+|`-r/-repo`|Required|Name that you want to assign to application Docker image. Optionally, you can provide the version number for the Docker image. Use the following naming convention for the application Docker image:```<image-name>:[version-number]```. For example, `fdc:1.0`.|
 |`--gv-providers`|Optional|Provide names of the global variable providers as a comma-separated list. The values are: -   `consul` - Use Consul as the key-value provider. This downloads the Consul CLI into the application Docker image.|
-|`-d/--dockerfile`|Optional|The custom Dockerfile used for generating image. You can use your own Dockerfile or you can edit and use the Dockerfile provided with the TIBCO BusinessEvents installation. If you have placed the Dockerfile at a location other than the default location, provide the path of the Dockerfile.
-
- If not specified, the script uses the default bundled Dockerfile. For the list of default Dockerfiles associated with the scripts that are provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile%20for%20TIBCO%20BusinessEvents).|
+|`-d/--dockerfile`|Optional|The custom Dockerfile used for generating image. You can use your own Dockerfile or you can edit and use the Dockerfile provided with the TIBCO BusinessEvents installation. If you have placed the Dockerfile at a location other than the default location, provide the path of the Dockerfile. If not specified, the script uses the default bundled Dockerfile. For the list of default Dockerfiles associated with the scripts that are provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile%20for%20TIBCO%20BusinessEvents).|
 |`-h/--help`|Optional|Displays help for the script file.|
 
 [Running a TIBCO BusinessEvents Application in Docker](Running%20TIBCO%20BusinessEvents%20Application%20in%20Docker)
 
-**Parent topic:**[Containerizing TIBCO BusinessEvents Application in Docker](Containerizing%20TIBCO%20BusinessEvents%20Application%20in%20Docker)
+**Parent topic:** [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing%20TIBCO%20BusinessEvents%20Application%20in%20Docker)
 
