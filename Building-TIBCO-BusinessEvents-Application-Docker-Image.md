@@ -7,7 +7,7 @@ For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfil
 **Note:** When building the Red Hat Enterprise Linux based Docker image, update the dockerfile \(`Dockerfile.rhel`\) with your subscribed Red Hat Docker image before running the Docker build script. In the Dockerfile, replace the `<RHEL_IMAGE>` placeholder with the Red Hat Enterprise Linux Docker image name.
 
 ### Prerequisites
-See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin)
+See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#preparing-for-tibco-businessevents-containerization)
 
 ### Procedure
 
