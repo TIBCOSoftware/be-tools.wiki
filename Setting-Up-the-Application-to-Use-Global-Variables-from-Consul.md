@@ -3,21 +3,21 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
 -   The Consul server that is to be used as key-value store for the application global variables must already be setup. For instructions on installation and setup, see the [Consul documentation](https://www.consul.io/docs/index.html).
 -   \(Optional\) For a secured \(HTTPS\) Consul server, ensure that you have access to the CA and CLI certificates.
 
-**Procedure**
+### Procedure
 1. Connect to the Consul server that you have already setup from your web browser. Set up your application global variables in the Consul server as key-value pairs.
 
    Syntax for keys in Consul is
 
    ```
-   <AppName\>/<ProfileName\>/<GV-Key\> = <GV-Value\>
+   _<AppName\>/<ProfileName\>/<GV-Key\> = <GV-Value\>_
    ```
 
    Where,
 
-   -   <AppName\> is a name for the TIBCO BusinessEvents application of your choosing, for example, FraudDetection.
-   -   <ProfileName\> is the name for the profile in the application, for example, prod, default, and so on.
-   -   <GV-Key\> is the name of the global variable as defined in your TIBCO BusinessEvents application. In case of global variables within a global variable group, use the usual format of separating them with a forward slash, for example, RMS/port.
-   -   <GV-Value\> is the value to set for the global variable.
+   -   _<AppName\>_ is a name for the TIBCO BusinessEvents application of your choosing, for example, FraudDetection.
+   -   _<ProfileName\>_ is the name for the profile in the application, for example, prod, default, and so on.
+   -   _<GV-Key\>_ is the name of the global variable as defined in your TIBCO BusinessEvents application. In case of global variables within a global variable group, use the usual format of separating them with a forward slash, for example, RMS/port.
+   -   _<GV-Value\>_ is the value to set for the global variable.
 
 2. \(Optional\) For the secured Consul server, copy the CA and CLI certificates in the same folder as application EAR and CDD files.
 
@@ -38,7 +38,7 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
    Command syntax:
 
    ```
-   docker run -e CONSUL_SERVER_URL=<consul-server-url\> -e APP_CONFIG_PROFILE=<profile-name\> -e BE_APP_NAME=<app-name\>  -e CONSUL_CACERT=<CA\_certificate\_path\> -e CONSUL_CLIENT_CERT=<CLI-certificate-path\> -e CONSUL_CLIENT_KEY=<CLI-certificate-keystore-file-path\><APPLICATION\_IMAGE\_NAME\>:<IMAGE\_VERSION\>
+   docker run -e CONSUL_SERVER_URL=_<consul-server-url\>_ -e APP_CONFIG_PROFILE=_<profile-name\>_ -e BE_APP_NAME=_<app-name\>_  -e CONSUL_CACERT=_<CA\_certificate\_path\>_ -e CONSUL_CLIENT_CERT=_<CLI-certificate-path\>_ -e CONSUL_CLIENT_KEY=_<CLI-certificate-keystore-file-path\><APPLICATION\_IMAGE\_NAME\>:<IMAGE\_VERSION\>_
    ```
 
    **Note:** The `CONSUL_CACERT`, `CONSUL_CLIENT_CERT`, and `CONSUL_CLIENT_KEY` environment variables are only required for the secured Consul server.
@@ -51,7 +51,7 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
 
    For more details about the Consul server environment variables and other options available with the docker run command, see [Docker Run Command Reference](Docker%20Run%20Command%20Reference).
 
-
+### Result
 The global variables from the Consul server are now available in the application with the updated value.
 
-**Parent topic:**[Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents)
+**Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents)
