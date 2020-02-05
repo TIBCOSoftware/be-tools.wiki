@@ -22,9 +22,9 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin#p
 
 
 **Child Topics:**
--   **[Building RMS Docker Image](Building%20RMS%20Docker%20Image.md)**  
+-   **[Building RMS Docker Image](Building%20RMS%20Docker%20Image)**  
     TIBCO BusinessEvents provides a script file to build the RMS Docker image by using bundled Dockerfiles.
--   **[Running RMS in Docker](Running%20RMS%20in%20Docker.md)**  
+-   **[Running RMS in Docker](Running%20RMS%20in%20Docker)**  
      By using the TIBCO BusinessEvents application Docker image, you can run the TIBCO BusinessEvents application in Docker.
 
 **Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents)
