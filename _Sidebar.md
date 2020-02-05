@@ -5,4 +5,5 @@
   * [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing%20TIBCO%20BusinessEvents%20Application%20in%20Docker)
     * [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image)
     * [Running a TIBCO BusinessEvents Application in Docker](Running%20TIBCO%20BusinessEvents%20Application%20in%20Docker)
+  * [Setting Up the Application to Use Global Variables from Consul](Setting Up the Application to Use Global Variables from Consul) 
   * [Docker Run Command Reference](Docker%20Run%20Command%20Reference)
