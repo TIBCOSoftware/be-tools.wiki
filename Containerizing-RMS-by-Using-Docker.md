@@ -11,7 +11,7 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin#p
 2. \(*Linux containers only*\) Create a network bridge for internal communication among Docker images by using the following command.
 
    ```
-   docker network create <BRIDGE\_NAME\>
+   docker network create <BRIDGE_NAME>
    ```
 
    For details about the command, see [Docker Documentation](https://docs.docker.com/v17.12/engine/reference/commandline/network_create/).
