@@ -6,4 +6,7 @@
     * [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image)
     * [Running a TIBCO BusinessEvents Application in Docker](Running%20TIBCO%20BusinessEvents%20Application%20in%20Docker)
   * [Setting Up the Application to Use Global Variables from Consul](Setting%20Up%20the%20Application%20to%20Use%20Global%20Variables%20from%20Consul)
+  * [Containerizing RMS by Using Docker](Containerizing-RMS-by-Using-Docker)
+    * [Building RMS Docker Image](Building-RMS-Docker-Image)
+    * [Running RMS in Docker](Running%20RMS%20in%20Docker)
   * [Docker Run Command Reference](Docker%20Run%20Command%20Reference)
