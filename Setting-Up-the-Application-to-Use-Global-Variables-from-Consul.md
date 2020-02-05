@@ -9,14 +9,14 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
    Syntax for keys in Consul is
 
    ```
-   _<AppName\>/<ProfileName\>/<GV-Key\> = <GV-Value\>_
+   <AppName\>/<ProfileName\>/<GV-Key\> = <GV-Value\>
    ```
 
    Where,
 
    -   _<AppName\>_ is a name for the TIBCO BusinessEvents application of your choosing, for example, FraudDetection.
    -   _<ProfileName\>_ is the name for the profile in the application, for example, prod, default, and so on.
-   -   _<GV-Key\>_ is the name of the global variable as defined in your TIBCO BusinessEvents application. In case of global variables within a global variable group, use the usual format of separating them with a forward slash, for example, RMS/port.
+   -   _<GV-Key\>_ is the name of the global variable as defined in your TIBCO BusinessEvents application. In the case of global variables within a global variable group, use the usual format of separating them with a forward slash, for example, RMS/port.
    -   _<GV-Value\>_ is the value to set for the global variable.
 
 2. \(Optional\) For the secured Consul server, copy the CA and CLI certificates in the same folder as application EAR and CDD files.
@@ -38,7 +38,7 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
    Command syntax:
 
    ```
-   docker run -e CONSUL_SERVER_URL=_<consul-server-url\>_ -e APP_CONFIG_PROFILE=_<profile-name\>_ -e BE_APP_NAME=_<app-name\>_  -e CONSUL_CACERT=_<CA\_certificate\_path\>_ -e CONSUL_CLIENT_CERT=_<CLI-certificate-path\>_ -e CONSUL_CLIENT_KEY=_<CLI-certificate-keystore-file-path\><APPLICATION\_IMAGE\_NAME\>:<IMAGE\_VERSION\>_
+   docker run -e CONSUL_SERVER_URL=<consul-server-url\> -e APP_CONFIG_PROFILE=<profile-name\> -e BE_APP_NAME=<app-name\>  -e CONSUL_CACERT=<CA\_certificate\_path\> -e CONSUL_CLIENT_CERT=<CLI-certificate-path\> -e CONSUL_CLIENT_KEY=<CLI-certificate-keystore-file-path\><APPLICATION\_IMAGE\_NAME\>:<IMAGE\_VERSION\>
    ```
 
    **Note:** The `CONSUL_CACERT`, `CONSUL_CLIENT_CERT`, and `CONSUL_CLIENT_KEY` environment variables are only required for the secured Consul server.
