@@ -1,7 +1,7 @@
 The rule management server \(RMS\) is an integral part of BusinessEvents for using TIBCO BusinessEvents WebStudio and Decision Manager. To run TIBCO BusinessEvents WebStudio in a container, you must containerize RMS.
-### Prerequisite
-To run RMS in a container, you must build its Docker image and run it with Docker like a TIBCO BusinessEvents application.
 
+To run RMS in a container, you must build its Docker image and run it with Docker like a TIBCO BusinessEvents application.
+### Prerequisite
 See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin#preparing-for-tibco-businessevents-containerization)
 ### Procedure
 1. Build the RMS Docker image using the script provided by TIBCO BusinessEvents.
