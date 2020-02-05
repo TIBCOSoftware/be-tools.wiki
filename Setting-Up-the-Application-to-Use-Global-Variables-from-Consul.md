@@ -1,5 +1,5 @@
 Your TIBCO BusinessEvents application deployed on a cloud platform can use global variables from the key-value store in Consul.
-
+### Prerequisites
 -   The Consul server that is to be used as key-value store for the application global variables must already be setup. For instructions on installation and setup, see the [Consul documentation](https://www.consul.io/docs/index.html).
 -   \(Optional\) For a secured \(HTTPS\) Consul server, ensure that you have access to the CA and CLI certificates.
 
