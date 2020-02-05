@@ -9,7 +9,7 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
    Syntax for keys in Consul is
 
    ```
-   <AppName\>/<ProfileName\>/<GV-Key\> = <GV-Value\>
+   <AppName>/<ProfileName>/<GV-Key> = <GV-Value>
    ```
 
    Where,
@@ -38,7 +38,7 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
    Command syntax:
 
    ```
-   docker run -e CONSUL_SERVER_URL=<consul-server-url\> -e APP_CONFIG_PROFILE=<profile-name\> -e BE_APP_NAME=<app-name\>  -e CONSUL_CACERT=<CA\_certificate\_path\> -e CONSUL_CLIENT_CERT=<CLI-certificate-path\> -e CONSUL_CLIENT_KEY=<CLI-certificate-keystore-file-path\><APPLICATION\_IMAGE\_NAME\>:<IMAGE\_VERSION\>
+   docker run -e CONSUL_SERVER_URL=<consul-server-url> -e APP_CONFIG_PROFILE=<profile-name> -e BE_APP_NAME=<app-name>  -e CONSUL_CACERT=<CA_certificate_path> -e CONSUL_CLIENT_CERT=<CLI-certificate-path> -e CONSUL_CLIENT_KEY=<CLI-certificate-keystore-file-path><APPLICATION_IMAGE_NAME>:<IMAGE_VERSION>
    ```
 
    **Note:** The `CONSUL_CACERT`, `CONSUL_CLIENT_CERT`, and `CONSUL_CLIENT_KEY` environment variables are only required for the secured Consul server.
