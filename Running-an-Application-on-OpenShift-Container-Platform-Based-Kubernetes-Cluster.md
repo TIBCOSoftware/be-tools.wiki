@@ -25,5 +25,6 @@ As OpenShift Container Platform is built on top of Kubernetes cluster, you do no
 
 **Related topics:**  
 [Monitoring TIBCO BusinessEvents Applications on OpenShift Container Platform](Monitoring%20TIBCO%20BusinessEvents%20Applications%20on%20OpenShift%20Container%20Platform)
+
 [Running the RMS on OpenShift Container Platform](Running%20the%20RMS%20on%20OpenShift%20Container%20Platform)
 
