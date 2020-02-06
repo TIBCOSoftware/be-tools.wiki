@@ -23,7 +23,7 @@ Check Amazon Relational Database Service \(RDS\) prerequisites at [http://docs.a
 
 6. Create BusinessEvents application docker image locally on any machine and push it to the Docker registry.
 
-   See [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing%20TIBCO%20BusinessEvents%20Application%20in%20Docker.md) for more details on how to do it.
+   See [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing%20TIBCO%20BusinessEvents%20Application%20in%20Docker) for more details on how to do it.
 
 7. Pull this BusinessEvents application docker image on all Amazon EC2 instances.
 
