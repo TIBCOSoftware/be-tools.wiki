@@ -16,7 +16,7 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
    **Syntax**:
 
    ```
-   oc create -f <kubernetes\_object.yaml\>
+   oc create -f <kubernetes_object.yaml>
    ```
 
    For example, create the Kubernetes objects by using the sample YAML files mentioned in Step 1.
@@ -38,7 +38,7 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
    **Syntax**:
 
    ```
-   oc logs <pod\>
+   oc logs <pod>
    ```
 
    For example, use the `oc get` command to get the list of pods and then use the `oc logs` command to view logs of `bediscoverynode`.
@@ -54,7 +54,7 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
    **Syntax**:
 
    ```
-   oc get services <external\_service\_name\>
+   oc get services <external_service_name>
    ```
 
    For example,
