@@ -65,7 +65,7 @@ To monitor TIBCO BusinessEvents applications running on OpenShift Container Plat
    oc logs beteagentdeploymemt-86d75d5fbc-z9gqt
    ```
 
-
+### What to do Next
 Launch TIBCO Enterprise Administrator in a web browser by using the external IP and port obtained from the TIBCO Enterprise Administrator external service.
 
 For more details about the functioning of TIBCO BusinessEvents Enterprise Administrator Agent, see *TIBCO BusinessEvents Administration*..
