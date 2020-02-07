@@ -96,15 +96,15 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
    ```
    oc get services befdservice
    ```
-
+### What to do Next
 
 Test the application by using the external IP obtained. For example, if you have deployed the FraudDetectionStore example application with shared all persistence, you can use the provided sample readme.html file at `BE_HOME\cloud\kubernetes\OpenShift\cache` to test the application. Provide the external IP obtained to the readme.html file and follow the instructions in it to run the application.
 
-However, if you have deployed any other sample application then update its readme.html file to test the application. Update the server address in application `readme.html` file from `localhost` to the external IP obtained. Now, follow the instructions in the readme.html file for testing the application.
+However, if you have deployed any other sample application then update its readme.html file to test the application. Update the server address in the application `readme.html` file from `localhost` to the external IP obtained. Now, follow the instructions in the readme.html file for testing the application.
 
 **Parent topic:** [Running an Application on OpenShift Based Kubernetes Cluster](Running%20an%20Application%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes%20Cluster)
 
-**Previous topic: ** [Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry)
+**Previous topic:** [Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry)
 
 **Related topics:**  
 
