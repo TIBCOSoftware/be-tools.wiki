@@ -4,17 +4,17 @@ The Dockerfiles for different platforms and components provided with TIBCO Busin
 
 |Files Location|Dockerfile|Platform|Used for Creating the Docker Image of|Associated Script File|
 |--------------|----------|--------|-------------------------------------|----------------------|
-|BE\_HOME/cloud/docker/bin \(*For the Docker image based on software installers*\)|Dockerfile|Ubuntu|TIBCO BusinessEvents application|build\_app\_image.sh|
-||Dockerfile.rhel|Red Hat Enterprise Linux|TIBCO BusinessEvents application|build\_app\_image.sh|
-||Dockerfile.win|Microsoft Windows|TIBCO BusinessEvents application|build\_app\_image.bat|
-||Dockerfile-rms|Ubuntu|Rule Management Server \(RMS\)|build\_rms\_image.sh|
-||Dockerfile-rms.win|Microsoft Windows|Rule Management Server \(RMS\)|build\_rms\_image.bat|
-||Dockerfile-teagent|Ubuntu **Note:** The same Dockerfile is used on both Linux and Windows platforms, and creates a Linux container.|TIBCO BusinessEvents Enterprise Administrator Agent|build\_teagent\_image.sh build\_teagent\_image.bat|
-|BE\_HOME/cloud/docker/frominstall \(*For the Docker image based on the existing TIBCO BusinessEvents installation*\)|Dockerfile\_fromtar|Ubuntu|TIBCO BusinessEvents application|build\_app\_image.sh|
-||Dockerfile\_fromtar.win|Microsoft Windows|TIBCO BusinessEvents application|build\_app\_image.bat|
-||Dockerfile-rms\_fromtar|Ubuntu|Rule Management Server \(RMS\)|build\_rms\_image.sh|
-||Dockerfile-rms\_fromtar.win|Microsoft Windows|Rule Management Server \(RMS\)|build\_rms\_image.bat|
-||Dockerfile-teagent\_fromtar|Ubuntu|TIBCO BusinessEvents Enterprise Administrator Agent|build\_teagent\_image.sh|
+|BE_HOME/cloud/docker/bin \(*For the Docker image based on software installers*\)|Dockerfile|Ubuntu|TIBCO BusinessEvents application|build_app_image.sh|
+||Dockerfile.rhel|Red Hat Enterprise Linux|TIBCO BusinessEvents application|build_app_image.sh|
+||Dockerfile.win|Microsoft Windows|TIBCO BusinessEvents application|build_app_image.bat|
+||Dockerfile-rms|Ubuntu|Rule Management Server \(RMS\)|build_rms_image.sh|
+||Dockerfile-rms.win|Microsoft Windows|Rule Management Server \(RMS\)|build_rms_image.bat|
+||Dockerfile-teagent|Ubuntu **Note:** The same Dockerfile is used on both Linux and Windows platforms, and creates a Linux container.|TIBCO BusinessEvents Enterprise Administrator Agent|build_teagent_image.sh build_teagent_image.bat|
+|BE_HOME/cloud/docker/frominstall \(*For the Docker image based on the existing TIBCO BusinessEvents installation*\)|Dockerfile_fromtar|Ubuntu|TIBCO BusinessEvents application|build_app_image.sh|
+||Dockerfile_fromtar.win|Microsoft Windows|TIBCO BusinessEvents application|build_app_image.bat|
+||Dockerfile-rms_fromtar|Ubuntu|Rule Management Server \(RMS\)|build_rms_image.sh|
+||Dockerfile-rms_fromtar.win|Microsoft Windows|Rule Management Server \(RMS\)|build_rms_image.bat|
+||Dockerfile-teagent_fromtar|Ubuntu|TIBCO BusinessEvents Enterprise Administrator Agent|build_teagent_image.sh|
 
 **Note:** When building the Red Hat Enterprise Linux based Docker image, update the dockerfile \(`Dockerfile.rhel`\) with your subscribed Red Hat Docker image before running the Docker build script. In the Dockerfile, replace the `<RHEL_IMAGE>` placeholder with the Red Hat Enterprise Linux Docker image name.
 
@@ -71,7 +71,7 @@ Using data volumes, you can persist the data across Docker runs. For example, in
 |`/mnt/tibco/be/`|`Dockerfile-teagent`|Directory where TIBCO BusinessEvents is stored.|
 |`/opt/tibco/be/${BE_SHORT_VERSION}/teagent/logs/`|`Dockerfile-teagent`|Directory where TIBCO BusinessEvents Enterprise Administrator Agent logs are stored.|
 
-Here, BE\_SHORT\_VERSION stands for the TIBCO BusinessEvents software version in the short form. For example, for TIBCO BusinessEvents version 5.6.1, the BE\_SHORT\_VERSION is 5.6.
+Here, BE_SHORT_VERSION stands for the TIBCO BusinessEvents software version in the short form. For example, for TIBCO BusinessEvents version 5.6.1, the BE_SHORT_VERSION is 5.6.
 
 ## Ports \(`EXPOSE`\)
 

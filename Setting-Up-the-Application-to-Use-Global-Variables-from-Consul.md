@@ -14,10 +14,10 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
 
    Where,
 
-   -   _<AppName\>_ is a name for the TIBCO BusinessEvents application of your choosing, for example, FraudDetection.
-   -   _<ProfileName\>_ is the name for the profile in the application, for example, prod, default, and so on.
-   -   _<GV-Key\>_ is the name of the global variable as defined in your TIBCO BusinessEvents application. In the case of global variables within a global variable group, use the usual format of separating them with a forward slash, for example, RMS/port.
-   -   _<GV-Value\>_ is the value to set for the global variable.
+   -   _<AppName>_ is a name for the TIBCO BusinessEvents application of your choosing, for example, FraudDetection.
+   -   _<ProfileName>_ is the name for the profile in the application, for example, prod, default, and so on.
+   -   _<GV-Key>_ is the name of the global variable as defined in your TIBCO BusinessEvents application. In the case of global variables within a global variable group, use the usual format of separating them with a forward slash, for example, RMS/port.
+   -   _<GV-Value>_ is the value to set for the global variable.
 
 2. \(Optional\) For the secured Consul server, copy the CA and CLI certificates in the same folder as application EAR and CDD files.
 

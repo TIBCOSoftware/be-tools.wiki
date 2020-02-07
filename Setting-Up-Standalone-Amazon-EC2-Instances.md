@@ -11,7 +11,7 @@ For BusinessEvents multihost clustering, you must create Amazon Elastic Cloud Co
    | 1        | SSH             | TCP      | 22                                         | Anywhere |
    | 2        | Custom TCP Rule | TCP      | 6783                                       | Anywhere |
    | 3        | Custom UDP Rule | UDP      | 6783                                       | Anywhere |
-   | 4        | Custom TCP Rule | TCP      | <HTTP Port as per BusinessEvents project\> | Anywhere |
+   | 4        | Custom TCP Rule | TCP      | <HTTP Port as per BusinessEvents project> | Anywhere |
 
    **Note:** Port TCP/UDP 6783 is required for weave networking. You can configure source according to your requirement.
 
@@ -68,7 +68,7 @@ For BusinessEvents multihost clustering, you must create Amazon Elastic Cloud Co
     On Instance 2,
 
     ```
-    > weave launch <HostName/Private IP address of Instance 1\>
+    > weave launch <HostName/Private IP address of Instance 1>
     ```
 
 12. Run the following command and check status of the peers connection.

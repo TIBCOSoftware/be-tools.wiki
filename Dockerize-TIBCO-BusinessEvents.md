@@ -12,7 +12,7 @@ TIBCO BusinessEvents provides the following scripts for building images of TIBCO
 -   `build_rms_image` - Script to build the Docker image for RMS.
 -   `build_teagent_image` - Script to build the Docker image for TIBCO BusinessEvents Enterprise Administrator Agent.
 
-These scripts use the platform-specific Dockerfiles bundled with TIBCO BusinessEvents at BE\_HOME\\cloud\\docker\\bin. For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile%20for%20TIBCO%20BusinessEvents).
+These scripts use the platform-specific Dockerfiles bundled with TIBCO BusinessEvents at BE_HOME\cloud\docker\bin. For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile%20for%20TIBCO%20BusinessEvents).
 
 ## Containerizing TIBCO BusinessEvents Application and Components
 

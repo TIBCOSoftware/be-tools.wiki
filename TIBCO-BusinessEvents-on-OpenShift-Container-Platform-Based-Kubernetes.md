@@ -14,7 +14,7 @@ The following table lists location of readme.html and sample YAML files for runn
 | Running TIBCO BusinessEvents application \(FraudDetection\) without cache on OpenShift Container Platform | `BE_HOME\cloud\kubernetes\OpenShift\inmemory` |
 | Running TIBCO BusinessEvents applications \(FraudDetectionCache and FraudDetectionStore\) with cache on OpenShift Container Platform | `BE_HOME\cloud\kubernetes\OpenShift\cache`    |
 | Running TIBCO BusinessEvents WebStudio on OpenShift Container Platform | `BE_HOME\cloud\kubernetes\OpenShift\rms`      |
-| Running TIBCO BusinessEvents Enterprise Administration Agent for monitoring TIBCO BusinessEvents applications on OpenShift Container Platform | `BE_HOME\cloud\\ubernetes\OpenShift\tea`      |
+| Running TIBCO BusinessEvents Enterprise Administration Agent for monitoring TIBCO BusinessEvents applications on OpenShift Container Platform | `BE_HOME\cloud\ubernetes\OpenShift\tea`      |
 
 ## Topics
 

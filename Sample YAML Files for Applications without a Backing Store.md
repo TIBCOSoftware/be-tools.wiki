@@ -1,6 +1,6 @@
 # Sample Kubernetes YAML Files for Applications without Backing Store
 
-TIBCO BusinessEvents provides sample YAML files for deploying the TIBCO BusinessEvents application without a backing store at BE\_HOME\\cloud\\kubernetes\\<cloud\_name\>\\cache\\persistence-none.
+TIBCO BusinessEvents provides sample YAML files for deploying the TIBCO BusinessEvents application without a backing store at BE_HOME\cloud\kubernetes\<cloud_name>\cache\persistence-none.
 
 **Note:** If you are using global variable group in YAML files, instead of the slash '`/`' delimiter between global variable group name and global variable name, use "`_gv_`". For example, `port` is a global variable which is part of the `VariableGP` global variable group, then instead of using `VariableGP/port` in YAML files, use `VariableGP_gv_port`. Also, ensure that you do not use the "`gv`" token in any global variable group name or global variable name.
 
@@ -28,16 +28,16 @@ The following diagram shows the connections between different Kubernetes objects
 
 ![](Kubernetes%20(application%20without%20backing%20store).png "Kubernetes Cluster Diagram for an Application without Backing Store ")
 
-**Parent topic:**[Appendix: Sample YAML Files for Kubernetes Cluster](Sample%20YAML%20Files%20for%20Kubernetes%20Cluster.md)
+**Parent topic:**[Appendix: Sample YAML Files for Kubernetes Cluster](Sample%20YAML%20Files%20for%20Kubernetes%20Cluster)
 
 **Related information**  
 
 
-[Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample%20YAML%20Files%20for%20Applications%20with%20Shared%20Nothing%20Persistence.md)
+[Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample%20YAML%20Files%20for%20Applications%20with%20Shared%20Nothing%20Persistence)
 
-[Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage.md)
+[Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage)
 
-[Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample%20YAML%20Files%20for%20TIBCO%20BusinessEvents%20Enterprise%20Administrator%20Agent.md)
+[Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample%20YAML%20Files%20for%20TIBCO%20BusinessEvents%20Enterprise%20Administrator%20Agent)
 
-[Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS.md)
+[Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS)
 
