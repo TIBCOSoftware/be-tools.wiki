@@ -5,7 +5,7 @@ In the OpenShift Container Platform, you do not have to set up Kubernetes separa
 
 TIBCO BusinessEvents provides a readme.html file at `BE_HOME\cloud\kubernetes\OpenShift\cach`e for the Dockerized FraudDetectionCache application. You can follow the instruction in the readme.html file to run the application by the using the sample YAML files. These sample YAML files are available at `BE_HOME\cloud\kubernetes\OpenShift\cache\persistence-none` for deploying TIBCO BusinessEvents application with no backing store on OpenShift Container Platform. For details about these sample YAML files, see [Sample Kubernetes YAML Files for Applications without Backing Store](Sample%20YAML%20Files%20for%20Applications%20without%20a%20Backing%20Store).
 ### Prerequisites
-Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker registry, see [Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry.md).
+Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker registry, see [Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry).
 ### Procedure
 1. Create the Kubernetes object specification \(`.yaml`\) files based on your deployment requirement.
 
