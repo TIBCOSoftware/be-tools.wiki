@@ -3,7 +3,7 @@ After uploading your TIBCO BusinessEvents application Docker image with shared a
 
 In OpenShift Container Platform, you do not have to setup Kubernetes separately. For more information about Kubernetes and OpenShift Container Platform, see [OpenShift Container Platform documentation](https://docs.openshift.com/container-platform/latest/welcome/index.html).
 
-TIBCO BusinessEvents provides a readme.html file at BE_HOME\cloud\kubernetes\OpenShift\cache for the Dockerized FraudDetectionStore application. You can follow the instruction in the readme.html file to run the application by the using the provided sample YAML files. These sample YAML files are available at BE_HOME\cloud\kubernetes\OpenShift\cache\shared-all for deploying TIBCO BusinessEvents application with shared all persistence on OpenShift Container Platform. For details about these sample YAML files, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage#).
+TIBCO BusinessEvents provides a `readme.html` file at `BE_HOME\cloud\kubernetes\OpenShift\cache` for the Dockerized FraudDetectionStore application. You can follow the instruction in the `readme.html` file to run the application by using the provided sample YAML files. These sample YAML files are available at `BE_HOME\cloud\kubernetes\OpenShift\cache\shared-all` for deploying TIBCO BusinessEvents application with shared all persistence on OpenShift Container Platform. For details about these sample YAML files, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample-Kubernetes-YAML-Files-for-Applications-with-Shared-All-Persistence).
 
 **Note:** As a sample use case, the procedure uses MySQL databases. The supported databases are MySQL, MariaDB, and PostgeSQL.
 
@@ -27,7 +27,7 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
 
 4. Set up the provisioner for the MySQL database by creating the persistent volume and PVC.
 
-   For details about the sample YAML files for persistent volume and PVC, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage#).
+   For details about the sample YAML files for persistent volume and PVC, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample-Kubernetes-YAML-Files-for-Applications-with-Shared-All-Persistence).
 
 5. Create a configMap resource with database details.
 
@@ -35,7 +35,7 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
 
 6. Create the Kubernetes object specification \(`.yaml`\) files based on your deployment requirement.
 
-   For details about describing a Kubernetes object in a YAML file, see [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). For details about the sample YAML files, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage#).
+   For details about describing a Kubernetes object in a YAML file, see [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). For details about the sample YAML files, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample-Kubernetes-YAML-Files-for-Applications-with-Shared-All-Persistence).
 
 7. Create Kubernetes objects required for deploying and running the application by using the object specification \(`.yaml`\) files.
 
@@ -45,7 +45,7 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
    oc create -f <kubernetes_object.yaml>
    ```
 
-   For example, create the Kubernetes objects by using the sample YAML files mentioned in [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage#).
+   For example, create the Kubernetes objects by using the sample YAML files mentioned in [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample-Kubernetes-YAML-Files-for-Applications-with-Shared-All-Persistence).
 
    ```
    oc create -f mysql.yaml
@@ -98,9 +98,9 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
    ```
 ### What to do Next
 
-Test the application by using the external IP obtained. For example, if you have deployed the FraudDetectionStore example application with shared all persistence, you can use the provided sample readme.html file at `BE_HOME\cloud\kubernetes\OpenShift\cache` to test the application. Provide the external IP obtained to the readme.html file and follow the instructions in it to run the application.
+Test the application by using the external IP obtained. For example, if you have deployed the FraudDetectionStore example application with shared all persistence, you can use the provided sample `readme.html` file at `BE_HOME\cloud\kubernetes\OpenShift\cache` to test the application. Provide the external IP obtained to the readme.html file and follow the instructions in it to run the application.
 
-However, if you have deployed any other sample application then update its readme.html file to test the application. Update the server address in the application `readme.html` file from `localhost` to the external IP obtained. Now, follow the instructions in the readme.html file for testing the application.
+However, if you have deployed any other sample application then update its `readme.html` file to test the application. Update the server address in the application `readme.html` file from `localhost` to the external IP obtained. Now, follow the instructions in the `readme.html` file for testing the application.
 
 **Parent topic:** [Running an Application on OpenShift Based Kubernetes Cluster](Running%20an%20Application%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes%20Cluster)
 
