@@ -34,7 +34,7 @@ To deploy the application, you must push the application Docker image to the Ope
    Syntax:
 
    ```
-   docker tag <image\_name\>:<version\> <registry\_login\_server\>/<project\_name\>/<image\>:<version\>
+   docker tag <image_name>:<version> <registry_login_server>/<project_name>/<image>:<version>
    ```
 
    For example,
@@ -56,7 +56,7 @@ To deploy the application, you must push the application Docker image to the Ope
    Syntax:
 
    ```
-   docker push <registry\_login\_server\>/<project\_name\>/<image\>:<version\>
+   docker push <registry_login_server>/<project_name>/<image>:<version>
    ```
 
    For example:
@@ -65,8 +65,7 @@ To deploy the application, you must push the application Docker image to the Ope
    $ docker push 192.0.2.0:5000/be-project/fdcache550:01
    ```
 
-
-**Parent topic:**[Running an Application on OpenShift Based Kubernetes Cluster](Running%20an%20Application%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes%20Cluster)
+**Parent topic:** [Running an Application on OpenShift Based Kubernetes Cluster](Running%20an%20Application%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes%20Cluster)
 
 **Next topics:**  
 * [Running the Application Without Backing Store on OpenShift Container Platform](Running%20the%20Application%20for%20No%20Backing%20Store%20on%20OpenShift%20Container%20Platform)

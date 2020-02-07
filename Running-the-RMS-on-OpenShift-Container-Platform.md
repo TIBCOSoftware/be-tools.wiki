@@ -1,43 +1,46 @@
-# Running the RMS on OpenShift Container Platform
 
 To use TIBCO BusinessEvents WebStudio in OpenShift Container Platform, you must set up TIBCO BusinessEvents and Rule Management Server \(RMS\) in OpenShift Container Platform based Kubernetes.
 
 In OpenShift Container Platform, you do not have to setup Kubernetes separately. For more information about Kubernetes and OpenShift Container Platform, see [OpenShift Container Platform documentation](https://docs.openshift.com/container-platform).
 
-TIBCO BusinessEvents provides a readme.html file at BE\_HOME\\cloud\\kubernetes\\OpenShift\\rms for the Dockerized CreditCardApplication project and RMS project. You can follow the instruction in the readme.html file to run CreditCardApplication by the using the provided sample YAML files. These sample YAML files are available at BE\_HOME\\cloud\\kubernetes\\OpenShift\\rms for deploying CreditCardApplication on OpenShift Container Platform. For details about these sample YAML files, see [Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS.md#).
+TIBCO BusinessEvents provides a `readme.html` file at `BE_HOME\cloud\kubernetes\OpenShift\rms` for the Dockerized CreditCardApplication project and RMS project. You can follow the instruction in the `readme.html` file to run CreditCardApplication by the using the provided sample YAML files. These sample YAML files are available at `BE_HOME\cloud\kubernetes\OpenShift\rms` for deploying CreditCardApplication on OpenShift Container Platform. For details about these sample YAML files, see [Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS#).
 
--   See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin.md)
--   You must have installed and login to OpenShift Container Platform CLI, see [Setting Up the OpenShift CLI Environment](Setting%20Up%20the%20OpenShift%20Container%20Platform%20CLI%20Environment.md).
+### Prerequisites
 
-1. To enable hot deployment for a project, add JMX connection details for each project for each environment under the **HotDeploy** section in the RMS.cdd file. :
+-   See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin)
+-   You must have installed and login to OpenShift Container Platform CLI, see [Setting Up the OpenShift CLI Environment](Setting%20Up%20the%20OpenShift%20Container%20Platform%20CLI%20Environment).
+
+### Procedure
+
+1. To enable hot deployment for a project, add JMX connection details for each project for each environment under the **HotDeploy** section in the `RMS.cdd` file. :
 
    For example,
 
    ```
-    <property name="ProjectName.ws.applicableEnvironments" type="string" value="QA,PROD"/>
-    <property name="ProjectName.QA.ws.jmx.hotDeploy.enable" type="boolean" value="true"/>
-    <property name="ProjectName.QA.ws.jmx.host" type="string" value="bejmx-service.default.svc.cluster.local"/>
-    <property name="ProjectName.QA.ws.jmx.port" type="integer" value="5555"/>
-    <property name="ProjectName.QA.ws.jmx.user" type="string" value=""/>
-    <property name="ProjectName.QA.ws.jmx.password" type="string" value=""/>
-    <property name="ProjectName.QA.ws.jmx.clusterName" value="CreditCardApplication"/>
-    <property name="ProjectName.QA.ws.jmx.agentName" value="inference-class"/>
+    <property name="ProjectName.ws.applicableEnvironments" type="string" value="QA,PROD">
+    <property name="ProjectName.QA.ws.jmx.hotDeploy.enable" type="boolean" value="true">
+    <property name="ProjectName.QA.ws.jmx.host" type="string" value="bejmx-service.default.svc.cluster.local">
+    <property name="ProjectName.QA.ws.jmx.port" type="integer" value="5555">
+    <property name="ProjectName.QA.ws.jmx.user" type="string" value="">
+    <property name="ProjectName.QA.ws.jmx.password" type="string" value="">
+    <property name="ProjectName.QA.ws.jmx.clusterName" value="CreditCardApplication">
+    <property name="ProjectName.QA.ws.jmx.agentName" value="inference-class">
    ```
 
-   For more informationabout hot deployment property group, see the "RMS Server Configuration Property Reference" section in *TIBCO BusinessEvents WebStudio Users Guide*.
+   For more information about hot deployment property group, see the "RMS Server Configuration Property Reference" section in *TIBCO BusinessEvents WebStudio Users Guide*.
 
-2. Build the RMS Docker image. See [Building RMS Docker Image](Building%20RMS%20Docker%20Image.md).
+2. Build the RMS Docker image. See [Building RMS Docker Image](Building%20RMS%20Docker%20Image).
 
 3. In the RMS application CDD file, update the path for hot deployment of artifacts to the shared location in RMS. For example:
 
    ```
-   <property name="be.engine.cluster.externalClasses.path" value="C:/tibco/be/5.6/rms/shared/CreditCardApplication/Decision_Tables"/>
-   <property name="be.cluster.ruletemplateinstances.deploy.dir" value="C:/tibco/be/5.6/rms/shared/CreditCardApplication/RTI/"/>
+   <property name="be.engine.cluster.externalClasses.path" value="C:/tibco/be/5.6/rms/shared/CreditCardApplication/Decision_Tables">
+   <property name="be.cluster.ruletemplateinstances.deploy.dir" value="C:/tibco/be/5.6/rms/shared/CreditCardApplication/RTI/">
    ```
 
-4. Build the RMS application Docker image. See [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image.md).
+4. Build the RMS application Docker image. See [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image).
 
-5. Tag and push the RMS and application Docker images to the OpenShift Docker container registry. For details, see [Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry.md).
+5. Tag and push the RMS and application Docker images to the OpenShift Docker container registry. For details, see [Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry).
 
    For example:
 
@@ -69,17 +72,17 @@ TIBCO BusinessEvents provides a readme.html file at BE\_HOME\\cloud\\kubernetes\
    -   Create separate persistent volume and PVCs for storing the project's hot deployed artifacts, project shared files, projects ACLs, and email notifications.
    -   Create a node with RMS container and an internal service for connecting it to the cluster.
    -   Create discovery node, cache agent, and inference agent by using the application Docker image.
-       For details about describing a Kubernetes object in a YAML file, see [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). For details about sample YAML files, see [Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS.md#).
+       For details about describing a Kubernetes object in a YAML file, see [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). For details about sample YAML files, see [Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS#).
 
 7. Create Kubernetes objects required for deploying and running the application by using the object specification \(`.yaml`\) files.
 
    **Syntax**:
 
    ```
-   oc create -f <kubernetes\_object.yaml\>
+   oc create -f <kubernetes_object.yaml>
    ```
 
-   For example, create the Kubernetes objects by using the sample YAML files mentioned in [Step 1](Running%20the%20Application%20for%20No%20Backing%20Store%20on%20OpenShift%20Container%20Platform.md#STEP_E5947E23B29443D8AB62E16A2B7BEAE5).
+   For example, create the Kubernetes objects by using the sample YAML files mentioned in [Step 1](Running%20the%20Application%20for%20No%20Backing%20Store%20on%20OpenShift%20Container%20Platform#STEP_E5947E23B29443D8AB62E16A2B7BEAE5).
 
    ```
    oc create -f bejmx-service.yaml
@@ -108,7 +111,7 @@ TIBCO BusinessEvents provides a readme.html file at BE\_HOME\\cloud\\kubernetes\
    **Syntax**:
 
    ```
-   oc logs <pod\>
+   oc logs <pod>
    ```
 
    For example, use the `oc get` command to get the list of pods and then use the `oc logs` command to view logs of `bediscoverynode`.
@@ -126,7 +129,7 @@ TIBCO BusinessEvents provides a readme.html file at BE\_HOME\\cloud\\kubernetes\
    **Syntax**:
 
    ```
-     oc cp *<host\_folder\_path berms\_pod\_name\>:<berms\_pod\_folder\_path\>*
+     oc cp *<host_folder_path berms_pod_name>:<berms_pod_folder_path>*
    ```
 
    **For example**:
@@ -147,7 +150,7 @@ TIBCO BusinessEvents provides a readme.html file at BE\_HOME\\cloud\\kubernetes\
     **Syntax**:
 
     ```
-    oc get services <external\_service\_name\>
+    oc get services <external_service_name>
     ```
 
     For example,
@@ -156,25 +159,14 @@ TIBCO BusinessEvents provides a readme.html file at BE\_HOME\\cloud\\kubernetes\
     oc get service rms-service
     ```
 
+### What to do Next
 
-Use the IP obtained to connect to TIBCO BusinessEvents WebStudio from your browser. For example, if you have deployed the CreditCardApplication example application, you can use the provided sample readme.html file at BE\_HOME\\cloud\\kubernetes\\OpenShift\\rms to test the application. Provide the external IP obtained to the readme.html file and follow the instructions in it to run the application.
+Use the IP obtained to connect to TIBCO BusinessEvents WebStudio from your browser. For example, if you have deployed the CreditCardApplication example application, you can use the provided sample readme.html file at `BE_HOME\cloud\kubernetes\OpenShift\rms` to test the application. Provide the external IP obtained to the readme.html file and follow the instructions in it to run the application.
 
-**Parent topic:**[TIBCO BusinessEvents on OpenShift Container Platform Based Kubernetes](TIBCO%20BusinessEvents%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes.md)
+**Parent topic:** [TIBCO BusinessEvents on OpenShift Container Platform Based Kubernetes](TIBCO%20BusinessEvents%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes)
 
-**Related information**  
+**Related topics:**  
 
+* [Running an Application on OpenShift Based Kubernetes Cluster](Running%20an%20Application%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes%20Cluster)
 
-[Running an Application on OpenShift Based Kubernetes Cluster](Running%20an%20Application%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes%20Cluster.md)
-
-[Monitoring TIBCO BusinessEvents Applications on OpenShift Container Platform](Monitoring%20TIBCO%20BusinessEvents%20Applications%20on%20OpenShift%20Container%20Platform.md)
-
-[Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry.md)
-
-[Running the Application Without Backing Store on OpenShift Container Platform](Running%20the%20Application%20for%20No%20Backing%20Store%20on%20OpenShift%20Container%20Platform.md)
-
-[Running the Application with Shared All Persistence on OpenShift Container Platform](Running%20the%20Application%20for%20Shared%20All%20Persistence%20on%20OpenShift%20Container%20Platform.md)
-
-[Running the Application with Shared Nothing Persistence on OpenShift Container Platform](Running%20the%20Application%20with%20Shared%20Nothing%20Persistence%20on%20OpenShift%20Container%20Platform.md)
-
-[Setting Up the OpenShift CLI Environment](Setting%20Up%20the%20OpenShift%20Container%20Platform%20CLI%20Environment.md)
-
+* [Monitoring TIBCO BusinessEvents Applications on OpenShift Container Platform](Monitoring%20TIBCO%20BusinessEvents%20Applications%20on%20OpenShift%20Container%20Platform)

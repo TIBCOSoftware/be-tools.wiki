@@ -1,14 +1,17 @@
-# Running the Application with Shared All Persistence on OpenShift Container Platform
 
 After uploading your TIBCO BusinessEvents application Docker image with shared all storage to the OpenShift Docker registry, you can deploy your application and services to the Kubernetes cluster. The cluster manages the availability and connectivity of the application and service.
 
 In OpenShift Container Platform, you do not have to setup Kubernetes separately. For more information about Kubernetes and OpenShift Container Platform, see [OpenShift Container Platform documentation](https://docs.openshift.com/container-platform/latest/welcome/index.html).
 
-TIBCO BusinessEvents provides a readme.html file at BE\_HOME\\cloud\\kubernetes\\OpenShift\\cache for the Dockerized FraudDetectionStore application. You can follow the instruction in the readme.html file to run the application by the using the provided sample YAML files. These sample YAML files are available at BE\_HOME\\cloud\\kubernetes\\OpenShift\\cache\\shared-all for deploying TIBCO BusinessEvents application with shared all persistence on OpenShift Container Platform. For details about these sample YAML files, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage.md#).
+TIBCO BusinessEvents provides a readme.html file at BE_HOME\cloud\kubernetes\OpenShift\cache for the Dockerized FraudDetectionStore application. You can follow the instruction in the readme.html file to run the application by the using the provided sample YAML files. These sample YAML files are available at BE_HOME\cloud\kubernetes\OpenShift\cache\shared-all for deploying TIBCO BusinessEvents application with shared all persistence on OpenShift Container Platform. For details about these sample YAML files, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage#).
 
 **Note:** As a sample use case, the procedure uses MySQL databases. The supported databases are MySQL, MariaDB, and PostgeSQL.
 
-Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker registry, see [Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry.md).
+### Prerequisites
+
+Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker registry, see [Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry).
+
+### Procedure
 
 1. Set up database with OpenShift Container Platform by using the CentOS based MySQL Docker image in Kubernetes.
 
@@ -20,11 +23,11 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
    oc port-forward <mysql_pod_name> <port_number>:<port_number>
    ```
 
-3. Run generated SQL scripts, such as initialize\_database\_mysql.sql, create\_tables\_mysql.sql, and the project schema specific SQL script \(see *TIBCO BusinessEvents Configuration Guide*.
+3. Run generated SQL scripts, such as `initialize_database_mysql.sql`, `create_tables_mysql.sql`, and the project schema specific SQL script \(see *TIBCO BusinessEvents Configuration Guide*).
 
 4. Set up the provisioner for the MySQL database by creating the persistent volume and PVC.
 
-   For details about the sample YAML files for persistent volume and PVC, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage.md#).
+   For details about the sample YAML files for persistent volume and PVC, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage#).
 
 5. Create a configMap resource with database details.
 
@@ -32,17 +35,17 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
 
 6. Create the Kubernetes object specification \(`.yaml`\) files based on your deployment requirement.
 
-   For details about describing a Kubernetes object in a YAML file, see [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). For details about the sample YAML files, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage.md#).
+   For details about describing a Kubernetes object in a YAML file, see [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). For details about the sample YAML files, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage#).
 
 7. Create Kubernetes objects required for deploying and running the application by using the object specification \(`.yaml`\) files.
 
    **Syntax**:
 
    ```
-   oc create -f <kubernetes\_object.yaml\>
+   oc create -f <kubernetes_object.yaml>
    ```
 
-   For example, create the Kubernetes objects by using the sample YAML files mentioned in [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage.md#).
+   For example, create the Kubernetes objects by using the sample YAML files mentioned in [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage#).
 
    ```
    oc create -f mysql.yaml
@@ -69,7 +72,7 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
    **Syntax**:
 
    ```
-   oc logs <pod\>
+   oc logs <pod>
    ```
 
    For example, use the `oc get` command to get the list of pods and then use the `oc logs` command to view logs of `bediscoverynode`.
@@ -85,7 +88,7 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
    **Syntax**:
 
    ```
-   oc get services <external\_service\_name\>
+   oc get services <external_service_name>
    ```
 
    For example,
@@ -95,22 +98,19 @@ Your TIBCO BusinessEvents application must be uploaded to the OpenShift Docker r
    ```
 
 
-Test the application by using the external IP obtained. For example, if you have deployed the FraudDetectionStore example application with shared all persistence, you can use the provided sample readme.html file at BE\_HOME\\cloud\\kubernetes\\OpenShift\\cache to test the application. Provide the external IP obtained to the readme.html file and follow the instructions in it to run the application.
+Test the application by using the external IP obtained. For example, if you have deployed the FraudDetectionStore example application with shared all persistence, you can use the provided sample readme.html file at `BE_HOME\cloud\kubernetes\OpenShift\cache` to test the application. Provide the external IP obtained to the readme.html file and follow the instructions in it to run the application.
 
-However, if you have deployed any other sample application then update its readme.html file to test the application. Update the server address in application readme.html file from `localhost` to the external IP obtained. Now, follow the instructions in the readme.html file for testing the application.
+However, if you have deployed any other sample application then update its readme.html file to test the application. Update the server address in application `readme.html` file from `localhost` to the external IP obtained. Now, follow the instructions in the readme.html file for testing the application.
 
-**Parent topic:**[Running an Application on OpenShift Based Kubernetes Cluster](Running%20an%20Application%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes%20Cluster.md)
+**Parent topic:** [Running an Application on OpenShift Based Kubernetes Cluster](Running%20an%20Application%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes%20Cluster)
 
-**Related information**  
+**Previous topic: ** [Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry)
+
+**Related topics:**  
+
+* [Running the Application Without Backing Store on OpenShift Container Platform](Running%20the%20Application%20for%20No%20Backing%20Store%20on%20OpenShift%20Container%20Platform)
+
+* [Running the Application with Shared Nothing Persistence on OpenShift Container Platform](Running%20the%20Application%20with%20Shared%20Nothing%20Persistence%20on%20OpenShift%20Container%20Platform)
 
 
-[Pushing Application Docker Image to OpenShift Container Registry](Pushing%20Application%20Docker%20Image%20to%20OpenShift%20Container%20Registry.md)
-
-[Running the RMS on OpenShift Container Platform](Running%20the%20RMS%20on%20OpenShift%20Container%20Platform.md)
-
-[Running the Application Without Backing Store on OpenShift Container Platform](Running%20the%20Application%20for%20No%20Backing%20Store%20on%20OpenShift%20Container%20Platform.md)
-
-[Running the Application with Shared Nothing Persistence on OpenShift Container Platform](Running%20the%20Application%20with%20Shared%20Nothing%20Persistence%20on%20OpenShift%20Container%20Platform.md)
-
-[Setting Up the OpenShift CLI Environment](Setting%20Up%20the%20OpenShift%20Container%20Platform%20CLI%20Environment.md)
 
