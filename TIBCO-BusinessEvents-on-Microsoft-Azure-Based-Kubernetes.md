@@ -17,9 +17,6 @@ The following table lists location of readme.html and sample YAML files for runn
 
 ## Topics
 
--   [Running an Application on Microsoft Azure Based Kubernetes Cluster](Running%20an%20Application%20on%20Microsoft%20Azure%20Based%20Kubernetes%20Cluster#)
--   [Monitoring TIBCO BusinessEvents Applications on Microsoft Azure](Monitoring%20TIBCO%20BusinessEvents%20Applications%20on%20Microsoft%20Azure#)
--   [Running RMS on Azure Based Kubernetes](Running%20RMS%20on%20Azure%20Based%20Kubernetes#)
 
 -   **[Running an Application on Microsoft Azure Based Kubernetes Cluster](Running%20an%20Application%20on%20Microsoft%20Azure%20Based%20Kubernetes%20Cluster)**  
 By using the Azure Kubernetes Service \(AKS\), you can easily deploy an TIBCO BusinessEvents application in the Kubernetes cluster managed by Microsoft Azure.
