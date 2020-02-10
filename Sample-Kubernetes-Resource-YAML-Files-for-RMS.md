@@ -8,41 +8,11 @@ The following tables list the sample Kubernetes object specification files provi
 
 |Cloud Platform|File Name|Resource Type|Description|
 |--------------|---------|-------------|-----------|
-|OpenShift Container Platform|`persistent-volume.yaml`|PersistentVolume|Set up persistent volumes to provision storage for the following RMS artifacts: -   Project hot deployed artifacts \(`webstudio-pv`\)
--   Project shared files \(`shared-pv`\)
--   Project ACLs \(`security-pv`\)
--   Email notifications \(`notify-pv`\)
-
- Specify the amount of storage to be allocated to these volumes. This sample file uses the NFS plugin for the volume. Provide path of the folder that you have created, and server URL for mounting that folder.
-
- Use these persistent volumes in `persistent-volume-claims.yaml` to provision persistent volume claims for storage of RMS artifacts.
-
-|
-|`persistent-volume-claims.yaml`|PersistentVolumeClaim|Set up the persistent volume claims to store the following RMS artifacts by using the respective `PersistentVolume` defined in `persistent-volume.yaml`: -   Project hot deployed artifacts \(`webstudio-pvc`\)
--   Project shared files \(`shared-pvc`\)
--   Project ACLs \(`security-pvc`\)
--   Email notifications \(`notify-pvc`\)
-
- Use these persistent volume claims in the inference agent beinferenceagent.yaml to mount volumes for RMS artifacts storage.
-
-|
-|Microsoft Azure \(MySQL\)|`persistent-volume-claims.yaml`|PersistentVolumeClaim|Set up the `StorageClass` object with the Azure File \(`azure-file`\) provisioner. This `StorageClass` is used to provision persistent volume claims for storage of the following RMS artifacts: -   Project hot deployed artifacts \(`azurefile-webstudio`\)
--   Project shared files \(`azurefile-shared`\)
--   Project ACLs \(`azurefile-security`\)
--   Email notifications \(`azurefile-notify`\)
-
- Use these persistent volume claims in the inference agent beinferenceagent.yaml to mount volumes for RMS artifacts storage.
-
-|
+|OpenShift Container Platform|`persistent-volume.yaml`|PersistentVolume|Set up persistent volumes to provision storage for the following RMS artifacts: <ul><li>Project hot deployed artifacts \(`webstudio-pv`\)</li><li>Project shared files \(`shared-pv`\)</li> <li>Project ACLs \(`security-pv`\)</li> <li>Email notifications \(`notify-pv`\)</li></ul> Specify the amount of storage to be allocated to these volumes. This sample file uses the NFS plugin for the volume. Provide path of the folder that you have created, and server URL for mounting that folder. Use these persistent volumes in `persistent-volume-claims.yaml` to provision persistent volume claims for the storage of RMS artifacts.|
+||`persistent-volume-claims.yaml`|PersistentVolumeClaim|Set up the persistent volume claims to store the following RMS artifacts by using the respective `PersistentVolume` defined in `persistent-volume.yaml`: <ul> <li>Project hot deployed artifacts \(`webstudio-pvc`\)</li> <li>Project shared files \(`shared-pvc`\)</li> <li>Project ACLs \(`security-pvc`\)</li> <li>Email notifications \(`notify-pvc`\)</li> </ul>Use these persistent volume claims in the inference agent beinferenceagent.yaml to mount volumes for RMS artifacts storage.|
+|Microsoft Azure \(MySQL\)|`persistent-volume-claims.yaml`|PersistentVolumeClaim|Set up the `StorageClass` object with the Azure File \(`azure-file`\) provisioner. This `StorageClass` is used to provision persistent volume claims for storage of the following RMS artifacts: <ul> <li>Project hot deployed artifacts \(`azurefile-webstudio`\)</li> <li>Project shared files \(`azurefile-shared`\)</li> <li>Project ACLs \(`azurefile-security`\)</li> <li>Email notifications \(`azurefile-notify`\)</li> </ul>Use these persistent volume claims in the inference agent beinferenceagent.yaml to mount volumes for RMS artifacts storage.|
 |Enterprise PKS|`manifest_gcp.yaml`|StorageClass|Set the `StorageClass` object with the GCP persistent disk \(`gce-pd`\) provisioner. This `StorageClass` is used to provision persistent volume claims for storage of RMS artifacts.|
-|`persistent-volume-claims.yaml`|PersistentVolumeClaim|Set up the persistent volume claims to store the following RMS artifacts by using the `StorageClass` defined in `manifest_gcp.yaml`: -   Project hot deployed artifacts \(`webstudio-pvc`\)
--   Project shared files \(`shared-pvc`\)
--   Project ACLs \(`security-pvc`\)
--   Email notifications \(`notify-pvc`\)
-
- Use these persistent volume claims in the inference agent beinferenceagent.yaml to mount volumes for RMS artifacts storage.
-
-|
+||`persistent-volume-claims.yaml`|PersistentVolumeClaim|Set up the persistent volume claims to store the following RMS artifacts by using the `StorageClass` defined in `manifest_gcp.yaml`:<ul> <li>Project hot deployed artifacts \(`webstudio-pvc`\)</li> <li>Project shared files \(`shared-pvc`\)</li> <li>Project ACLs \(`security-pvc`\)</li> <li>Email notifications \(`notify-pvc`\)</li> </ul>Use these persistent volume claims in the inference agent beinferenceagent.yaml to mount volumes for RMS artifacts storage.|
 
 |File Name|Resource|Resource Type|Description|
 |---------|--------|-------------|-----------|
