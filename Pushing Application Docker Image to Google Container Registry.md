@@ -1,5 +1,3 @@
-# Setting up Google Container Registry
-
 For deploying the TIBCO BusinessEvents application to the Kubernetes cluster, you must push the application Docker image to Google Container Registry.
 
 Alternatively, you can also use VMware Harbor Registry to store and manage application Docker images for your Enterprise PKS deployment. For details, see [Pivotal Docs](https://docs.pivotal.io/pks).

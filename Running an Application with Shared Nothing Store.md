@@ -1,5 +1,3 @@
-# Running an Application with Shared Nothing Persistence
-
 * For shared nothing persistence, create a Storage Class of GCP persistent disk in the Kubernetes cluster. The `StorageClass` is configured in the `manifest.yaml` file. You can use this `StorageClass` to provision persistent volumes for the cache and inference agents. For more information, see "Storage Classes" in [Kubernetes Documentation](https://kubernetes.io/docs/home/).
 
 * For this deployment, the sample YAML files are available at BE_HOME->cloud->kubernetes->cloud_name->cache->shared-nothing.
@@ -15,7 +13,7 @@
     ```
     kubectl create -f manifest.yaml
     ```
-* For Azure cluster with azure file storageclass deploy the files
+* For Azure cluster with `azure file storageclass` deploy the files
 
     ```
     kubectl create -f manifest.yaml
@@ -72,6 +70,6 @@
 
 ## Testing
 
-  * see [Testing](Testing.md)
+  * See [Testing](Testing)
 
 **Parent topic:**[Running an Application](Running%20an%20Application)

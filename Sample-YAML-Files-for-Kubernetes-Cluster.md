@@ -1,5 +1,3 @@
-# Appendix: Sample YAML Files for Kubernetes Cluster
-
 TIBCO BusinessEvents provides sample YAML files to create Kubernetes objects for different cloud platforms and different persistence options. These YAML files are available at BE_HOME/cloud/kubernetes/.
 
 ## Topics

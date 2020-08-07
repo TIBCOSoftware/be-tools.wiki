@@ -1,5 +1,3 @@
-# Setting Up a Kubernetes Cluster with Enterprise PKS
-
 In Pivotal, you can use Enterprise PKS to create and manage a Kubernetes cluster. Use the Enterprise PKS Command Line Interface \(PKS CLI\) to deploy the Kubernetes cluster and manage its lifecycle. To deploy and manage container-based workloads on the Kubernetes cluster, use the Kubernetes CLI \(`kubectl`\).
 
 ## Pre-requisites

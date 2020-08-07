@@ -1,5 +1,3 @@
-# Setting up the Microsoft Azure CLI Environment
-
 You can use either the Microsoft Azure Cloud Shell or Microsoft Azure command-line interface \(CLI\) for running the Microsoft Azure commands. In the following sections, the procedures are provided for the Azure CLI.
 
 You must have a Microsoft Azure account with an active subscription. If required, [create a new Azure account](https://azure.microsoft.com/en-us/).

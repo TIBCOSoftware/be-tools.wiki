@@ -23,8 +23,8 @@ The following table lists location of sample YAML files for running sample appli
 Please refer to deployments below.
 
 * [Running BE Application](Running%20an%20Application)
-* [Running the RMS](Running-on-RMS.md)
-* [ Monitoring TIBCO BusinessEvents Applications](Monitoring%20TIBCO%20BusinessEvents%20Applications.md)
+* [Running the RMS](Running-on-RMS)
+* [ Monitoring TIBCO BusinessEvents Applications](Monitoring%20TIBCO%20BusinessEvents%20Applications)
 
 
 Note: For Openshift cluster deployments, you can use `oc` or `kubectl` cli for deployments to cluster.

@@ -1,5 +1,3 @@
-# Containerizing TIBCO BusinessEvents Application in Docker
-
 You can deploy and run a TIBCO BusinessEvents application in Docker by using the Docker image of the TIBCO BusinessEvents application.
 
 ### Prerequisites

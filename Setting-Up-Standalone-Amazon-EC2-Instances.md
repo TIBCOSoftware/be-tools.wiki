@@ -2,7 +2,7 @@ For BusinessEvents multihost clustering, you must create Amazon Elastic Cloud Co
 ### Procedure
 1. Log in to Amazon EC2 console with your credentials.
 
-   Refer to Amazon EC2 documentation at [https://aws.amazon.com/documentation/ec2/](https://aws.amazon.com/documentation/ec2/) for more details on setting Amazon EC2 account.
+   Refer [Amazon EC2 documentation](https://aws.amazon.com/documentation/ec2/) for more details on setting Amazon EC2 account.
 
 2. In the Amazon EC2 console, create a new security group with the following inbound rules.
 
@@ -15,14 +15,13 @@ For BusinessEvents multihost clustering, you must create Amazon Elastic Cloud Co
 
    **Note:** Port TCP/UDP 6783 is required for weave networking. You can configure source according to your requirement.
 
-   Refer to Amazon EC2 documentation at [http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html) for details on how to create security group.
+   Refer [Amazon EC2 security group](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html) for details on how to create security group.
 
 3. On the Amazon EC2 console, create two or more Standalone Amazon EC2 instances of type Ubuntu or CentOS or as per your requirement. Specify the configuration parameters according to your requirement in the wizard.
 
    -   Select the default Virtual Private Cloud \(VPC\) for testing purpose or you can use an customized one.
    -   Select the security group created earlier in Step 2.
    -   Generate a new key pair \(`.pem`\) per instance and save it.
-       Refer to the Amazon EC2 documentation at [http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/LaunchingAndUsingInstances.html](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/LaunchingAndUsingInstances.html) for more details on launching an instance.
 
 4. In the Amazon EC2 console, on **Review Instance Launch** page, check the details of your instance, and after the verification click **Launch**.
 
@@ -46,7 +45,7 @@ For BusinessEvents multihost clustering, you must create Amazon Elastic Cloud Co
 
 9. Install Docker on all Amazon EC2 instances.
 
-   Refer to the installation instructions mentioned in the Docker Documentation at [https://docs.docker.com/engine/installation/](https://docs.docker.com/engine/installation/).
+   Refer to the installation instructions mentioned in the [Docker Documentation](https://docs.docker.com/engine/installation/).
 
 10. Install Weave Net all EC2 instances.
 
@@ -55,7 +54,7 @@ For BusinessEvents multihost clustering, you must create Amazon Elastic Cloud Co
     > sudo chmod a+x /usr/local/bin/weave
     ```
 
-    Refer to the installation instructions in the Weave Net documentation at [https://www.weave.works/docs/net/latest/installing-weave/](https://www.weave.works/docs/net/latest/installing-weave/).
+    Refer to the installation instructions in the [Weave Net documentation](https://www.weave.works/docs/net/latest/installing-weave/).
 
 11. Start weave on each instance, and provide it other peers private IP addresses.
 

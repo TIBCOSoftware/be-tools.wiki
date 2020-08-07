@@ -1,11 +1,11 @@
 
 **Note:** In this approach BusinessEvents application image is built locally and the docker registry is used to push or pull images. You can also build images directly on Amazon EC2 instances. If required, you can also configure separate VPC and security group.
 ### Prerequisites
-Check Amazon Relational Database Service \(RDS\) prerequisites at [http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SettingUp.html](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SettingUp.html).
+Check Amazon [Relational Database Service \(RDS\) prerequisites](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SettingUp.html).
 ### Procedure
 1. Create an Amazon RDS of type Oracle.
 
-   Refer to the Amazon RDS documentation at [http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.CreatingConnecting.Oracle.html](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.CreatingConnecting.Oracle.html) for more details on how to do it.
+   Refer to the [Amazon RDS documentation](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.CreatingConnecting.Oracle.html) for more details on how to do it.
 
 2. Use default VPC, same used for Amazon EC2 instances. Also, in the same security group add one more inbound rule for database port.
 

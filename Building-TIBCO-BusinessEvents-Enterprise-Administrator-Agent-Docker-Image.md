@@ -54,10 +54,7 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin#p
 
 Run the TIBCO BusinessEvents Enterprise Administrator Agent Docker image in Kubernetes based on your preferred cloud platform. For details, see:
 
--   [Monitoring TIBCO BusinessEvents Applications on OpenShift Container Platform](Monitoring%20TIBCO%20BusinessEvents%20Applications%20on%20OpenShift%20Container%20Platform)
--   [Monitoring TIBCO BusinessEvents Applications on Microsoft Azure](Monitoring%20TIBCO%20BusinessEvents%20Applications%20on%20Microsoft%20Azure)
--   [Monitoring TIBCO BusinessEvents Applications on AWS](Monitoring%20TIBCO%20BusinessEvents%20Applications%20on%20AWS)
--   [Monitoring TIBCO BusinessEvents Applications on Enterprise PKS](Monitoring%20TIBCO%20BusinessEvents%20Applications%20on%20Enterprise%20PKS)
+-   [Monitoring TIBCO BusinessEvents Applications](Monitoring%20TIBCO%20BusinessEvents%20Applications)
 
 **Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents)
 

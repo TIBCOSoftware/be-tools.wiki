@@ -1,10 +1,8 @@
-# Monitoring TIBCO BusinessEvents Applications
-
 To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run TIBCO BusinessEvents Enterprise Administrator Agent container in the same Kubernetes namespace as the application.
 
 **Note:** You can build only Linux container \(and not Windows container\) of TIBCO BusinessEvents Enterprise Administrator Agent.
 
--   See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin).
+-   See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin#preparing-for-tibco-businessevents-containerization).
 -   Docker image of TIBCO Enterprise Administrator server. For instructions, see readme at TEA_HOME/docker in the TIBCO Enterprise Administrator installation.
 -   A TIBCO BusinessEvents application running on kubernetes cluster. See [Running an Application](Running%20an%20Application).
 
@@ -33,15 +31,10 @@ To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run 
     kubectl create -f <kubernetes_object.yaml>
     ```
 
-    For example, create the Kubernetes objects by using the sample YAML files mentioned in [Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample%20YAML%20Files%20for%20TIBCO%20BusinessEvents%20Enterprise%20Administrator%20Agent#).
-
     ```
     kubectl create -f k8s-authorization.yaml
-
-    kubectl create -f beteagentdeploymemt.yaml
-
+    kubectl create -f beteagentdeployment.yaml
     kubectl create -f beteagentinternalservice.yaml
-
     ```
 
 6.  \(Optional\) If required, you can check logs of TIBCO BusinessEvents Enterprise Administrator Agent pod.
@@ -52,12 +45,11 @@ To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run 
     kubectl logs <pod>
     ```
 
-    For example, use the `kubectl get` command to get the list of pods and then use the `kubectl logs` command to view logs of `beteagentdeploymemt`.
+    For example, use the `kubectl get` command to get the list of pods and then use the `kubectl logs` command to view logs of `beteagentdeployment`.
 
     ```
     kubectl get pods
-
-    kubectl logs beteagentdeploymemt-86d75d5fbc-z9gqt
+    kubectl logs beteagentdeployment-86d75d5fbc-z9gqt
     ```
 
 

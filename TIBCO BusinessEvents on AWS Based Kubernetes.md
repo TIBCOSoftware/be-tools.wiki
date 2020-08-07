@@ -1,6 +1,20 @@
-# TIBCO BusinessEvents on AWS Based Kubernetes
+You can run any TIBCO BusinessEvents application on Microsoft AWS based Kubernetes cluster and monitor them by using TIBCO BusinessEvents Enterprise Administrator Agent. You can also manage business rules through WebStudio by running RMS on Microsoft AWS based Kubernetes cluster.
 
-You can run any TIBCO BusinessEvents application on Amazon Web Services \(AWS\) based Kubernetes cluster by using Amazon EC2 and monitor them by using TIBCO BusinessEvents Enterprise Administrator Agent. You can also manage business rules through WebStudio by running RMS on AWS based Kubernetes cluster by using Amazon EC2.
+* There are options available to create AWS Container platform:
 
-**Next Topic**: Continue to [Deployments](deployments)
+    * [EKS](TIBCO%20BusinessEvents%20on%20Amazon%20EKS%20Based%20Kubernetes%20Cluster)
+    * [KOPS](Setting%20up%20a%20Kubernetes%20Cluster%20in%20AWS)
 
+
+**Note:** Ensure that your application connection properties for database use global variables.
+
+## Setup Amazon RDS for store(backing store) persistence
+
+Create an Amazon RDS based instance and configure it to connect to a TIBCO BusinessEvents supported database \(Oracle, MySQL, DB2, and so on\).
+
+    For configuration details, see [Amazon RDS documentation](https://aws.amazon.com/documentation/rds/).    
+
+
+## Setup EFS file system
+
+* Create an EFS file system [here](AWS%20EFS%20file%20system)

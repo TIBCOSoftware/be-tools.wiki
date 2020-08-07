@@ -1,5 +1,3 @@
-# Running an Application without Backing Store
-
 * For this deployment, the sample YAML files are available at BE_HOME->cloud->kubernetes->cloud_name->cache->persistence-none.
 
 
@@ -39,6 +37,6 @@
 
 ## Testing
 
-* see [Testing](Testing.md)
+* See [Testing](Testing)
 
 **Parent topic:** [Running an Application](Running%20an%20Application)

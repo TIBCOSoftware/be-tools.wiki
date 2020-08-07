@@ -1,5 +1,3 @@
-# TIBCO BusinessEvents on Amazon EKS Based Kubernetes
-
 You can run any TIBCO BusinessEvents application on Amazon Elastic Kubernetes Service \(Amazon EKS\) and monitor the application by using TIBCO BusinessEvents Enterprise Administrator Agent. You can also manage business rules in TIBCO BusinessEvents WebStudio by running RMS on the AWS based Kubernetes cluster.
 
 For details, see [Amazon EKS Documentation](https://docs.aws.amazon.com/eks/index.html).

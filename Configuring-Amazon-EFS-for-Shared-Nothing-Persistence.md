@@ -1,7 +1,7 @@
 ### Procedure
 1.  Create an Amazon Elastic File System \(EFS\) with the same Virtual Private Cloud \(VPC\) and security group as of the Amazon EC2 instances.
 
-    Refer to the Amazon EFS documentation at [http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEFS.html](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEFS.html) for detailed steps on how to create an Amazon EFS file system.
+    Refer [Amazon EFS documentation](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEFS.html) for detailed steps on how to create an Amazon EFS file system.
 
 2.  Note down DNS name which is required while mounting EFS on Amazon EC2 instances.
 
@@ -33,7 +33,7 @@
     > sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2 fs-cb8b5e62.efs.us-west-2.amazonaws.com:/ efs
     ```
 
-    If the connection was not successful, refer to Amazon EFS troubleshooting documentation at [http://docs.aws.amazon.com/efs/latest/ug/troubleshooting.html](http://docs.aws.amazon.com/efs/latest/ug/troubleshooting.html).
+    If the connection was not successful, refer to [Amazon EFS troubleshooting documentation](http://docs.aws.amazon.com/efs/latest/ug/troubleshooting.html).
 
 7.  Run the following command to see the mount:
 

@@ -1,5 +1,3 @@
-# TIBCO BusinessEvents on Minikube Based Kubernetes
-
 You can try out any TIBCO BusinessEvents application locally on a Kubernetes cluster by using the Minikube client and monitor them by using TIBCO BusinessEvents Enterprise Administrator Agent. You can also manage business rules through WebStudio by running RMS on Minikube based Kubernetes cluster.
 
 For details about the Minikube client, see [Kubernetes Documentation](https://kubernetes.io/docs/home/).
@@ -30,6 +28,6 @@ minikube  start --cpus  <cpus>  --memory  <memory> --mount --mount-string ="host
 
 ## Next Steps
 
-* How to deploy TIBCO BusinessEvents application is available [here](deployments) 
+* How to deploy TIBCO BusinessEvents application is available [here](Deployments) 
 
 

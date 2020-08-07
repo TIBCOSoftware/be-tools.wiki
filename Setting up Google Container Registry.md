@@ -1,5 +1,3 @@
-# Setting up Google Container Registry
-
 For deploying the TIBCO BusinessEvents application to the Kubernetes cluster, you must push the application Docker image to Google Container Registry.
 
 Alternatively, you can also use VMware Harbor Registry to store and manage application Docker images for your Enterprise PKS deployment. For details, see [Pivotal Docs](https://docs.pivotal.io/pks).
@@ -10,10 +8,9 @@ To access Docker images in the Google Container Registry from an environment oth
 -   Docker image of your TIBCO BusinessEvents application. See [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image).
 -   Download and install the following CLIs on your system:
 
-    |CLI|Download and Installation Reference|
-    |---|-----------------------------------|
-    |Kubernetes CLI \(`kubectl`\)|"Installing the Kubernetes CLI" in [Pivotal Docs](https://docs.pivotal.io/pks)|
-    |Google Cloud CLI \(`gcloud`\)|[Google Cloud SDK documentation](https://cloud.google.com/sdk/docs/)|
+    
+    * [kubectl cli](https://docs.pivotal.io/pks)
+    * [Google Cloud CLI](https://cloud.google.com/sdk/docs/)
 
 
 1.  Retrieve the project ID of the default project of your Google Cloud account.
@@ -44,7 +41,6 @@ To access Docker images in the Google Container Registry from an environment oth
         gcloud iam service-accounts create <service-account-name>
 
         gcloud iam service-accounts keys create ~/key.json --iam-account <service-account-name>@<project-id>.iam.gserviceaccount.com
-
         ```
 
     2.  Add an IAM policy binding for the defined project and service account. See the [Cloud Identity and Access Management documentation](https://cloud.google.com/iam/docs/).
@@ -61,7 +57,6 @@ To access Docker images in the Google Container Registry from an environment oth
 
         ```
         kubectl create secret docker-registry <secret-name> --docker-server=<hostname> --docker-username=_json_key --docker-email=<email_id> --docker-password=<password>
-
         ```
 
         You can add this secret object in Kubernetes configuration \(YAML\) files of your deployments by using the `ImagePullSecrets` field.
@@ -70,17 +65,10 @@ To access Docker images in the Google Container Registry from an environment oth
 
         ```
         kubectl patch serviceaccount default -p "{\"imagePullSecrets\": [{\"name\": \"<secret-name>\"}]}"
-
         ```
 
-
-**Parent topic:**[Running an Application in Enterprise PKS Installed on GCP](Running%20an%20Application%20in%20PKS%20Installed%20on%20GCP)
-
-
-
-
 # Docker container registry
-We can use either VMware Harbor registry or Google Container Registry.
+We can use either Google Container Registry or VMware Harbor registry.
 
 ## Google Container Registry
 First create service account for container registry and create secret for pulling image from kubernetes.
@@ -89,9 +77,9 @@ First create service account for container registry and create secret for pullin
 Run following commands with google cloud cli on your system,
 
 * Create a GCP service account; format of account is email address
-```
-SA_EMAIL=$(gcloud iam service-accounts --format='value(email)' create k8s-gcr-auth-ro)
-```
+    ```
+    SA_EMAIL=$(gcloud iam service-accounts --format='value(email)' create k8s-gcr-auth-ro)
+    ```
 * Create the json key file and associate it with the service account
     ```
     gcloud iam service-accounts keys create k8s-gcr-auth-ro.json --iam-account=$SA_EMAIL
@@ -116,7 +104,7 @@ docker push us.gcr.io/<GCP project ID>/<image>
 * Update yaml files with secret in imagePullSecret field.
 
 ## VMWare Harbor Registry
-Download the file for the Harbor tile from Pivotal Network and import it in Ops Manager Dashboard. (Refer: https://network.pivotal.io/products/harbor-container-registry/). It will display a VMware Harbor tile in dashboard.
+Download the file for Harbor tile from Pivotal Network and import it in Ops Manager Dashboard. (Refer: [harbor-container-registry](https://network.pivotal.io/products/harbor-container-registry/)). It will display a VMware Harbor tile in dashboard.
 
 ### Setup
 * Select harbor tile and assign AZs and Networks by selecting network.
@@ -147,4 +135,4 @@ docker push <harbor_host_address>/library/<image>
 
 ## Next Steps
 
-* How to deploy TIBCO BusinessEvents application is available [here](deployments)
+* How to deploy TIBCO BusinessEvents application is available [here](Deployments)

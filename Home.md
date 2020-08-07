@@ -4,4 +4,4 @@ The **be-tools** repository provides different tools to work on TIBCO BusinessEv
 
 **See Next:** [Before You Begin](Before-You-Begin)
 
-**Note**: TIBCO BusinessEvents® alias BE
+**Note**: In the following documentation `BE` refers to `TIBCO BusinessEvents®`

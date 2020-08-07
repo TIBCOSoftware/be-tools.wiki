@@ -1,5 +1,3 @@
-# Docker Run Command Reference
-
 The `docker run` command is used for containerizing and running a TIBCO BusinessEvents application by using its Docker image.
 
 ## Syntax
