@@ -3,26 +3,32 @@ You can run any TIBCO BusinessEvents application on OpenShift Container Platform
 
 For details, see [OpenShift Container Platform documentation](https://docs.openshift.com/container-platform).
 
-## Readme for Sample Applications
+## Kubernetes Environment Setup
 
-TIBCO BusinessEvents provides readme.html files to help you in running the sample applications and components on OpenShift Container Platform. You can follow the instruction in the readme.html file to run the application, WebStudio, and TIBCO BusinessEvents Enterprise Administrator Agent by using the provided sample YAML files.
+* Setup [Azure OpenShift Cluster](Setting-Up-the-OpenShift-Container-Platform-CLI-Environment)
+* create [container registry](Setting%20Up%20an%20Azure%20Container%20Registry)
 
-The following table lists location of readme.html and sample YAML files for running sample applications and other components:
-
-| Scenario                                                     | readme.html and Sample YAML Files Location       |
-| ------------------------------------------------------------ | ------------------------------------------------ |
-| Running TIBCO BusinessEvents application \(FraudDetection\) without cache on OpenShift Container Platform | `BE_HOME\cloud\kubernetes\OpenShift\inmemory` |
-| Running TIBCO BusinessEvents applications \(FraudDetectionCache and FraudDetectionStore\) with cache on OpenShift Container Platform | `BE_HOME\cloud\kubernetes\OpenShift\cache`    |
-| Running TIBCO BusinessEvents WebStudio on OpenShift Container Platform | `BE_HOME\cloud\kubernetes\OpenShift\rms`      |
-| Running TIBCO BusinessEvents Enterprise Administration Agent for monitoring TIBCO BusinessEvents applications on OpenShift Container Platform | `BE_HOME\cloud\ubernetes\OpenShift\tea`      |
-
-## Topics
+Note: For Openshift cluster deployments, you can use `oc` or `kubectl` cli for deployments to cluster.
 
 
--   **[Running an Application on OpenShift Based Kubernetes Cluster](Running%20an%20Application%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes%20Cluster)**  
-     By using Red Hat OpenShift Container Platform, you can deploy a TIBCO BusinessEvents application in the Kubernetes cluster managed in an on-premises infrastructure.
--   **[Monitoring TIBCO BusinessEvents Applications on OpenShift Container Platform](Monitoring%20TIBCO%20BusinessEvents%20Applications%20on%20OpenShift%20Container%20Platform)**  
-    To monitor TIBCO BusinessEvents applications running on OpenShift Container Platform based Kubernetes, run TIBCO BusinessEvents Enterprise Administrator Agent container in the same Kubernetes namespace.
--   **[Running the RMS on OpenShift Container Platform](Running%20the%20RMS%20on%20OpenShift%20Container%20Platform)**  
-    To use TIBCO BusinessEvents WebStudio in OpenShift Container Platform, you must set up TIBCO BusinessEvents and Rule Management Server \(RMS\) in OpenShift Container Platform based Kubernetes.
+## Backing Store persistence setup 
+
+### Procedure
+
+1. Set up database with OpenShift Container Platform by using the CentOS based MySQL Docker image in Kubernetes.
+
+   For details, see [OpenShift Container Platform documentation](https://docs.openshift.com/container-platform/3.11/using_images/db_images/mysql.html).
+
+2. Connect to the database by using the port forwarding.
+
+   ```
+   oc port-forward <mysql_pod_name> <port_number>:<port_number>
+   ```
+
+3. Run generated SQL scripts, such as `initialize_database_mysql.sql`, `create_tables_mysql.sql`, and the project schema specific SQL script \(see *TIBCO BusinessEvents Configuration Guide*).
+
+4. Set up the provisioner for the MySQL database by creating the persistent volume and PVC.
+
+   For details about the sample YAML files for persistent volume and PVC, see [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample-Kubernetes-YAML-Files-for-Applications-with-Shared-All-Persistence).
+
 

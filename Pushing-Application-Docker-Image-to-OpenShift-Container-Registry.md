@@ -3,7 +3,9 @@ To deploy the application, you must push the application Docker image to the Ope
 **Note:** The following procedure lists sample steps to complete the task. These steps can vary based on your infrastructure setup. For details, see [Red Hat OpenShift Container Platform documentation](https://docs.openshift.com/container-platform).
 ### Prerequisites
 -   You must have the Docker image of your TIBCO BusinessEvents application, see [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image).
--   You must be logged in to OpenShift Container Platform CLI, see [Setting Up the OpenShift CLI Environment](Setting%20Up%20the%20OpenShift%20Container%20Platform%20CLI%20Environment).
+-   You must be logged in to OpenShift Container Platform CLI, see [Setting Up the OpenShift CLI Environment](Setting-Up-the-OpenShift-Container-Platform-CLI-Environment).
+
+## For Openshift Registry
 ### Procedure
 1. Get the default Docker registry details of OpenShift Container Platform by using the `oc describe` command.
 
@@ -65,10 +67,15 @@ To deploy the application, you must push the application Docker image to the Ope
    $ docker push 192.0.2.0:5000/be-project/fdcache550:01
    ```
 
-**Parent topic:** [Running an Application on OpenShift Based Kubernetes Cluster](Running%20an%20Application%20on%20OpenShift%20Container%20Platform%20Based%20Kubernetes%20Cluster)
+ ## For Azure registry
 
-**Next topics:**  
-* [Running the Application Without Backing Store on OpenShift Container Platform](Running%20the%20Application%20for%20No%20Backing%20Store%20on%20OpenShift%20Container%20Platform)
-* [Running the Application with Shared All Persistence on OpenShift Container Platform](Running%20the%20Application%20for%20Shared%20All%20Persistence%20on%20OpenShift%20Container%20Platform)
-* [Running the Application with Shared Nothing Persistence on OpenShift Container Platform](Running%20the%20Application%20with%20Shared%20Nothing%20Persistence%20on%20OpenShift%20Container%20Platform)
+ To Create an azure registry, please follow [steps](Setting%20Up%20an%20Azure%20Container%20Registry)  
 
+## Next Steps
+
+* How to deploy TIBCO BusinessEvents application is available [here](deployments)
+
+
+## Next Steps
+
+* How to deploy TIBCO BusinessEvents application is available [here](deployments)

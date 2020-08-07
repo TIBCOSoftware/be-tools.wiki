@@ -33,10 +33,10 @@ For more information about commands used in the following procedure, see [Micros
 
         ```
         $ docker images
-        
+
         REPOSITORY                   TAG                 IMAGE ID            CREATED             SIZE
         fdcache                      latest              4675398c9172        13 minutes ago      694MB
-        
+
         ```
 
     2.  Get the login server address for the Azure Container Registry by using the `az acr list` command.
@@ -55,10 +55,10 @@ For more information about commands used in the following procedure, see [Micros
 
         ```
         $ docker images
-        
+
         REPOSITORY                               TAG                 IMAGE ID            CREATED             SIZE
         mycontainerregistry.azuecr.io/fdcache    01                  4675398c9172        13 minutes ago      694MB
-        
+
         ```
 
 5.  Push the application image to your container registry by using the `docker push` command.
@@ -73,23 +73,6 @@ For more information about commands used in the following procedure, see [Micros
     az acr repository list --name <registry_login_server> --output table
     ```
 
+## Next Steps
 
-After you have created an Azure Container Registry and pushed an image to the registry, deploy the Kubernetes cluster on Microsoft Azure, see [Setting Up a Kubernetes Cluster on AKS](Setting%20Up%20a%20Kubernetes%20Cluster%20on%20AKS#).
-
-**Parent topic:**[Running an Application on Microsoft Azure Based Kubernetes Cluster](Running%20an%20Application%20on%20Microsoft%20Azure%20Based%20Kubernetes%20Cluster)
-
-**Related information**  
-
-
-[Running an Application with Shared Nothing Persistence on Azure](Running%20an%20Application%20with%20Shared%20Nothing%20Storage%20on%20Azure)
-
-[Running RMS on Azure Based Kubernetes](Running%20RMS%20on%20Azure%20Based%20Kubernetes)
-
-[Running an Application with Shared All Persistence on Azure](Running%20the%20Application%20for%20Shared%20All%20Storage%20on%20Azure)
-
-[Running the Application Without Backing Store on Azure](Running%20the%20TIBCO%20BusinessEvents%20Application%20for%20No%20Backing%20Store)
-
-[Setting up the Microsoft Azure CLI Environment](Setting%20Microsoft%20Azure%20CLI%20Environment)
-
-[Setting Up a Kubernetes Cluster on AKS](Setting%20Up%20a%20Kubernetes%20Cluster%20on%20AKS)
-
+* How to deploy TIBCO BusinessEvents application is available [here](deployments)
