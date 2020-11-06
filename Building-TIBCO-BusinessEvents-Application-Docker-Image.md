@@ -9,9 +9,9 @@ For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfil
 ### Prerequisites
 See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#preparing-for-tibco-businessevents-containerization)
 
-### Procedure
+Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker documentation User Manual on how to share resources.
 
--   Make sure `BE_HOME/cloud/docker/tests` folder is shared with the Docker Daemon. 
+### Procedure
 
 -   **Application Docker Image by Using Software Installers**
 
