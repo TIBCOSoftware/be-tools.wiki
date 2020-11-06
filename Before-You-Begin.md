@@ -43,3 +43,4 @@ Ensure that you have the following infrastructure in place:
 -   \(Optional\) For monitoring TIBCO BusinessEvents applications, install TIBCO Enterprise Administrator with the latest hotfix. For installation instructions, see [TIBCO Enterprise Administrator documentation](https://docs.tibco.com/products/tibco-enterprise-administrator).
 -   If you are running the application in a Kubernetes cluster on a cloud platform, ensure that you have an active account on that cloud platform.
 
+-   Openshift's Source-to-image toolkit downloaded and ready. See [S2I Github Page](https://github.com/openshift/source-to-image)
