@@ -26,11 +26,13 @@ Ensure that you have the following infrastructure in place:
 
     **Note:** In this guide, it is assumed that the `cloud` folder from GitHub is downloaded at BE_HOME and merged with the existing BE_HOME/cloud folder. Thus, all file paths in this guide are mentioned based on this assumption.
 
--   Installer ZIP files for the following software:
+-   Copy the necessary installer ZIP files to a directory where the build scripts can reference from (i.e. /home/tibco/installers). You will need the following software installer images:
     -   TIBCO BusinessEvents
     -   TIBCO BusinessEvents add-ons \(Optional\)
     -   TIBCO ActiveSpaces \(Optional\)
     -   TIBCO FTL \(Optional\)
+
+    **Note:** You do not need to unzip the installer images.
 
     For more details, see the `Optional Software Requirements` section in *TIBCO BusinessEvents Installation Guide* at [TIBCO BusinessEvents Documentation](https://docs.tibco.com/products/tibco-businessevents-enterprise-edition) <br>
 
