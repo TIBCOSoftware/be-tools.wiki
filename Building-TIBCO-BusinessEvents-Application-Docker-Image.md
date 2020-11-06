@@ -16,7 +16,7 @@ Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker doc
 
 -   **Marshall application artefacts ready for build**
 
-    Copy BE Application EAR and CDD file to a folder that will be referenced as the `apps-artifact-directory` value.
+    Copy BE Application EAR, CDD and any 3rd Party JAR files to a folder that will be referenced as the `apps-artifact-directory` value.
 
 -   **Application Docker Image by Using Software Installers**
 
