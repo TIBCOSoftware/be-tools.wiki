@@ -11,7 +11,12 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#prepa
 
 Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker documentation User Manual on how to share resources.
 
+
 ### Procedure
+
+-   **Marshall application artefacts ready for build**
+
+    Copy BE Application EAR and CDD file to a folder that will be referenced as the <apps-artifact-directory> value.
 
 -   **Application Docker Image by Using Software Installers**
 
