@@ -11,6 +11,8 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#prepa
 
 ### Procedure
 
+-   Make sure `BE_HOME/cloud/docker/tests` folder is shared with the Docker Daemon. 
+
 -   **Application Docker Image by Using Software Installers**
 
     Go to the `BE_HOME/cloud/docker/bin` folder and run the `build_app_image` application Docker image building script.
