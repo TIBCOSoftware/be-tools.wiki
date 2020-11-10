@@ -26,7 +26,7 @@ Ensure that you have the following infrastructure in place:
 
     **Note:** In this guide, it is assumed that the `cloud` folder from GitHub is downloaded at BE_HOME and merged with the existing BE_HOME/cloud folder. Thus, all file paths in this guide are mentioned based on this assumption.
 
--   Copy the necessary installer ZIP files to a directory where the build scripts can reference from (i.e. /home/tibco/installers). You will need the following software installer images:
+-   Copy the necessary installer ZIP files to a directory where the build scripts can reference from (i.e. /home/tibco/installers). You will need the following software installers:
     -   TIBCO BusinessEvents
     -   TIBCO BusinessEvents add-ons \(Optional\)
     -   TIBCO ActiveSpaces \(Optional\)
