@@ -4,6 +4,8 @@ You can containerize a TIBCO BusinessEvents application by using Docker. You can
 
 Before you begin, see TIBCO BusinessEvents Readme for supported versions of Docker and cloud platforms.
 
+These scripts have been tested on TIBCO BusinessEvents versions 5.6.1 and 6.0
+
 ## Concepts
 
 Before you begin, you must be familiar with the following concepts and services:
