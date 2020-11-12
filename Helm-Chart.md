@@ -18,7 +18,7 @@ cd cloud/kubernetes
 helm dep update ./helm
 ```
 
-* cpType → Refers to Cloud provider type.
+* cpType → Refers to Cloud provider type. Use this flag for deployments in azure and fargate. For other cloudproviders it is not required
 * cmType → Refers to Cluster management type.
 * omType → Refers to Object manage type.
 * bsType → Refers to Backing Store type.
