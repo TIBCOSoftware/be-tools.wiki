@@ -4,7 +4,7 @@ You can containerize a TIBCO BusinessEvents application by using Docker. You can
 
 Before you begin, see TIBCO BusinessEvents Readme for supported versions of Docker and cloud platforms.
 
-These scripts have been tested on TIBCO BusinessEvents versions 5.6.1 and 6.0
+These scripts have been tested on TIBCO BusinessEvents versions 5.6.1, 6.0.0 and 6.1.0
 
 ## Concepts
 
@@ -45,4 +45,4 @@ Ensure that you have the following infrastructure in place:
 -   \(Optional\) For monitoring TIBCO BusinessEvents applications, install TIBCO Enterprise Administrator with the latest hotfix. For installation instructions, see [TIBCO Enterprise Administrator documentation](https://docs.tibco.com/products/tibco-enterprise-administrator).
 -   If you are running the application in a Kubernetes cluster on a cloud platform, ensure that you have an active account on that cloud platform.
 
--   Openshift's Source-to-image toolkit downloaded and ready. See [S2I Github Page](https://github.com/openshift/source-to-image)
+-   Openshift's Source-to-image toolkit can be downloaded from [here](https://github.com/openshift/source-to-image#installation). This toolkit is used to build TIBCO BusinessEvents application image from TIBCO BusinessEvents S2I Builder image.

@@ -18,7 +18,7 @@ cd cloud/kubernetes
 helm dep update ./helm
 ```
 
-* cpType → Refers to Cloud provider type. Use this flag for deployments in azure and fargate. For other cloudproviders it is not required
+* cpType → Refers to Cloud provider type.Use this flag for awsfargate deployments. For other cloudproviders it is not required.
 * cmType → Refers to Cluster management type.
 * omType → Refers to Object manage type.
 * bsType → Refers to Backing Store type.
@@ -30,17 +30,22 @@ Following table illustrates how to use helm switches to select particular deploy
 | ------------- | :---: | :---: | :---: | :---: |
 | Unclustered Inmemory *   |  unclustered      | inmemory       |  na      | na          |
 | Unclustered store AS4             | unclustered        |  store      | na       | AS4          |
-| Unclustered store Cassandra              | unclustered       | store       |na        | Cassandra          |
-| clustered store AS4                           | FTL      | store       | na        | AS4          |
-| clustered store Cassandra              | FTL       | store       | na         | Cassandra          |
-| clustered Cache AS2 None *                        | AS2      | cache       | None        | na          |
-| clustered Cache AS2 sharednothing *                            | AS2       | cache       | sharednothing       |  na         |
-| clustered Cache AS2 store *                           |AS2       | cache       | store        |  RDBMS         |
-| clustered Cache FTL None                          | FTL      | cache       | None       |   na        |
-| clustered Cache FTL sharednothing                           |FTL       | cache       | sharednothing       | na           |
-| clustered Cache FTL store RDBMS              |  FTL      |  cache      | store       | RDBMS          |
-| clustered Cache FTL store AS4              | FTL       | cache       | store       | AS4          |
-| clustered Cache FTL store Cassandra              |  FTL      | cache       | store       | Cassandra          |
+| Unclustered store Cassandra              | unclustered       | store       |na        | cassandra          |
+| clustered store AS4                           | ftl      | store       | na        | as4          |
+| clustered store Cassandra              | ftl       | store       | na         | cassandra          |
+| clustered Cache AS2 None *                        | as2      | cache       | none        | na          |
+| clustered Cache AS2 sharednothing *                            | as2       | cache       | sharednothing       |  na         |
+| clustered Cache AS2 store *                           |as2       | cache       | store        |  rdbms         |
+| clustered Cache FTL None                          | ftl      | cache       | none       |   na        |
+| clustered Cache FTL sharednothing                           |ftl       | cache       | sharednothing       | na           |
+| clustered Cache FTL store RDBMS              |  ftl      |  cache      | store       | rdbms          |
+| clustered Cache FTL store AS4              | ftl       | cache       | store       | as4          |
+| clustered Cache FTL store Cassandra              |  ftl      | cache       | store       | cassandra          |
+| clustered Cache IGNITE None                          | ignite      | cache       | none       |   na        |
+| clustered Cache IGNITE sharednothing                           |ignite       | cache       | sharednothing       | na           |
+| clustered Cache IGNITE store RDBMS              |  ignite      |  cache      | store       | rdbms          |
+| clustered Cache IGNITE store AS4              | ignite       | cache       | store       | as4          |
+| clustered Cache IGNITE store Cassandra              |  ignite      | cache       | store       | cassandra          |
 
 
 **Key Points** :

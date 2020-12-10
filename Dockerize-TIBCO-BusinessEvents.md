@@ -6,13 +6,40 @@ A TIBCO BusinessEvents application comprises a common TIBCO BusinessEvents runti
 
 ## Docker Scripts with BusinessEvents
 
-TIBCO BusinessEvents provides the following scripts for building images of TIBCO BusinessEvents application and its components at `BE_HOME\cloud\docker\bin`:
+TIBCO BusinessEvents provides the `build_image` script for building images of TIBCO BusinessEvents application and its components at `BE_HOME\cloud\docker`. Use the `--image-type` as below for the respective images:
 
--   `build_app_image` - Script to build the Docker image for your TIBCO BusinessEvents application.
--   `build_rms_image` - Script to build the Docker image for RMS.
--   `build_teagent_image` - Script to build the Docker image for TIBCO BusinessEvents Enterprise Administrator Agent.
+-   `app` - To build the Docker image for your TIBCO BusinessEvents application.
+-   `s2ibuilder` - To build the S2i Docker image for your TIBCO BusinessEvents application.
+-   `rms` - To build the Docker image for RMS.
+-   `teagent` - To build the Docker image for TIBCO BusinessEvents Enterprise Administrator Agent.
 
-These scripts use the platform-specific Dockerfiles bundled with TIBCO BusinessEvents at BE_HOME\cloud\docker\bin. For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile%20for%20TIBCO%20BusinessEvents).
+`build_image` script uses the platform-specific Dockerfiles bundled with TIBCO BusinessEvents at BE_HOME\cloud\docker\dockerfiles. For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile%20for%20TIBCO%20BusinessEvents).
+
+Note: The DOCKER_BUILDKIT is enabled in the `build_image` script for better build time. It can be disabled by using `export DOCKER_BUILDKIT=0`. Buildkit is available for Docker 18.09 or higher versions.
+
+```sh
+Usage: build_image.sh
+
+ [-i/--image-type]    :    Type of the image to build ("app"|"rms"|"teagent"|"s2ibuilder") [required]
+                           Note: For s2ibuilder image usage refer to be-tools wiki.
+
+ [-a/--app-location]  :    Path to BE application where cdd, ear & optional supporting jars are present [required if --image-type is "app"]
+
+ [-s/--source]        :    Path to BE_HOME or TIBCO installers (BusinessEvents, Activespaces or FTL) are present (default "../../")
+
+ [-t/--tag]           :    Name and optionally a tag in the 'name:tag' format [optional]
+
+ [-d/--docker-file]   :    Dockerfile to be used for generating image [optional]
+
+ [--gv-provider]      :    Name of GV provider to be included in the image ("consul"|"http"|"custom") [optional]
+                           Note: This flag is ignored if --image-type is "teagent"
+
+ [--disable-tests]    :    Disables docker unit tests on created image (applicable only for "app" and "s2ibuilder" image types) [optional]
+
+ [-h/--help]          :    Print the usage of script [optional]
+
+ NOTE : supply long options with '='
+```
 
 ## Containerizing TIBCO BusinessEvents Application and Components
 
