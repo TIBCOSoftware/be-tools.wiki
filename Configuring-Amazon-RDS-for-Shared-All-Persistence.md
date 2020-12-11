@@ -23,7 +23,7 @@ Check Amazon [Relational Database Service \(RDS\) prerequisites](http://docs.aws
 
 6. Create BusinessEvents application docker image locally on any machine and push it to the Docker registry.
 
-   See [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing%20TIBCO%20BusinessEvents%20Application%20in%20Docker) for more details on how to do it.
+   See [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing-TIBCO-BusinessEvents-Application-in-Docker) for more details on how to do it.
 
 7. Pull this BusinessEvents application docker image on all Amazon EC2 instances.
 
@@ -59,9 +59,9 @@ Check Amazon [Relational Database Service \(RDS\) prerequisites](http://docs.aws
 12. Restart all stopped containers and check that the data is recovered in cache containers.
 
 
-**Parent topic:** [Setting Up BusinessEvents Multihost Clustering on Amazon EC2 Instances Using Docker](Setting%20up%20BusinessEvents%20Multihost%20Clustering%20on%20Amazon%20EC2%20Instances%20Using%20Docker)
+**Parent topic:** [Setting Up BusinessEvents Multihost Clustering on Amazon EC2 Instances Using Docker](Setting-Up-BusinessEvents-Multihost-Clustering-on-Amazon-EC2-Instances-Using-Docker)
 
-**Previous topic:** [Setting Up Standalone Amazon EC2 Instances](Setting%20Up%20Standalone%20Amazon%20EC2%20Instances)
+**Previous topic:** [Setting Up Standalone Amazon EC2 Instances](Setting-Up-Standalone-Amazon-EC2-Instances)
 
-**Next topic:** [Configuring Amazon EFS for Shared Nothing Persistence](Configuring%20Amazon%20EFS%20for%20Shared%20Nothing%20Persistence)
+**Next topic:** [Configuring Amazon EFS for Shared Nothing Persistence](Configuring-Amazon-EFS-for-Shared-Nothing-Persistence)
 

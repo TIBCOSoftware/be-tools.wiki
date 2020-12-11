@@ -109,5 +109,5 @@ oc login $apiServer -u kubeadmin -p <kubeadmin password>
 
 ## Setup Azure registry
 
- To Create an azure registry, see [setup azure registry](Setting%20Up%20an%20Azure%20Container%20Registry) 
+ To Create an azure registry, see [setup azure registry](Setting-Up-an-Azure-Container-Registry) 
 

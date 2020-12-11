@@ -26,5 +26,5 @@ Create a file system for fargate referring to **Amazon EFS access points** secti
         eksctl delete cluster --name ${CLUSTER_NAME}
 ```        
 
-**Next topic**: Continue to [Setup Registry](Setting%20Up%20an%20AWS%20Container%20Registry)
+**Next topic**: Continue to [Setup Registry](Setting-Up-an-AWS-Container-Registry)
 

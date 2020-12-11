@@ -91,5 +91,5 @@ Where:
 
 For more details about the `docker run` command, see [Docker Documentation](https://docs.docker.com/engine/reference/commandline/run/).
 
-**Parent topic:**[Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents)
+**Parent topic:**[Dockerize TIBCO BusinessEvents](Dockerize-TIBCO-BusinessEvents)
 

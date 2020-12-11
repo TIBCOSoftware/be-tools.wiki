@@ -49,7 +49,7 @@
     kubectl create -f Statefulsets-mysql.yaml
     ```        
 
-* For example, create the following Kubernetes objects by using the sample YAML files mentioned in [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample%20Kubernetes%20Resource%20Files%20for%20Shared%20All%20Storage#).
+* For example, create the following Kubernetes objects by using the sample YAML files mentioned in [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample-Kubernetes-Resource-Files-for-Shared-All-Storage#).
 
     ```
 
@@ -101,4 +101,4 @@
 
 * See [Testing](Testing)
 
-**Parent topic:**[Running an Application](Running%20an%20Application)
+**Parent topic:**[Running an Application](Running-an-Application)

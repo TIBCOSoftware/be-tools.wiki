@@ -24,7 +24,7 @@
     kubectl create -f persistent-volume.yaml
     ```
 
-* For example, create the following Kubernetes objects by using the sample YAML files mentioned in [Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample%20YAML%20Files%20for%20Applications%20with%20Shared%20Nothing%20Persistence#).
+* For example, create the following Kubernetes objects by using the sample YAML files mentioned in [Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample-YAML-Files-for-Applications-with-Shared-Nothing-Persistence#).
 
     ```
 
@@ -72,4 +72,4 @@
 
   * See [Testing](Testing)
 
-**Parent topic:**[Running an Application](Running%20an%20Application)
+**Parent topic:**[Running an Application](Running-an-Application)

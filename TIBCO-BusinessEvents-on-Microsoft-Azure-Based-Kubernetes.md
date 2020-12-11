@@ -7,5 +7,5 @@ Microsoft Azure provides two storage options for persistent volumes:
 
 For more information about Kubernetes concepts and Microsoft Azure, see [Azure Kubernetes Service documentation](https://docs.microsoft.com/en-us/azure/aks/).
 
-**Next Topic**: Continue to az cli [setup](Setting%20Microsoft%20Azure%20CLI%20Environment)
+**Next Topic**: Continue to az cli [setup](Setting-Microsoft-Azure-CLI-Environment)
 

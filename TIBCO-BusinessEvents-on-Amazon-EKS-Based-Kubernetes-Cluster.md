@@ -22,5 +22,5 @@ eksctl delete cluster --name <cluster-name>
 kubectl get services
 ```
 
-**Next Topic**: [Registry](Setting%20Up%20an%20AWS%20Container%20Registry)
+**Next Topic**: [Registry](Setting-Up-an-AWS-Container-Registry)
 

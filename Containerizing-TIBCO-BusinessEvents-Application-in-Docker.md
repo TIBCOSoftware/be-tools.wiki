@@ -6,7 +6,7 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#prepa
 ### Procedure
 1.  Build the TIBCO BusinessEvents application Docker image using the script provided by TIBCO BusinessEvents.
 
-    See [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image).
+    See [Building TIBCO BusinessEvents Application Docker Image](Building-TIBCO-BusinessEvents-Application-Docker-Image).
 
 2.  \(*Linux containers only*\) Create a network bridge for internal communication among Docker images by using the following command.
 
@@ -18,8 +18,8 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#prepa
 
 3.  Run the TIBCO BusinessEvents application image in Docker.
 
-    See [Running a TIBCO BusinessEvents Application in Docker](Running%20TIBCO%20BusinessEvents%20Application%20in%20Docker).
+    See [Running a TIBCO BusinessEvents Application in Docker](Running-TIBCO-BusinessEvents-Application-in-Docker).
 
 
-**Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents)
+**Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize-TIBCO-BusinessEvents)
 

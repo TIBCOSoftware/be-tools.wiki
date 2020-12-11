@@ -3,7 +3,7 @@ You can run any TIBCO BusinessEvents application on OpenShift Container Platform
 ## Kubernetes Environment Setup
 
 * Setup [Azure OpenShift Cluster](Setting-Up-the-OpenShift-Container-Platform-CLI-Environment)
-* Create [Container registry](Setting%20Up%20an%20Azure%20Container%20Registry)
+* Create [Container registry](Setting-Up-an-Azure-Container-Registry)
 
 Note: For Openshift cluster deployments, you can use `oc` or `kubectl` cli for deployments to cluster.
 

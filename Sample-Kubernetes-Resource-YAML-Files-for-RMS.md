@@ -23,16 +23,16 @@ The following tables list the sample Kubernetes object specification files provi
 |berms-service.yaml|Discovery node service|Service \(LoadBalancer/External\)|Set up the service to externally connect to the RMS node. Specify the label of the RMS node as the value of `selector`. Specify the `protocol` and `port` to connect to this service.|
 |bejmx-service.yaml|JMX service|Service \(Internal\)|Set up the service for RMS to connect to the JMX port of the inference agent. Set up the label of the inference agent as the value of the `selector` variable for connection. Specify the `protocol` and `port` to connect to this service.|
 
-**Parent topic:**[Appendix: Sample YAML Files for Kubernetes Cluster](Sample%20YAML%20Files%20for%20Kubernetes%20Cluster)
+**Parent topic:**[Appendix: Sample YAML Files for Kubernetes Cluster](Sample-YAML-Files-for-Kubernetes-Cluster)
 
 **Related information**  
 
 
-[Sample Kubernetes YAML Files for Applications without Backing Store](Sample%20YAML%20Files%20for%20Applications%20without%20a%20Backing%20Store)
+[Sample Kubernetes YAML Files for Applications without Backing Store](Sample-YAML-Files-for-Applications-without-a-Backing-Store)
 
-[Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample%20YAML%20Files%20for%20Applications%20with%20Shared%20Nothing%20Persistence)
+[Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample-YAML-Files-for-Applications-with-Shared-Nothing-Persistence)
 
 [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample-Kubernetes-YAML-Files-for-Applications-with-Shared-All-Persistence)
 
-[Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample%20YAML%20Files%20for%20TIBCO%20BusinessEvents%20Enterprise%20Administrator%20Agent)
+[Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample-YAML-Files-for-TIBCO-BusinessEvents-Enterprise-Administrator-Agent)
 

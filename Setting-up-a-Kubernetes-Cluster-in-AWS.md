@@ -47,5 +47,5 @@ Set up a Kubernetes cluster with AWS for running TIBCO BusinessEvents® applicat
     Node and master must be in ready state. The `kops` utility stores the connection information at ~/.kops/config, and `kubectl` uses the connection information to connect to the cluster.
 
 
-**Next topic**: Continue to [Setup Registry](Setting%20Up%20an%20AWS%20Container%20Registry)
+**Next topic**: Continue to [Setup Registry](Setting-Up-an-AWS-Container-Registry)
 

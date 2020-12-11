@@ -1,9 +1,9 @@
 TIBCO BusinessEvents provides `build_image` script file to build the RMS Docker image by using bundled Dockerfiles. You can build the Docker image either by using existing TIBCO BusinessEvents installation \(BE_HOME\) from your computer or by using the software installer of TIBCO BusinessEvents and other required products.
 
-For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile%20for%20TIBCO%20BusinessEvents).
+For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile-for-TIBCO-BusinessEvents).
 
 ### Prerequisites
-See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin#preparing-for-tibco-businessevents-containerization)
+See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#preparing-for-tibco-businessevents-containerization)
 
 ### Procedure
 
@@ -38,6 +38,6 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin#p
 **Note:** For the Windows platform, use `build_image.bat` script and enclose all arguments in double quotes \("\).
 
 ### What to do Next
-[Running RMS in Docker](Running%20RMS%20in%20Docker)
+[Running RMS in Docker](Running-RMS-in-Docker)
 
 **Parent topic:** [Containerizing RMS by Using Docker](Containerizing-RMS-by-Using-Docker)

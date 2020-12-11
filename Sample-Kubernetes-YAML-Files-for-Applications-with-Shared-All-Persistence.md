@@ -25,11 +25,11 @@ The following tables list the sample database and common Kubernetes object speci
 |beinferenceagent.yaml|Inference agent node|Deployment|Set up an inference agent with the application Docker container for connecting to external APIs. Specify the application Docker image to create the container. Provide a label to the deployment which the inference agent service can use as `selector`. Specify at least one replica of the inference agent node. Connect to the discovery node service using the discovery protocol and port specified in the discovery node service. Provide database connection values for the global variables, that are used in the application, using the ConfigMap environment variables.|
 |befdservice.yaml|Inference agent service|Service \(LoadBalancer/External\)|Set up an external service to connect to the inference agent. Specify label of the inference agent as `selector` for the service. Specify the `protocol` and `port` to connect to this service externally.|
 
-**Parent topic:** [Appendix: Sample YAML Files for Kubernetes Cluster](Sample%20YAML%20Files%20for%20Kubernetes%20Cluster)
+**Parent topic:** [Appendix: Sample YAML Files for Kubernetes Cluster](Sample-YAML-Files-for-Kubernetes-Cluster)
 
 **Related topics:**  
-* [Sample Kubernetes YAML Files for Applications without Backing Store](Sample%20YAML%20Files%20for%20Applications%20without%20a%20Backing%20Store)
-* [Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample%20YAML%20Files%20for%20Applications%20with%20Shared%20Nothing%20Persistence)
-* [Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample%20YAML%20Files%20for%20TIBCO%20BusinessEvents%20Enterprise%20Administrator%20Agent)
-* [Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS)
+* [Sample Kubernetes YAML Files for Applications without Backing Store](Sample-YAML-Files-for-Applications-without-a-Backing-Store)
+* [Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample-YAML-Files-for-Applications-with-Shared-Nothing-Persistence)
+* [Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample-YAML-Files-for-TIBCO-BusinessEvents-Enterprise-Administrator-Agent)
+* [Sample Kubernetes YAML Files for RMS](Sample-Kubernetes-Resource-YAML-Files-for-RMS)
 

@@ -45,7 +45,7 @@
 
 9.  Create BusinessEvents application docker image locally on any machine and push it to docker registry.
 
-    See [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing%20TIBCO%20BusinessEvents%20Application%20in%20Docker) for more details on how to do it.
+    See [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing-TIBCO-BusinessEvents-Application-in-Docker) for more details on how to do it.
 
 10. Pull this BusinessEvents application docker image on all Amazon EC2 instances.
 
@@ -81,7 +81,7 @@
 15. Restart all stopped containers and check that the data is recovered in cache containers.
 
 
-**Parent topic:** [Setting Up BusinessEvents Multihost Clustering on Amazon EC2 Instances Using Docker](Setting%20up%20BusinessEvents%20Multihost%20Clustering%20on%20Amazon%20EC2%20Instances%20Using%20Docker)
+**Parent topic:** [Setting Up BusinessEvents Multihost Clustering on Amazon EC2 Instances Using Docker](Setting-Up-BusinessEvents-Multihost-Clustering-on-Amazon-EC2-Instances-Using-Docker)
 
-**Previous topic:** [Configuring Amazon RDS for Shared All Persistence](Configuring%20Amazon%20RDS%20for%20Shared%20All%20Persistence)
+**Previous topic:** [Configuring Amazon RDS for Shared All Persistence](Configuring-Amazon-RDS-for-Shared-All-Persistence)
 

@@ -7,7 +7,7 @@
     For details about describing Kubernetes objects in a YAML file, see the [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). 
 
 
-* For example, create the following Kubernetes objects by using the sample YAML files mentioned in [Sample Kubernetes YAML Files for Applications without Backing Store](Sample%20YAML%20Files%20for%20Applications%20without%20a%20Backing%20Store).
+* For example, create the following Kubernetes objects by using the sample YAML files mentioned in [Sample Kubernetes YAML Files for Applications without Backing Store](Sample-YAML-Files-for-Applications-without-a-Backing-Store).
 
     ```
     kubectl create -f bediscoverynode.yaml
@@ -39,4 +39,4 @@
 
 * See [Testing](Testing)
 
-**Parent topic:** [Running an Application](Running%20an%20Application)
+**Parent topic:** [Running an Application](Running-an-Application)

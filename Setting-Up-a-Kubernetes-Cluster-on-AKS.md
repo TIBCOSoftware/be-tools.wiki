@@ -39,5 +39,5 @@ Azure Kubernetes Services \(AKS\) manages the Kubernetes environment and provide
     kubectl get nodes
     ```
 
-**Next Topic** [Setting Up an Azure Container Registry](Setting%20Up%20an%20Azure%20Container%20Registry).
+**Next Topic** [Setting Up an Azure Container Registry](Setting-Up-an-Azure-Container-Registry).
 

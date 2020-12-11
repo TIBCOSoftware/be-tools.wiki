@@ -4,7 +4,7 @@ You can build the Docker image either by using existing TIBCO BusinessEvents ins
 
 ### Prerequisites
 
-See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin#preparing-for-tibco-businessevents-containerization)
+See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#preparing-for-tibco-businessevents-containerization)
 
 ## Procedure
 
@@ -41,7 +41,7 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin#p
 
 Run the TIBCO BusinessEvents Enterprise Administrator Agent Docker image in Kubernetes based on your preferred cloud platform. For details, see:
 
--   [Monitoring TIBCO BusinessEvents Applications](Monitoring%20TIBCO%20BusinessEvents%20Applications)
+-   [Monitoring TIBCO BusinessEvents Applications](Monitoring-TIBCO-BusinessEvents-Applications)
 
-**Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents)
+**Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize-TIBCO-BusinessEvents)
 

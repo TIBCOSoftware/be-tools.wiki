@@ -91,5 +91,5 @@ By default the following ports are exposed by the TIBCO BusinessEvents Dockerfil
 
 These ports can be mapped during Docker run.
 
-**Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize%20TIBCO%20BusinessEvents)
+**Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize-TIBCO-BusinessEvents)
 

@@ -32,7 +32,10 @@ For AWS Fargate cluster
          
         
    *  Option 2: Create Load Balancer and target groups for beservice from [here](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-application-load-balancer.html)  
-
+       * In configuring Target Group section ,set Target type to IP.
+       * While configuring Targets, Register targets for IP using the beservice endpoint.Run `kubectl describe service/beservice` Endpoints.  
+       * Configure the Load balancer security group and Cluster security group for allowing traffic.
+ 
 **Notes**:
 
 * If the beservice port type is Nodeport, application is accessed with `<k8s-node-ip>:<external-be-serviceport>`

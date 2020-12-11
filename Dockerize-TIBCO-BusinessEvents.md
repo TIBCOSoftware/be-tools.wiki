@@ -13,7 +13,7 @@ TIBCO BusinessEvents provides the `build_image` script for building images of TI
 -   `rms` - To build the Docker image for RMS.
 -   `teagent` - To build the Docker image for TIBCO BusinessEvents Enterprise Administrator Agent.
 
-`build_image` script uses the platform-specific Dockerfiles bundled with TIBCO BusinessEvents at BE_HOME\cloud\docker\dockerfiles. For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile%20for%20TIBCO%20BusinessEvents).
+`build_image` script uses the platform-specific Dockerfiles bundled with TIBCO BusinessEvents at BE_HOME\cloud\docker\dockerfiles. For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile-for-TIBCO-BusinessEvents).
 
 Note: The DOCKER_BUILDKIT is enabled in the `build_image` script for better build time. It can be disabled by using `export DOCKER_BUILDKIT=0`. Buildkit is available for Docker 18.09 or higher versions.
 
@@ -45,7 +45,7 @@ Usage: build_image.sh
 
 To deploy and run different TIBCO BusinessEvents components in Docker, see the following topics:
 
--   [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing%20TIBCO%20BusinessEvents%20Application%20in%20Docker)
+-   [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing-TIBCO-BusinessEvents-Application-in-Docker)
 -   [Containerizing RMS by Using Docker](Containerizing-RMS-by-Using-Docker)
--   [Building TIBCO BusinessEvents Enterprise Administrator Agent Docker Image](Building%20TIBCO%20BusinessEvents%20Enterprise%20Administrator%20Agent%20Docker%20Image)
+-   [Building TIBCO BusinessEvents Enterprise Administrator Agent Docker Image](Building-TIBCO-BusinessEvents-Enterprise-Administrator-Agent-Docker-Image)
 

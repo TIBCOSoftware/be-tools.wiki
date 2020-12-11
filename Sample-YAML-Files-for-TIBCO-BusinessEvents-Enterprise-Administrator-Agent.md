@@ -10,15 +10,15 @@ The following tables list the sample database and common Kubernetes object speci
 |beteagentinternalservice.yaml|TIBCO BusinessEvents Enterprise Administrator Agent node service|Service \(Internal\)|Set up an internal service for connecting TIBCO Enterprise Administrator server to TIBCO BusinessEvents Enterprise Administrator Agent. Specify the label of the TIBCO BusinessEvents Enterprise Administrator Agent node as `selector`. Specify the `protocol` and `port` that is used by other nodes to connect to this service.|
 |k8s-authorization.yaml|Authorization|ClusterRoleBinding|Assign roles to the users in TIBCO Enterprise Administrator in the same Kubernetes namespace.|
 
-**Parent topic:**[Appendix: Sample YAML Files for Kubernetes Cluster](Sample%20YAML%20Files%20for%20Kubernetes%20Cluster)
+**Parent topic:**[Appendix: Sample YAML Files for Kubernetes Cluster](Sample-YAML-Files-for-Kubernetes-Cluster)
 
 **Related topics:**  
 
-* [Sample Kubernetes YAML Files for Applications without Backing Store](Sample%20YAML%20Files%20for%20Applications%20without%20a%20Backing%20Store)
+* [Sample Kubernetes YAML Files for Applications without Backing Store](Sample-YAML-Files-for-Applications-without-a-Backing-Store)
 
-* [Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample%20YAML%20Files%20for%20Applications%20with%20Shared%20Nothing%20Persistence)
+* [Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample-YAML-Files-for-Applications-with-Shared-Nothing-Persistence)
 
 * [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample-Kubernetes-YAML-Files-for-Applications-with-Shared-All-Persistence)
 
-* [Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS)
+* [Sample Kubernetes YAML Files for RMS](Sample-Kubernetes-Resource-YAML-Files-for-RMS)
 

@@ -43,4 +43,4 @@ This section provisions new Kubernetes cluster using the TKGI you have created i
 * Run kubectl cluster-info command to confirm access to the cluster using the Kubernetes CLI.
 
 
-**[Next]**: Continue to setup [container registry](Setting%20up%20Google%20Container%20Registry)
+**[Next]**: Continue to setup [container registry](Setting-up-Google-Container-Registry)

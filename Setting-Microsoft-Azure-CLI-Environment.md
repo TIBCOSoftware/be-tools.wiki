@@ -16,7 +16,7 @@ You must have a Microsoft Azure account with an active subscription. If required
 
     For details, see [Get started with Azure CLI](https://docs.microsoft.com/en-us/cli/azure/get-started-with-azure-cli?view=azure-cli-latest).
 
-**Next Topic**: Continue to setup [cluster](Setting%20Up%20a%20Kubernetes%20Cluster%20on%20AKS)
+**Next Topic**: Continue to setup [cluster](Setting-Up-a-Kubernetes-Cluster-on-AKS)
 
 
 

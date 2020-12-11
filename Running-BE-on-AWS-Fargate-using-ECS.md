@@ -2,7 +2,7 @@ Setup Fargate ECS Cluster using below steps
 
 ## Pre-requisites
 
-* Docker image of TIBCO Business Events. For regsitry [setup](Setting%20Up%20an%20AWS%20Container%20Registry)
+* Docker image of TIBCO Business Events. For regsitry [setup](Setting-Up-an-AWS-Container-Registry)
 * AWS Fargate requires IAM role for your task definition.
 * Create [IAM role and policy](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task-iam-roles.html)
 

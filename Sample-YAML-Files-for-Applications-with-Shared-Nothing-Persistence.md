@@ -18,11 +18,11 @@ The following tables list Kubernetes object specification files provided for clo
 |beinferenceagent.yaml|Inference agent node|StatefulSet|Set up an inference agent of the application Docker container for connecting to external APIs. Specify the application Docker image to create the container. Provide a label to the StatefulSet which the inference agent service can use as `selector`. Specify at least one replica of the inference agent node. Connect to the discovery node service using the discovery protocol and port specified in the discovery node service. Also, specify the details of the persistent volume claims based on the storage used by the cloud platform.|
 |befdservice.yaml|Inference agent service|Service \(LoadBalancer/External\)|Set up an external service to connect to the inference agent. Set the `selector` value as the label of the inference agent defined in beinferenceagent.yaml. Specify `protocol` and `port` to connect to this service externally.|
 
-**Parent topic:** [Appendix: Sample YAML Files for Kubernetes Cluster](Sample%20YAML%20Files%20for%20Kubernetes%20Cluster)
+**Parent topic:** [Appendix: Sample YAML Files for Kubernetes Cluster](Sample-YAML-Files-for-Kubernetes-Cluster)
 
 **Related topics:**  
-* [Sample Kubernetes YAML Files for Applications without Backing Store](Sample%20YAML%20Files%20for%20Applications%20without%20a%20Backing%20Store)
+* [Sample Kubernetes YAML Files for Applications without Backing Store](Sample-YAML-Files-for-Applications-without-a-Backing-Store)
 * [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample-Kubernetes-YAML-Files-for-Applications-with-Shared-All-Persistence)
-* [Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample%20YAML%20Files%20for%20TIBCO%20BusinessEvents%20Enterprise%20Administrator%20Agent)
-* [Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS)
+* [Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample-YAML-Files-for-TIBCO-BusinessEvents-Enterprise-Administrator-Agent)
+* [Sample Kubernetes YAML Files for RMS](Sample-Kubernetes-Resource-YAML-Files-for-RMS)
 

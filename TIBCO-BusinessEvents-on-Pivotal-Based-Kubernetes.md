@@ -4,8 +4,8 @@ You can use Enterprise Pivotal Container Service \(PKS\) on Google Cloud Platfor
 
 ## Kubernetes Environment Setup
 
-* Setup [PKS GCP kubernetes Cluster](Setting%20up%20a%20Kubernetes%20Cluster%20With%20Enterprise%20PKS)
-* Create [container registry](Setting%20up%20Google%20Container%20Registry)
+* Setup [PKS GCP kubernetes Cluster](Setting-up-a-Kubernetes-Cluster-With-Enterprise-PKS)
+* Create [container registry](Setting-up-Google-Container-Registry)
 
 ## Application Deployment
 

@@ -4,8 +4,8 @@ Alternatively, you can also use VMware Harbor Registry to store and manage appli
 
 To access Docker images in the Google Container Registry from an environment other than GCP, set up a secret object \(containing the credential information\) for Kubernetes. You can use this secret object in Kubernetes object specification \(YAML\) files for your deployment.
 
--   See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin)
--   Docker image of your TIBCO BusinessEvents application. See [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image).
+-   See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin)
+-   Docker image of your TIBCO BusinessEvents application. See [Building TIBCO BusinessEvents Application Docker Image](Building-TIBCO-BusinessEvents-Application-Docker-Image).
 -   Download and install the following CLIs on your system:
 
     

@@ -16,13 +16,13 @@ The following tables list Kubernetes object specification files provided for clo
 
 The following diagram shows the connections between different Kubernetes objects defined by using the sample YAML files \(listed in the previous table\) for deploying TIBCO BusinessEvents application without backing store.
 
-![](Kubernetes%20(application%20without%20backing%20store).png "Kubernetes Cluster Diagram for an Application without Backing Store ")
+![](Kubernetes-(application-without-backing-store).png "Kubernetes Cluster Diagram for an Application without Backing Store ")
 
-**Parent topic:**[Appendix: Sample YAML Files for Kubernetes Cluster](Sample%20YAML%20Files%20for%20Kubernetes%20Cluster)
+**Parent topic:**[Appendix: Sample YAML Files for Kubernetes Cluster](Sample-YAML-Files-for-Kubernetes-Cluster)
 
 **Related topics:**  
-* [Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample%20YAML%20Files%20for%20Applications%20with%20Shared%20Nothing%20Persistence)
+* [Sample Kubernetes YAML Files for Applications with Shared Nothing Persistence](Sample-YAML-Files-for-Applications-with-Shared-Nothing-Persistence)
 * [Sample Kubernetes YAML Files for Applications with Shared All Persistence](Sample-Kubernetes-YAML-Files-for-Applications-with-Shared-All-Persistence)
-* [Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample%20YAML%20Files%20for%20TIBCO%20BusinessEvents%20Enterprise%20Administrator%20Agent)
-* [Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS)
+* [Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample-YAML-Files-for-TIBCO-BusinessEvents-Enterprise-Administrator-Agent)
+* [Sample Kubernetes YAML Files for RMS](Sample-Kubernetes-Resource-YAML-Files-for-RMS)
 

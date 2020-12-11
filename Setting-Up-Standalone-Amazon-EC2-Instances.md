@@ -83,7 +83,7 @@ For BusinessEvents multihost clustering, you must create Amazon Elastic Cloud Co
     ```
 
 
-**Parent topic:** [Setting Up BusinessEvents Multihost Clustering on Amazon EC2 Instances Using Docker](Setting%20up%20BusinessEvents%20Multihost%20Clustering%20on%20Amazon%20EC2%20Instances%20Using%20Docker)
+**Parent topic:** [Setting Up BusinessEvents Multihost Clustering on Amazon EC2 Instances Using Docker](Setting-up-BusinessEvents-Multihost-Clustering-on-Amazon-EC2-Instances-Using-Docker)
 
-**Next topic:** [Configuring Amazon RDS for Shared All Persistence](Configuring%20Amazon%20RDS%20for%20Shared%20All%20Persistence)
+**Next topic:** [Configuring Amazon RDS for Shared All Persistence](Configuring-Amazon-RDS-for-Shared-All-Persistence)
 

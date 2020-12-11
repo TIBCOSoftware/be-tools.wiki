@@ -4,7 +4,7 @@ To connect to WebStudio, you must set up an external service to deploy the RMS p
 
 For storing project's hot deployed artifacts, project shared files, project ACLs, and email notifications, define a Storage Class object of the persistent disk provisioner. You can use this Storage Class to provision persistence volumes claims required for storage of these artifacts. For more information about Storage Class and persistent volume claims, see [Kubernetes Documentation](https://kubernetes.io/docs/home/).
 
-For details about these sample YAML files, see [Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS#).
+For details about these sample YAML files, see [Sample Kubernetes YAML Files for RMS](Sample-Kubernetes-Resource-YAML-Files-for-RMS#).
 
 * For this deployment, the sample YAML files are available at BE_HOME->cloud->kubernetes->cloud_name->rms.
 
@@ -29,7 +29,7 @@ The Kubernetes cluster must be up and Running
 
     Alternatively, you can add these JMX connection details for the project from the **Settings** page in TIBCO BusinessEvents WebStudio. For details, see *TIBCO BusinessEvents WebStudio Users Guide*.
 
-2.  Build the RMS Docker image. See [Building RMS Docker Image](Building%20RMS%20Docker%20Image).
+2.  Build the RMS Docker image. See [Building RMS Docker Image](Building-RMS-Docker-Image).
 
 3.  In the RMS application CDD file, update the path for hot deployment of artifacts to the shared location in RMS.
 
@@ -40,7 +40,7 @@ The Kubernetes cluster must be up and Running
     <property name="be.cluster.ruletemplateinstances.deploy.dir" value="C:/tibco/be/5.6/rms/shared/CreditCardApplication/RTI/"/>
     ```
 
-4.  Build the RMS application Docker image. See [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image).
+4.  Build the RMS application Docker image. See [Building TIBCO BusinessEvents Application Docker Image](Building-TIBCO-BusinessEvents-Application-Docker-Image).
 
 5.  Tag and push the RMS and application Docker images to respective cloud Container Registry.
 
@@ -51,7 +51,7 @@ The Kubernetes cluster must be up and Running
     -   Create separate persistent volume and persistent volume claims for storing the project hot deployed artifacts, project shared files, project ACLs, and email notifications.
     -   Create a node with the RMS container, an internal JMX service for connecting it to the cluster, and an external RMS service for accessing WebStudio.
     -   Create discovery node, cache agent, and inference agent by using the application Docker image.
-    For details about defining Kubernetes objects in a YAML file, see [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). For details about sample YAML files, see [Sample Kubernetes YAML Files for RMS](Sample%20Kubernetes%20Resource%20YAML%20Files%20for%20RMS#).
+    For details about defining Kubernetes objects in a YAML file, see [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). For details about sample YAML files, see [Sample Kubernetes YAML Files for RMS](Sample-Kubernetes-Resource-YAML-Files-for-RMS#).
 
 7.  Create Kubernetes objects required for deploying and running the application by using the YAML files.
 
@@ -80,7 +80,7 @@ The Kubernetes cluster must be up and Running
     kubectl create -f berms-persistent-volume-claims.yaml
     ```
 
-    * For AWS cluster deploy the [files](AWS%20EFS%20file%20system)
+    * For AWS cluster deploy the [files](AWS-EFS-file-system)
 
     * For minikube cluster deploy the files
     ```
