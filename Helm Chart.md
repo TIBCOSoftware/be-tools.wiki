@@ -56,6 +56,7 @@ Following table illustrates how to use helm switches to select particular deploy
 * For setting up AWS EFS file storage, update aws-efs->enabled to true in values.yaml
 * If you are using external servers(FTL) or databases(ex: MySQL, Cassandra), make sure that the url's are reachable by the cluster.  
 * If you are using global variable group in cdd file, instead of the slash '`/`' delimiter between global variable group name and global variable name, use "`_gv_`". For example, `port` is a global variable which is part of the `VariableGP` global variable group, then instead of using `VariableGP/port` in values.yaml file, use `VariableGP_gv_port`. Also, ensure that you do not use the "`gv`" token in any global variable group name or global variable name.
+* If your clusterprovider is `awsfargate` make sure to use `beservice.type` as `NodePort`.Also the `volumes.storageClass` should not be an existing storage class, as the storage class will be created on helm deployment.
 
 To install the chart with the release name `my-release` in azure
 
@@ -108,10 +109,18 @@ helm --help
 
 ### Custom metrics deployment
 
-* If you want to deploy BE application with custom metrics(ex:elastic,kibana,prometheus or anyother dashboard tool), update the key value pairs in `metricdetails` section of values yaml file and set `metricsType` to `custom`
+* If you want to deploy BE application with custom metrics(ex:elastic,kibana,prometheus or any other dashboard tool), update the key value pairs in `metricdetails` section of values yaml file and set `metricsType` to `custom`
 
     ```
     helm install my-release ./helm --set metricsType=custom
+    ```
+
+### Health Check
+
+* If you want to deploy BE application with health check,such as Readiness probe and Liveliness probe for the cache and inference agents, enable the `healthcheck` section of values yaml file by setting `healthcheck.enable` to true and set appropriate time intervals.
+
+    ```
+    helm install my-release ./helm --set healthcheck.enabled=true
     ```
 
 
