@@ -16,7 +16,7 @@ The following tables list Kubernetes object specification files provided for clo
 
 The following diagram shows the connections between different Kubernetes objects defined by using the sample YAML files \(listed in the previous table\) for deploying TIBCO BusinessEvents application without backing store.
 
-![](Kubernetes-(application-without-backing-store).png "Kubernetes Cluster Diagram for an Application without Backing Store ")
+![](Kubernetes(application-without-backing-store).png "Kubernetes Cluster Diagram for an Application without Backing Store ")
 
 **Parent topic:**[Appendix: Sample YAML Files for Kubernetes Cluster](Sample-YAML-Files-for-Kubernetes-Cluster)
 
