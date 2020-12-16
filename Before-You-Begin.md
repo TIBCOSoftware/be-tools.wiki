@@ -17,6 +17,7 @@ Before you begin, you must be familiar with the following concepts and services:
     -   [Microsoft Azure](https://docs.microsoft.com/en-us/azure/) and [Azure Kubernetes Service \(AKS\)](https://docs.microsoft.com/en-us/azure/aks/)
     -   [Red Hat OpenShift Container Platform](https://access.redhat.com/documentation/en-us/openshift_container_platform/)
     -   [Google Cloud Platform \(GCP\)](https://cloud.google.com/docs/) and [Pivotal Container Service \(PKS\)](https://docs.pivotal.io/runtimes/pks)
+    - [Oracle Cloud Infrastructure \(OCI\)](https://docs.cloud.oracle.com/en-us/iaas/Content/home.htm)
 
 ## Preparing for TIBCO BusinessEvents Containerization
 
