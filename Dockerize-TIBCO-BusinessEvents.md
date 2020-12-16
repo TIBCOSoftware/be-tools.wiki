@@ -15,7 +15,7 @@ TIBCO BusinessEvents provides the `build_image` script for building images of TI
 
 `build_image` script uses the platform-specific Dockerfiles bundled with TIBCO BusinessEvents at BE_HOME\cloud\docker\dockerfiles. For details about Dockerfiles provided with TIBCO BusinessEvents, see [Dockerfile for TIBCO BusinessEvents](Dockerfile-for-TIBCO-BusinessEvents).
 
-Note: The DOCKER_BUILDKIT is enabled in the `build_image` script for better build time. It can be disabled by using `export DOCKER_BUILDKIT=0`. Buildkit is available for Docker 18.09 or higher versions.
+Note: Docker version 18.09 introduces `BuildKit` for the improved docker build performance. By default `build_image` script uses `BuildKit` for the better build time. It can be disabled by using `export DOCKER_BUILDKIT=0`.
 
 ```sh
 Usage: build_image.sh
