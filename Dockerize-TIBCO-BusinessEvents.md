@@ -41,6 +41,12 @@ Usage: build_image.sh
  NOTE : supply long options with '='
 ```
 
+
+**Note for the Windows platform:** 
+* Use `build_image.bat` script and enclose all arguments in double quotes \("\)
+* If you are building from a Windows machine behind a firewall, you may see error like - "Unable to connect to
+the remote server". In such case you need to configure your firewall to allow all traffic on the nat virtual adapter which is only used by containers.
+
 ## Containerizing TIBCO BusinessEvents Application and Components
 
 To deploy and run different TIBCO BusinessEvents components in Docker, see the following topics:
