@@ -171,7 +171,7 @@ docker run \
 -p 8108:8108 --name=fdcustom fdcustom:latest
 ```
 
-Note: This GV provider can be easily updated to pull GVs from `S3`. Uncomment the section "Read GV values from AWS S3 into JSON_FILE" and comment "Read GV values from AWS Secrets Manager into JSON_FILE" in `be-tools/cloud/docker/gvproviders/custom/aws/run.sh`.
+Note: This GV provider can be easily updated to pull GVs from `S3`. Uncomment the section "Read GV values from AWS S3 into JSON_FILE" and comment "Read GV values from AWS Secrets Manager into JSON_FILE" in `be-tools/cloud/docker/gvproviders/custom/aws/run.sh`. Also update environment variable's validations and echo statements accordingly.
 
 
 **Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize-TIBCO-BusinessEvents)
