@@ -28,7 +28,7 @@ Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker doc
   **Syntax:**
 
   ```
-  build_image -i app -s <installers-directory/BE_HOME_location> -a <apps-artifact-directory> -t <app-image-name>:<app-image-version> [--gv-providers <names-of-GV-providers>] [-d <Dockerfile>] [-h]
+  build_image -i app -s <installers-directory/BE_HOME_location> -a <apps-artifact-directory> -t <app-image-name>:<app-image-version> [--gv-provider <names-of-GV-providers>] [-d <Dockerfile>] [-h]
   ```
 
 -   **Using Software Installers**
@@ -66,7 +66,7 @@ Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker doc
   **Syntax:**
 
   ```
-  build_image -i s2ibuilder -s <installers-directory/BE_HOME_location> -t <app-image-name>:<app-image-version> [--gv-providers <names-of-GV-providers>] [-d <Dockerfile>] [-h]
+  build_image -i s2ibuilder -s <installers-directory/BE_HOME_location> -t <app-image-name>:<app-image-version> [--gv-provider <names-of-GV-providers>] [-d <Dockerfile>] [-h]
   ```
 
 -   **Using Software Installers**

@@ -4,7 +4,7 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
 2. Consul - Use this type when end-store is Consul
 3. Custom - Use this type to provide custom implementation to pull GV values from an end-store of user choice
 
-While building the BE application image, use `--gv-provider` flag to select GV provider type - `http`, `consul` OR `custom name`. More details are available in their respective sections below.
+While building the BE application image, use `--gv-provider` flag to select GV provider type - `http`, `consul` OR `custom name`. To add more than one GV use comma separated format ex: `"consul,http"` . More details are available in their respective sections below.
 
 ## HTTP
 

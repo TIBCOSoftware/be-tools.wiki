@@ -32,6 +32,7 @@ Usage: build_image.sh
  [-d/--docker-file]   :    Dockerfile to be used for generating image [optional]
 
  [--gv-provider]      :    Name of GV provider to be included in the image ("consul"|"http"|"custom") [optional]
+                           To add more than one GV use comma separated format ex: "consul,http"
                            Note: This flag is ignored if --image-type is "teagent"
 
  [--disable-tests]    :    Disables docker unit tests on created image (applicable only for "app" and "s2ibuilder" image types) [optional]
