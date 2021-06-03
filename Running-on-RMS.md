@@ -29,7 +29,7 @@ The Kubernetes cluster must be up and Running
 
     Alternatively, you can add these JMX connection details for the project from the **Settings** page in TIBCO BusinessEvents WebStudio. For details, see *TIBCO BusinessEvents WebStudio Users Guide*.
 
-2.  Build the RMS Docker image. See [Building RMS Docker Image](Building-RMS-Docker-Image).
+2.  Build the RMS Container image. See [Containerizing TIBCO BusinessEvents RMS](Containerizing-RMS).
 
 3.  In the RMS application CDD file, update the path for hot deployment of artifacts to the shared location in RMS.
 
@@ -40,9 +40,9 @@ The Kubernetes cluster must be up and Running
     <property name="be.cluster.ruletemplateinstances.deploy.dir" value="C:/tibco/be/5.6/rms/shared/CreditCardApplication/RTI/"/>
     ```
 
-4.  Build the RMS application Docker image. See [Building TIBCO BusinessEvents Application Docker Image](Building-TIBCO-BusinessEvents-Application-Docker-Image).
+4.  Build the RMS application container image. See [Containerizing TIBCO BusinessEvents Application](Containerizing-TIBCO-BusinessEvents-Application).
 
-5.  Tag and push the RMS and application Docker images to respective cloud Container Registry.
+5.  Tag and push the RMS and application container images to respective cloud Container Registry.
 
 6.  Create the Kubernetes object specification \(`.yaml`\) files based on your deployment requirement.
 
@@ -50,7 +50,7 @@ The Kubernetes cluster must be up and Running
 
     -   Create separate persistent volume and persistent volume claims for storing the project hot deployed artifacts, project shared files, project ACLs, and email notifications.
     -   Create a node with the RMS container, an internal JMX service for connecting it to the cluster, and an external RMS service for accessing WebStudio.
-    -   Create discovery node, cache agent, and inference agent by using the application Docker image.
+    -   Create discovery node, cache agent, and inference agent by using the application container image.
     For details about defining Kubernetes objects in a YAML file, see [Kubernetes documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). For details about sample YAML files, see [Sample Kubernetes YAML Files for RMS](Sample-Kubernetes-Resource-YAML-Files-for-RMS#).
 
 7.  Create Kubernetes objects required for deploying and running the application by using the YAML files.

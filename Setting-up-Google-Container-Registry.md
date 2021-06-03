@@ -1,13 +1,14 @@
-For deploying the TIBCO BusinessEvents application to the Kubernetes cluster, you must push the application Docker image to Google Container Registry.
+For deploying the TIBCO BusinessEvents application to the Kubernetes cluster, you must push the application container image to Google Container Registry.
 
-Alternatively, you can also use VMware Harbor Registry to store and manage application Docker images for your Enterprise PKS deployment. For details, see [Pivotal Docs](https://docs.pivotal.io/pks).
+Alternatively, you can also use VMware Harbor Registry to store and manage application container images for your Enterprise PKS deployment. For details, see [Pivotal Docs](https://docs.pivotal.io/pks).
 
-To access Docker images in the Google Container Registry from an environment other than GCP, set up a secret object \(containing the credential information\) for Kubernetes. You can use this secret object in Kubernetes object specification \(YAML\) files for your deployment.
+To access container images in the Google Container Registry from an environment other than GCP, set up a secret object \(containing the credential information\) for Kubernetes. You can use this secret object in Kubernetes object specification \(YAML\) files for your deployment.
 
--   See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin)
--   Docker image of your TIBCO BusinessEvents application. See [Building TIBCO BusinessEvents Application Docker Image](Building-TIBCO-BusinessEvents-Application-Docker-Image).
+-   For TIBCO BusinessEvents application container image that you want to deploy to the Kubernetes cluster, see [Containerizing TIBCO BusinessEvents Application](Containerizing-TIBCO-BusinessEvents-Application).
+
+Note: If you build your container image using `buildah` tool, similar to docker `login`,`tag`,`push` or `pull` commands same is available with `buildah` tool.
+
 -   Download and install the following CLIs on your system:
-
     
     * [kubectl cli](https://docs.pivotal.io/pks)
     * [Google Cloud CLI](https://cloud.google.com/sdk/docs/)
@@ -21,7 +22,7 @@ To access Docker images in the Google Container Registry from an environment oth
     gcloud config list core/project
     ```
 
-2.  To push the TIBCO BusinessEvents application Docker image to the Google Container Registry, first tag it with the registry name and then push it. For details, see the [Google Container Registry documentation](https://cloud.google.com/container-registry/docs/).
+2.  To push the TIBCO BusinessEvents application container image to the Google Container Registry, first tag it with the registry name and then push it. For details, see the [Google Container Registry documentation](https://cloud.google.com/container-registry/docs/).
 
     Sample command syntax:
 
@@ -31,7 +32,7 @@ To access Docker images in the Google Container Registry from an environment oth
     docker push <hostname>/<project-id>/<image-name>
     ```
 
-3.  Set up the Kubernetes secret object for pulling Docker images from Google Container Registry.
+3.  Set up the Kubernetes secret object for pulling container images from Google Container Registry.
 
     1.  Create a Google cloud service account and store its key in a JSON file. See the [Cloud Identity and Access Management documentation](https://cloud.google.com/iam/docs/).
 
@@ -67,7 +68,7 @@ To access Docker images in the Google Container Registry from an environment oth
         kubectl patch serviceaccount default -p "{\"imagePullSecrets\": [{\"name\": \"<secret-name>\"}]}"
         ```
 
-# Docker container registry
+# container image registry
 We can use either Google Container Registry or VMware Harbor registry.
 
 ## Google Container Registry

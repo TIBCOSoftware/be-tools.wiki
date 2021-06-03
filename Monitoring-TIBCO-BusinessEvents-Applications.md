@@ -3,14 +3,14 @@ To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run 
 **Note:** You can build only Linux container \(and not Windows container\) of TIBCO BusinessEvents Enterprise Administrator Agent.
 
 -   See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#preparing-for-tibco-businessevents-containerization).
--   Docker image of TIBCO Enterprise Administrator server. For instructions, see readme at TEA_HOME/docker in the TIBCO Enterprise Administrator installation.
+
 -   A TIBCO BusinessEvents application running on kubernetes cluster. See [Running an Application](Running-an-Application).
 
-1.  Build the TIBCO BusinessEvents Enterprise Administrator Agent Docker image by using the script provided by TIBCO BusinessEvents.
+1.  Build the TIBCO BusinessEvents Enterprise Administrator Agent container image by using the script provided by TIBCO BusinessEvents.
 
-    See [Building TIBCO BusinessEvents Enterprise Administrator Agent Docker Image](Building-TIBCO-BusinessEvents-Enterprise-Administrator-Agent-Docker-Image#).
+    See [Containerizing TIBCO BusinessEvents Enterprise Administrator Agent](Containerizing-TIBCO-BusinessEvents-Enterprise-Administrator-Agent)
 
-2.  Push Docker images of TIBCO BusinessEvents Enterprise Administrator Agent and TIBCO Enterprise Administrator server to respective cloud Container Registry.
+2.  Push container images of TIBCO BusinessEvents Enterprise Administrator Agent and TIBCO Enterprise Administrator server to respective cloud Container Registry.
 
 3.  Run the TIBCO Enterprise Administrator server.
 
@@ -18,7 +18,7 @@ To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run 
 
 4.  Update the following Kubernetes object specification \(`.yaml`\) files for TIBCO BusinessEvents Enterprise Administrator Agent:
 
-    -   beteagentdeployment.yaml - A deployment of TIBCO BusinessEvents Enterprise Administrator Agent Docker image with the TIBCO Enterprise Administrator server URL and login details.
+    -   beteagentdeployment.yaml - A deployment of TIBCO BusinessEvents Enterprise Administrator Agent conitainer image with the TIBCO Enterprise Administrator server URL and login details.
     -   beteagentinternalservice.yaml - An internal service for connecting to TIBCO BusinessEvents Enterprise Administrator Agent from other nodes
     -   k8s-authorization.yaml - A ClusterRoleBinding for binding roles to the user.
     These object specification files are available at BE_HOME->cloud->kubernetes->cloud_name->tea. For details about describing a Kubernetes object in a YAML file, see [Kubernetes Documentation](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/). For details about the sample YAML files, see [Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample-YAML-Files-for-TIBCO-BusinessEvents-Enterprise-Administrator-Agent#).

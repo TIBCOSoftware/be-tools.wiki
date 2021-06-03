@@ -2,6 +2,7 @@ You can run any TIBCO BusinessEvents application on Oracle Container Engine Kube
 
 For details, see [Oracle Kubernetes](https://www.oracle.com/in/cloud-native/container-engine-kubernetes)
 
+Note: If you build your container image using `buildah` tool, similar to docker `login`,`tag`,`push` or `pull` commands same is available with `buildah` tool.
 
 ## Registry Setup
 * Login into oracle cloud and create docker registry.

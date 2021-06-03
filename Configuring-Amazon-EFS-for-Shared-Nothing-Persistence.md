@@ -43,11 +43,11 @@
 
 8.  Update BusinessEvents application CDD with shared nothing datastore path as `/mnt/tibco/be/data-store`, which is declared as `VOLUME` in BusinessEvents base dockerfile.
 
-9.  Create BusinessEvents application docker image locally on any machine and push it to docker registry.
+9.  Create BusinessEvents application container image locally on any machine and push it to docker registry.
 
-    See [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing-TIBCO-BusinessEvents-Application-in-Docker) for more details on how to do it.
+    See [Building TIBCO BusinessEvents](Building-TIBCO-BusinessEvents) for more details on how to do it.
 
-10. Pull this BusinessEvents application docker image on all Amazon EC2 instances.
+10. Pull this BusinessEvents application container image on all Amazon EC2 instances.
 
     Once the BusinessEvents application image is available on all EC2 instances, you can run BusinessEvents application containers.
 

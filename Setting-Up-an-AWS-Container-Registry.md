@@ -1,10 +1,12 @@
 Amazon AWS uses the AWS Container Registry for securely building and deploying your applications.
 
 
-- For TIBCO BusinessEvents application docker image that you want to deploy to the Kubernetes cluster, see [Building TIBCO BusinessEvents Application Docker Image](Building-TIBCO-BusinessEvents-Application-Docker-Image#).
+- For TIBCO BusinessEvents application container image that you want to deploy to the Kubernetes cluster, see [Containerizing TIBCO BusinessEvents Application](Containerizing-TIBCO-BusinessEvents-Application).
+
+Note: If you build your container image using `buildah` tool, similar to docker `login`,`tag`,`push` or `pull` commands same is available with `buildah` tool.
 
 ## Registry setup
-* Create the docker repository in AWS by running the following command:
+* Create the container image repository in AWS by running the following command:
 
 ```
 aws ecr create-repository --repository-name <repository-name>

@@ -4,9 +4,9 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
 2. Consul - Use this type when end-store is Consul
 3. Custom - Use this type to provide custom implementation to pull GV values from an end-store of user choice
 
-While building the BE application image, use `--gv-provider` flag to select GV provider type - `http`, `consul` OR `custom name`. To add more than one GV use comma separated format ex: `"consul,http"` . More details are available in their respective sections below.
+While building the BE application image, use `--gv-provider` flag to select GV provider type - `http`, `consul` OR `custom name`. To add more than one GV use comma separated format ex: `"consul,http"`. While using multiple gv providers if same key/value pair present in gvs then key/value pair from last mentioned gv is considered. More details are available in their respective sections below.
 
-Note: While using multiple gv providers if same key/value pair present in gvs then key/value pair from last mentioned gv is considered.
+Note: Sample commands are given for `docker`. If you are using `buildah` replace `docker` with `buildah` in build commands. You can run with `podman` by simply replacing `docker` with `podman` command in all run commands.
 
 ## HTTP
 
@@ -176,4 +176,4 @@ docker run \
 Note: This GV provider can be easily updated to pull GVs from `S3`. Uncomment the section "Read GV values from AWS S3 into JSON_FILE" and comment "Read GV values from AWS Secrets Manager into JSON_FILE" in `be-tools/cloud/docker/gvproviders/custom/aws/run.sh`. Also update environment variable's validations and echo statements accordingly.
 
 
-**Parent topic:** [Dockerize TIBCO BusinessEvents](Dockerize-TIBCO-BusinessEvents)
+**Parent Topic:** [Containerize TIBCO BusinessEvents](Containerize-TIBCO-BusinessEvents)

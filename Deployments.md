@@ -24,7 +24,7 @@ Please refer to deployments below.
 
 * [Running BE Application](Running-an-Application)
 * [Running the RMS](Running-on-RMS)
-* [ Monitoring TIBCO BusinessEvents Applications](Monitoring-TIBCO-BusinessEvents-Applications)
+* [Monitoring TIBCO BusinessEvents Applications](Monitoring-TIBCO-BusinessEvents-Applications)
 
 
 Note: For Openshift cluster deployments, you can use `oc` or `kubectl` cli for deployments to cluster.

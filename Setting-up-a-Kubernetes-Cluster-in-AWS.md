@@ -6,9 +6,9 @@ Set up a Kubernetes cluster with AWS for running TIBCO BusinessEvents® applicat
     * [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
     * [aws](https://aws.amazon.com/cli/)
 
-* Go to the EC2 Container Services dashboard and create a repository with the same name as the Docker image of TIBCO BusinessEvents application. Upload the BusinessEvents application image to the repository. For help you can use the **View Push Commands** button.
+* Go to the EC2 Container Services dashboard and create a repository with the same name as the container image of TIBCO BusinessEvents application. Upload the BusinessEvents application image to the repository. For help you can use the **View Push Commands** button.
 
-    **Note:** AWS Repository name must be the same as the Docker image of TIBCO BusinessEvents application.
+    **Note:** AWS Repository name must be the same as the container image of TIBCO BusinessEvents application.
 
     For more information on how to create a repository in Amazon AWS, refer to [setup registry](https://docs.aws.amazon.com/AmazonECR/latest/userguide/repository-create.html).    
 

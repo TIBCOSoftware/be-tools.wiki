@@ -12,7 +12,7 @@ Note: For Openshift cluster deployments, you can use `oc` or `kubectl` cli for d
 
 ### Procedure
 
-1. Set up database with OpenShift Container Platform by using the CentOS based MySQL Docker image in Kubernetes.
+1. Set up database with OpenShift Container Platform by using the CentOS based MySQL container image in Kubernetes.
 
    For details, see [OpenShift mysql documentation](https://docs.openshift.com/container-platform/3.11/using_images/db_images/mysql.html).
 

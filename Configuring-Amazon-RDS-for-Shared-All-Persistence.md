@@ -21,11 +21,11 @@ Check Amazon [Relational Database Service \(RDS\) prerequisites](http://docs.aws
 
 5. After the database setup is ready, use the same database setup in the JDBC shared resource. You can use the database instance endpoint as **Database URL** in the JDBC shared resource. Use the **Test Connection** feature to check if the connection is successful.
 
-6. Create BusinessEvents application docker image locally on any machine and push it to the Docker registry.
+6. Create BusinessEvents application container image locally on any machine and push it to the Docker registry.
 
-   See [Containerizing TIBCO BusinessEvents Application in Docker](Containerizing-TIBCO-BusinessEvents-Application-in-Docker) for more details on how to do it.
+   See [Building TIBCO BusinessEvents](Building-TIBCO-BusinessEvents) for more details on how to do it.
 
-7. Pull this BusinessEvents application docker image on all Amazon EC2 instances.
+7. Pull this BusinessEvents application container image on all Amazon EC2 instances.
 
    After the BusinessEvents application image is available on all EC2 instances, you can run BusinessEvents application containers.
 
