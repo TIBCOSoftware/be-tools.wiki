@@ -10,7 +10,7 @@ Before you begin, you must be familiar with the following concepts and services:
 - [Docker concepts](https://docs.docker.com/) if you want to build BE container image using Docker
 - [Buildah concepts](https://buildah.io/) if you want to build BE container image using buildah
 - [Podman concepts](https://podman.io/) if you want to run BE container image using Podman on a Linux machine
-- Kubernetes concepts. See [Kubernetes Documentation](https://kubernetes.io/docs/home/).
+- [Kubernetes concepts](https://kubernetes.io/docs/home/) if you want to deploy BE container image using kubernetes.
 - Administration knowledge of the cloud platform and the service that you want to use:
   - [Amazon Web Services \(AWS\)](https://docs.aws.amazon.com/)
   - [Microsoft Azure](https://docs.microsoft.com/en-us/azure/) and [Azure Kubernetes Service \(AKS\)](https://docs.microsoft.com/en-us/azure/aks/)
