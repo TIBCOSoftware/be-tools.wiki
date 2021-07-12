@@ -17,42 +17,14 @@ git clone https://github.com/TIBCOSoftware/be-tools.git
 cd cloud/kubernetes
 ```
 
-* cpType → Refers to Cloud provider type.Use this flag for awsfargate deployments. For other cloudproviders it is not required.
-* cmType → Refers to Cluster management type.
-* omType → Refers to Object manage type.
-* bsType → Refers to Backing Store type.
-* storeType → Refers to store type. It has significance only when bsType=store OR omType=store. Valid values: RDBMS(Oracle/SQLServer/DB2/MySql/PostgreSQL)/AS4/Cassandra
-
-Following table illustrates how to use helm switches to select particular deployment option out of 13 possible options:
-
-| Topology Name | cmType | omType | bsType  | storeType |
-| ------------- | :---: | :---: | :---: | :---: |
-| Unclustered Inmemory *   |  unclustered      | inmemory       |  na      | na          |
-| Unclustered store AS4             | unclustered        |  store      | na       | AS4          |
-| Unclustered store Cassandra              | unclustered       | store       |na        | cassandra          |
-| clustered store AS4                           | ftl      | store       | na        | as4          |
-| clustered store Cassandra              | ftl       | store       | na         | cassandra          |
-| clustered Cache AS2 None *                        | as2      | cache       | none        | na          |
-| clustered Cache AS2 sharednothing *                            | as2       | cache       | sharednothing       |  na         |
-| clustered Cache AS2 store *                           |as2       | cache       | store        |  rdbms         |
-| clustered Cache FTL None                          | ftl      | cache       | none       |   na        |
-| clustered Cache FTL sharednothing                           |ftl       | cache       | sharednothing       | na           |
-| clustered Cache FTL store RDBMS              |  ftl      |  cache      | store       | rdbms          |
-| clustered Cache FTL store AS4              | ftl       | cache       | store       | as4          |
-| clustered Cache FTL store Cassandra              |  ftl      | cache       | store       | cassandra          |
-| clustered Cache IGNITE None                          | ignite      | cache       | none       |   na        |
-| clustered Cache IGNITE sharednothing                           |ignite       | cache       | sharednothing       | na           |
-| clustered Cache IGNITE store RDBMS              |  ignite      |  cache      | store       | rdbms          |
-| clustered Cache IGNITE store AS4              | ignite       | cache       | store       | as4          |
-| clustered Cache IGNITE store Cassandra              |  ignite      | cache       | store       | cassandra          |
-
+* cpType → Refers to Cloud provider type. Valid values are minikube, aws, azure, openshift, gcp or oci.
+* cmType → Refers to Cluster management type. Valid values are unclustered, as2, ftl or ignite
+* bsType → Refers to Backing Store type.  Valid values are none, sharednothing or store
 
 **Key Points** :
-* `*` in above table indicates, topologies that were supported in 5.x.x
 * `Minikube` is the default provider.
 * Update the required values in values.yaml.(ex: image,imagePullPolicy etc..,)
 * For setting up local mysql database, update mysql->enabled to true in values.yaml
-* For setting up AWS EFS file storage, update aws-efs->enabled to true in values.yaml
 * If you are using external servers(FTL) or databases(ex: MySQL, Cassandra), make sure that the url's are reachable by the cluster.  
 * If you are using global variable group in cdd file, instead of the slash '`/`' delimiter between global variable group name and global variable name, use "`_gv_`". For example, `port` is a global variable which is part of the `VariableGP` global variable group, then instead of using `VariableGP/port` in values.yaml file, use `VariableGP_gv_port`. Also, ensure that you do not use the "`gv`" token in any global variable group name or global variable name.
 * If you want to use custom GV provider, you need pass appropriate environment variables under `env` section of the values.yaml. For more details refer to [GV configuration Framework](https://github.com/TIBCOSoftware/be-tools/wiki/Using-GV-Configuration-Framework).

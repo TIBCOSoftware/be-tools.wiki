@@ -53,3 +53,9 @@ For AWS Fargate cluster
 
   * However, if you have deployed any other sample application then update its readme.html file to test the application. Update the server address in application readme.html file from `localhost` to the external IP obtained. Now, follow the instructions in the readme.html file for testing the application.
 
+* How to test RMS Application?
+  * Use the RMS external IP obtained as hostname in the Webstudio Url. Your Webstudio Url will be http://<External-IP>:8090/WebStudio/. Use the JMX host and port of BE application in the WebStudio deployment settings.
+
+  * For testing RMS example, Refer to readme.html available in example/standard/WebStudio folder.
+
+  * Verify the RMS deployment in BE application logs.  

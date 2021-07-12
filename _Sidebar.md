@@ -35,6 +35,8 @@
       * [K8s yaml files](Kubernetes-yaml-files)
       * [Helm charts](Helm-Chart)
     * [Run RMS](Running-on-RMS)
+      * [K8s yaml files](Kubernetes-yaml-files-RMS)
+      * [Helm charts](Helm-Chart-RMS)
     * [Monitoring BE App](Monitoring-TIBCO-BusinessEvents-Applications)
   * [Testing](Testing)
   * [Sample YAML Files](Sample-YAML-Files-for-Kubernetes-Cluster)
