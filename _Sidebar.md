@@ -14,7 +14,7 @@
   * [Cluster Setup](TIBCO-BusinessEvents-on-Kubernetes)
     * [AWS](TIBCO-BusinessEvents-on-AWS-Based-Kubernetes)
       * [EKS](TIBCO-BusinessEvents-on-Amazon-EKS-Based-Kubernetes-Cluster)
-      * [EKS-Fargate](Running-BE-on-AWS-Fargate-using-EKS)  
+      * [EKS Fargate](Running-BE-on-AWS-Fargate-using-EKS)  
       * [KOPS](Setting-up-a-Kubernetes-Cluster-in-AWS)
       * [Registry](Setting-Up-an-AWS-Container-Registry)
     * [Azure](TIBCO-BusinessEvents-on-Microsoft-Azure-Based-Kubernetes)
@@ -38,6 +38,5 @@
     * [Monitoring BE App](Monitoring-TIBCO-BusinessEvents-Applications)
   * [Testing](Testing)
   * [Sample YAML Files](Sample-YAML-Files-for-Kubernetes-Cluster)
-* ECS
-  * [Fargate](Running-BE-on-AWS-Fargate-using-ECS)
+* [AWS ECS](Running-BE-on-AWS-Fargate-using-ECS)
 * [Cloud Foundry(TAS)](Cloud-Foundry)
