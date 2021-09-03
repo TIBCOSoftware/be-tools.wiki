@@ -38,6 +38,6 @@
     * [Monitoring BE App](Monitoring-TIBCO-BusinessEvents-Applications)
   * [Testing](Testing)
   * [Sample YAML Files](Sample-YAML-Files-for-Kubernetes-Cluster)
-* [ECS](ECS)
+* ECS
   * [Fargate](Running-BE-on-AWS-Fargate-using-ECS)
 * [Cloud Foundry(TAS)](Cloud-Foundry)
