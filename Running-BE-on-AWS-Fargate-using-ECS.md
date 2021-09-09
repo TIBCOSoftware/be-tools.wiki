@@ -19,7 +19,8 @@ Setup Fargate ECS Cluster using below steps
 
 * Create Services in ECS cluster with the respective tasks.The service names are given in the tables.
 
-* While creating BE Cache node service enable the Service discovery.
+* While creating BE Cache node service enable the Service discovery. <br>
+**Note**: In the Route53 service, update Fargate cluster VPC in required hosted zone 
 
 * While creating the BE Inference Service, select the application load balancer.Create Load Balancer and target groups [from here](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-application-load-balancer.html)
 
