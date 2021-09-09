@@ -19,17 +19,22 @@ Setup Fargate ECS Cluster using below steps
 
 * Create Services in ECS cluster with the respective tasks.The service names are given in the tables.
 
-* While creating BE Cache node service enable the Service discovery. <br>
-**Note**: In the Route53 service, update Fargate cluster VPC in required hosted zone 
+* While creating BE Cache node service enable the [Service Discovery](Service-Discovery).  
 
 * While creating the BE Inference Service, select the application load balancer.Create Load Balancer and target groups [from here](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-application-load-balancer.html)
 
 * Modify the Inbound and outbound rules of security groups accordingly.
 
+#### Service Discovery
+* Service discovery in Fargate creates record set in Route 53.
+* Make sure that VPC, which is created while cluster creation is associated with hosted zones. Default hosted zone is local.
+* Service discovery endpoint is configured as per service name in Fargate.
+* Docker environment variable, AS_DISCOVER_URL should be passed as per the name of the service, created for cache agent. For example, if name of the service is discoveryservice, then AS_DISCOVER_URL should be passed as tcp://discoveryservice.local:50000
+
 ### Key points for Shared nothing application
 
 For Shared Nothing application follow:
-* Create EFS referring https://docs.aws.amazon.com/efs/latest/ug/gs-step-two-create-efs-resources.html. Choose VPC which was created while creating Fargate Cluster.
+* Create EFS referring [here](https://docs.aws.amazon.com/efs/latest/ug/gs-step-two-create-efs-resources.html). Choose VPC which was created while creating Fargate Cluster.
 * Create Access Points in EFS with User ID and Group ID as 1000, Directory as /mnt/tibco/be/data-store. Provide all permissions to this User ID and Group ID.
 * Create Volume definition in task definition. Select Volume type as EFS and add EFS details as created above.
 * Attach volume to container part via source volume.
