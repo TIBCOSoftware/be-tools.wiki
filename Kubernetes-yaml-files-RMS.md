@@ -40,7 +40,7 @@ The Kubernetes cluster must be up and Running
     <property name="be.cluster.ruletemplateinstances.deploy.dir" value="C:/tibco/be/5.6/rms/shared/CreditCardApplication/RTI/"/>
     ```
 
-4.  Build the RMS application container image. See [Containerizing TIBCO BusinessEvents Application](Containerizing-TIBCO-BusinessEvents-Application).
+4.  Build the RMS application container image. See [Containerize TIBCO BusinessEvents Application](Containerize-TIBCO-BusinessEvents).
 
 5.  Tag and push the RMS and application container images to respective cloud Container Registry.
 

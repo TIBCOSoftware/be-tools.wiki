@@ -4,7 +4,7 @@ Alternatively, you can also use VMware Harbor Registry to store and manage appli
 
 To access container images in the Google Container Registry from an environment other than GCP, set up a secret object \(containing the credential information\) for Kubernetes. You can use this secret object in Kubernetes object specification \(YAML\) files for your deployment.
 
--   For TIBCO BusinessEvents application container image that you want to deploy to the Kubernetes cluster, see [Containerizing TIBCO BusinessEvents Application](Containerizing-TIBCO-BusinessEvents-Application).
+-   For TIBCO BusinessEvents application container image that you want to deploy to the Kubernetes cluster, see [Containerize TIBCO BusinessEvents Application](Containerize-TIBCO-BusinessEvents).
 
 Note: If you build your container image using `buildah` tool, similar to docker `login`,`tag`,`push` or `pull` commands same is available with `buildah` tool.
 

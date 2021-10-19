@@ -8,7 +8,7 @@ To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run 
 
 1.  Build the TIBCO BusinessEvents Enterprise Administrator Agent container image by using the script provided by TIBCO BusinessEvents.
 
-    See [Containerizing TIBCO BusinessEvents Enterprise Administrator Agent](Containerizing-TIBCO-BusinessEvents-Enterprise-Administrator-Agent)
+    See [Containerizing TIBCO BusinessEvents Enterprise Administrator Agent](Building-TIBCO-BusinessEvents-Enterprise-Administrator-Agent)
 
 2.  Push container images of TIBCO BusinessEvents Enterprise Administrator Agent and TIBCO Enterprise Administrator server to respective cloud Container Registry.
 

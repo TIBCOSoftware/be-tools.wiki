@@ -4,7 +4,7 @@ You can run any TIBCO BusinessEvents application on Microsoft AWS based Kubernet
 
     * [EKS](TIBCO-BusinessEvents-on-Amazon-EKS-Based-Kubernetes-Cluster)
     * [KOPS](Setting-up-a-Kubernetes-Cluster-in-AWS)
-    * [Fargate](Setup-AWS-Fargate)
+    * [EKS Fargate](Running-BE-on-AWS-Fargate-using-EKS)
 
 
 **Note:** Ensure that your application connection properties for database use global variables.

@@ -94,15 +94,24 @@ helm --help
     ```
     helm install my-release ./helm --set healthcheck.enabled=true
     ```
+## Upgrading helm release 
+* You can upgrade the release using below command
 
+    ```
+    helm upgrade my-release ./helm
+    ```
+* Example if you want to update image and upgrade release, run command as follows
+
+    ```
+    helm upgrade my-release ./helm --set image=fdappimage:v1
+    ```
 
 ## Uninstalling the Chart
 
-To uninstall/delete the my-release deployment:
-
-```
-$ helm delete my-release
-```
+* To uninstall/delete the my-release deployment
+    ```
+        helm delete my-release
+    ```  
 
 The command removes all the Kubernetes components associated with the chart
 

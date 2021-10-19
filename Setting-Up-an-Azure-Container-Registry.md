@@ -3,7 +3,7 @@ Microsoft Azure uses the Azure Container Registry for securely building and depl
 For more information about commands used in the following procedure, see [Microsoft Azure CLI documentation](https://docs.microsoft.com/en-us/cli/azure/?view=azure-cli-latest).
 
 -   Set up the [Microsoft Azure command line environment](Setting-Microsoft-Azure-CLI-Environment).
--   For TIBCO BusinessEvents application container image that you want to deploy to the Kubernetes cluster, see [Containerizing TIBCO BusinessEvents Application](Containerizing-TIBCO-BusinessEvents-Application).
+-   For TIBCO BusinessEvents application container image that you want to deploy to the Kubernetes cluster, see [Containerize TIBCO BusinessEvents Application](Containerize-TIBCO-BusinessEvents).
 
 Note: If you build your container image using `buildah` tool, similar to docker `login`,`tag`,`push` or `pull` commands same is available with `buildah` tool.
 
