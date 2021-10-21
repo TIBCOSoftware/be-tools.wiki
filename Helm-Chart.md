@@ -95,7 +95,7 @@ helm --help
     helm install my-release ./helm --set healthcheck.enabled=true
     ```
 ## Upgrading helm release 
-* You can upgrade the release using below command
+* Upgrade helm release in multiple ways following [helm upgrade doc](https://helm.sh/docs/helm/helm_upgrade/)
 
     ```
     helm upgrade my-release ./helm
@@ -110,7 +110,7 @@ helm --help
 
 * To uninstall/delete the my-release deployment
     ```
-        helm delete my-release
+        helm uninstall my-release
     ```  
 
 The command removes all the Kubernetes components associated with the chart
