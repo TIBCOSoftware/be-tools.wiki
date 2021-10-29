@@ -108,9 +108,9 @@ helm --help
 
 ## Uninstalling the Chart
 
-* To uninstall/delete the my-release deployment
+* To delete the my-release deployment
     ```
-        helm uninstall my-release
+        helm delete my-release
     ```  
 
 The command removes all the Kubernetes components associated with the chart
