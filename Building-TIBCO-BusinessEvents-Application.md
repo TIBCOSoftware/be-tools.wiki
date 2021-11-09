@@ -6,7 +6,7 @@ You can build the Container image by two methods:
 
 1) Building Application image using BE cloud tools + downloaded software installers/installed BE product + Application artifacts
 
-2) Building S2i assemble image Using BE cloud tools + downloaded software installers/installed BE product + Source-to-Image (s2i) toolkit + Application artifacts
+2) Building S2I assemble image Using BE cloud tools + downloaded software installers/installed BE product + Source-to-Image (S2I) toolkit + Application artifacts
 
 ### Prerequisites
 - Check the complete information provided in [Building TIBCO BusinessEvents](Building-TIBCO-BusinessEvents).
@@ -84,7 +84,7 @@ Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker doc
     ```
 
 
-#### Method Two - Building using Source-to-Image (s2i) toolkit
+#### Method Two - Building using Source-to-Image (S2I) toolkit
 
 This method is applicable only with `docker` build tool.
 
@@ -131,7 +131,7 @@ This method is applicable only with `docker` build tool.
     ```
 **Note:** For the Windows platform, use `build_image.bat` script and enclose all arguments in double quotes \("\).
 
-  Download the S2i toolkit from [here](https://github.com/openshift/source-to-image#installation). Next we provide application source to s2i to create an assembled image of the previously created builder image.
+  Download the S2I toolkit from [here](https://github.com/openshift/source-to-image#installation). Next we provide application source to S2I to create an assembled image of the previously created builder image.
   
   **Syntax:**
 
