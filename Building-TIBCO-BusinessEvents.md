@@ -18,7 +18,6 @@ TIBCO BusinessEvents provides the `build_image` script for building images of TI
 Usage: build_image.sh
 
  [-i/--image-type]    :    Type of the image to build ("app"|"rms"|"teagent"|"s2ibuilder") [required]
-                           Note: For s2ibuilder image usage refer to be-tools wiki under containerize section.
 
  [-a/--app-location]  :    Path to BE application where cdd, ear & optional supporting jars are present
                            Note: Required if --image-type is "app"
@@ -40,12 +39,13 @@ Usage: build_image.sh
  [-b/--build-tool]    :    Build tool to be used ("docker"|"buildah") (default is "docker")
                            Note: s2ibuilder image and docker unit tests not supported for buildah.
 
- [-o/--openjdk]       :    Enable to use OpenJDK instead of tibcojre [optional]
+ [-o/--openjdk]       :    Uses OpenJDK instead of tibcojre [optional]
                            Note: Place OpenJDK installer archive along with TIBCO installers.
                                  OpenJDK can be downloaded from https://jdk.java.net/java-se-ri/11.
 
- [--optimize]         :    Enables container image optimization. Automatically retrieves required modules from CDD/EAR, if available. [optional]
-                           Additional module names can be passed as comma separated string. Ex: "http,kafka" 
+ [--optimize]         :    Enables container image size optimization [optional]
+                           When CDD/EAR available, most of the modules are identified automatically. 
+                           Additional module names can be passed as comma separated string. Ex: "process,query,pattern,analytics" 
                            Supported modules: analytics, as2, as4, cassandra, eclipse, ftl, http, ignite, influx, kafka, kinesis, liveview, mqtt, opentelemetry, pattern, process, query, soap, sqlserver, store & streambase.
 
  [-h/--help]          :    Print the usage of script [optional]
@@ -77,11 +77,11 @@ Various dependencies (jars, libs, etc...) pertaining to all optional BE runtime 
 
 You can enable optimization using the option `--optimize`
 
-When this option is used, based on the CDD, modules required for the application are identified and all the other modules dependencies are excluded from the container image.
+When this option is used, based on the `CDD` and `EAR`, modules required for the application are identified and all the other modules dependencies are excluded from the container image.
 
 To know all supported modules, Try `./build_image.sh --help`
 
-Example usage: Below command will generate an image with optimization solely based on the configurations available in the cdd, with no additional modules.
+Example usage: Below command will generate an image with optimization solely based on the configurations available in the `CDD` and `EAR`, with no additional modules.
 ```
 ./build_image.sh -i app \
 -s /home/user/tibco/installers \
@@ -90,15 +90,15 @@ Example usage: Below command will generate an image with optimization solely bas
 -t fdapp:01
 ```
 
-Channel/function modules (ex: http, kafka, analytics, etc...) need to be provided by the user explicitly. You can supply these additional modules as a comma separated string.
+`process`, `query`, `pattern` and `analytics` modules need to be provided by the user explicitly. You can supply these additional modules as a comma separated string.
 
-Example usage: Below command will generate an image with optimization based on the configurations available in the cdd as well as include 'http' & 'kafka' modules.
+Example usage: Below command will generate an image with optimization based on the configurations available in the `CDD` and `EAR` as well as include `process` & `query` modules.
 ```
 ./build_image.sh 
 -i app \
 -s /home/user/tibco/installers \
 -a /home/user/tibco/be/6.2/examples/standard/FraudDetection \
---optimize "http,kafka" \
+--optimize "process,query" \
 -t fdapp:01
 ```
 
