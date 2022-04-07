@@ -9,11 +9,6 @@
 az login
 ```
 
-* Install az aro extension
-```
-az extension add -n aro --index https://az.aroapp.io/stable
-```
-
 * Register the resource provider
 ```
 az provider register -n Microsoft.RedHatOpenShift --wait
