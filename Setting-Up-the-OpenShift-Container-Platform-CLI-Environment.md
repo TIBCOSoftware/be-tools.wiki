@@ -14,11 +14,6 @@ az login
 az provider register -n Microsoft.RedHatOpenShift --wait
 ```
 
-* Verify the extension using:
-```
-az -v
-```
-
 * Create virtual network
   * Set the following variable
     ```
