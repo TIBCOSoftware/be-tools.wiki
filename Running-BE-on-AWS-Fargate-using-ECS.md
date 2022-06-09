@@ -114,16 +114,18 @@ Create TEA agent task and service using the below table:
 
 | Task Name | Container name | Environment | Service Name  | Number of Service Instances | Container Path | ReadOnly |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| teaagenttask  | teaagent-node | AWS_ACCESS_KEY=<ACCESS_KEY_VALUE>, AWS_ACCESS_SECRET=<ACCESS_SECRET_VALUE>, AWS_OUTPUT_FORMAT=json, AWS_REGION=<AWS_REGION>, AWS_ROLE_ARN=<AWS_ROLE_ARN>, BE_INSTANCE_DISCOVERY_TYPE=fargate, BE_TEA_AGENT_AUTO_REGISTER_ENABLE=true, CLUSTER_NAME=<CLUSTER_NAME>, TEA_SERVER_PASSWORD=admin, TEA_SERVER_URL=<TEA_SERVER_URL>, TEA_SERVER_USERNAME=admin | teaagentservice  | /var/run/docker.sock,/var/run/weave/weave.sock	| true |
+| teaagenttask  | teaagent-node | BE_TEA_AGENT_AUTO_REGISTER_ENABLE=true, TEA_SERVER_PASSWORD=admin, TEA_SERVER_URL=<TEA_SERVER_URL>, TEA_SERVER_USERNAME=admin | teaagentservice  | /var/run/docker.sock,/var/run/weave/weave.sock	| true |
 
 Note: 
 * While creating Tea agent task make sure to add mount points for weave and docker using the mentioned container paths with ReadOnly as `true`.
-* Set Soft limit as 700 and port mapping for 5566 in the container.
+* Set Soft limit as 700 and port mapping for JMX Port(Ex:5566) in the container.
 
 Create BE application task and service using the below table:
 
 | Task Name | Container name | Environment | Service Name  | Number of Service Instances |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | beinferencenodetask  | inference-node | PU=default* | beinferencenodeservice  | >=1 |
+
+Note: Deploy any BE application referring to [Running BE application](#https://github.com/TIBCOSoftware/be-tools/wiki/Running-BE-on-AWS-Fargate-using-ECS#running-be-application).
 
 Access the TEA server url, the agent and BE instance details will be available.
