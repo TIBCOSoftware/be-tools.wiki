@@ -39,7 +39,7 @@ Create TEA agent task and service using the below table:
 
 | Task Name | Container name | Environment | Service Name  | Number of Service Instances | Container Path | ReadOnly |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| teaagenttask  | teaagent-node | BE_TEA_AGENT_AUTO_REGISTER_ENABLE=true, TEA_SERVER_PASSWORD=admin, TEA_SERVER_URL=<TEA_SERVER_URL>, TEA_SERVER_USERNAME=admin | teaagentservice  | /var/run/docker.sock,/var/run/weave/weave.sock	| true |
+| teaagenttask  | teaagent-node | BE_TEA_AGENT_AUTO_REGISTER_ENABLE=true, TEA_SERVER_PASSWORD=admin, TEA_SERVER_URL=<TEA_SERVER_URL>, TEA_SERVER_USERNAME=admin | teaagentservice  | 1 | /var/run/docker.sock,/var/run/weave/weave.sock	| true |
 
 Note: 
 * While creating Tea agent task make sure to add mount points for weave and docker using the mentioned container paths with ReadOnly as `true`.
