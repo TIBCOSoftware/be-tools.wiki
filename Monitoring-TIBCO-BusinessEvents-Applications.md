@@ -196,7 +196,7 @@ To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run 
 
 1. Build BE application container image by providing TIBCO OIHR installer along with BE Installers. If you build from local installation make sure you have configured HAWK_HOME path in be-engine.tra file. For additional details refer [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#preparing-for-tibco-businessevents-containerization).
 
-2. Run TIBCO Operational Intelligence Hawk RedTail. For additional details refer [TIBCO® Operational Intelligence Hawk® RedTail](https://docs.tibco.com/products/tibco-operational-intelligence-hawk-redtail).
+2. Run TIBCO Operational Intelligence Hawk RedTail. For additional details refer [here](https://docs.tibco.com/products/tibco-operational-intelligence-hawk-redtail).
 
 3. Make sure that Hawk Agent is running in the same Kubernetes cluster as the BE application. Obtain the Hawk Agent address. Usually this address will be like this.
 ```
