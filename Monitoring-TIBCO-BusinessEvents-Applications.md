@@ -1,9 +1,9 @@
-TIBCO BusinessEvents applications running on kubernetes cluster can be monitered by using TEA Agent or HAWK Micro Agent.
+TIBCO BusinessEvents applications running on kubernetes cluster can be monitored by using TIBCO Enterprise Administrator (TEA) or TIBCO Operational Intelligence Hawk RedTail (OIHR)
 
-1. [Moniter BE App with TEA Agent](Monitoring-TIBCO-BusinessEvents-Applications#Moniter-BE-App-with-TEA-Agent)
-2. [Moniter BE App with Hawk Microagent](Monitoring-TIBCO-BusinessEvents-Applications#Moniter-BE-App-with-HAWK-Microagent)
+1. [Monitor BE App with TEA](Monitoring-TIBCO-BusinessEvents-Applications#Monitor-BE-App-with-TEA)
+2. [Monitor BE App with OIHR](Monitoring-TIBCO-BusinessEvents-Applications#Monitor-BE-App-with-OIHR)
 
-# Moniter BE App with TEA Agent
+# Monitor BE App with TEA
 
 To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run TIBCO BusinessEvents Enterprise Administrator Agent container in the same Kubernetes namespace as the application.
 
@@ -190,22 +190,24 @@ spec:
 ```
 <br>
 
-# Moniter BE App with HAWK Microagent
+# Monitor BE App with OIHR
 
-TIBCO BusinessEvents application can be monitored using HAWK Microagent. App metrics can be veiwed in HAWK Redtail Web Console.
+To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run TIBCO Operational Intelligence Hawk RedTail Agent container in the same Kubernetes cluster as the application.
 
-Follow the below mentioned steps:
+1. Build BE application container image by providing TIBCO OIHR installer along with BE Installers. If you build from local installation make sure you have configured HAWK_HOME path in be-engine.tra file. For additional details refer [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#preparing-for-tibco-businessevents-containerization).
 
-1. While building your BE App provide TIBCO OIHR installer along with BE Installer. If you build from local installation make sure you have configured HAWK_HOME path in be-engine.tra file.
+2. Run TIBCO Operational Intelligence Hawk RedTail. For additional details refer [TIBCO® Operational Intelligence Hawk® RedTail](https://docs.tibco.com/products/tibco-operational-intelligence-hawk-redtail).
 
-2. Deploy your TIBCO OIHR container files in kubernetes cluster and get the ip/service address of HAWK agent. Usually this address will be like this.
+3. Make sure that Hawk Agent is running in the same Kubernetes cluster as the BE application. Obtain the Hawk Agent address. Usually this address will be like this.
 ```
 redtail-agent-0.redtail-agent:2571
 ```
-3. Once TIBCO OIHR webconsole is ready. Deploy your BE App prepared in step 1 using helm chart. Make sure to update oihr details in values.yaml file.
+
+4. Deploy BE App prepared in step 1 using [BE helm chart](Helm-Chart). Make sure to update OIHR related configurations like below in the values.yaml file:
 ```
 oihr:
   enabled: true                      # Set to true, to enable Hawk micro agent
   hkAgentUrl: redtail-agent-0.redtail-agent:2571      # HAWK agent url
 ```
-4. If everything configured properly, you will be able to see deployed be app in redtail agent via HAWK Web Console.
+
+5. If everything configured properly, you will be able to see deployed BE application in OIHR Web Console.

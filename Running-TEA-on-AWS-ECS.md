@@ -16,13 +16,6 @@ Create ECS Cluster using below steps:
 
 * Select the previously created vpc and mention the required number of instances.Create cluster.
 
-### TEA
-
-![](AWS-ECS.png "AWS ECS sample Structure ")
-
-The above diagram shows the sample structure used.
-The Load balancer runs in the public subnet and the TEA Server runs in Private subnet. The TEA Agent and BE instances run in the same private subnet.
-
 #### TEA Server
 Create TEA server task and service using the below table:
 
