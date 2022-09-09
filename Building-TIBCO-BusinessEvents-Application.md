@@ -113,7 +113,6 @@ This method is applicable only with `docker` build tool.
     ```
     ./build_image.sh -i s2ibuilder \
     -s /home/user/tibco/installers \
-    -a /home/user/tibco/be/5.6/examples/standard/FraudDetection \
     -t fdapp
     ```
 
@@ -126,7 +125,6 @@ This method is applicable only with `docker` build tool.
     ```
     ./build_image.sh -i s2ibuilder \
     -s /home/user/tibco/be/5.6 \
-    -a /home/user/tibco/be/5.6/examples/standard/FraudDetection \
     -t s2ibuilder:01
     ```
 **Note:** For the Windows platform, use `build_image.bat` script and enclose all arguments in double quotes \("\).
