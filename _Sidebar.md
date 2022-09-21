@@ -9,6 +9,7 @@
     * [BE Application](Running-TIBCO-BusinessEvents-Application)
     * [BE RMS](Running-TIBCO-BusinessEvents-RMS)
   * [GV Framework](GV-Configuration-Framework)
+    * [Order of Global Variables](GlobalVariables)
   * [Multihost Clustering on AWS EC2 Using Docker](Setting-Up-BusinessEvents-Multihost-Clustering-on-Amazon-EC2-Instances-Using-Docker)
 * [Kubernetes](Kubernetes)
   * [Cluster Setup](TIBCO-BusinessEvents-on-Kubernetes)
