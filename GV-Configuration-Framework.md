@@ -1,10 +1,11 @@
 Your TIBCO BusinessEvents application deployed on a cloud platform can use global variables from gv configuration framework. This framework allows customers to configure and pull GV values from various end-stores (also referred as GV provider in this document) when running the BE application in container mode. Framework supports following types of GV providers:
 
-1. HTTP - Use this type when end-store has an http based API to access it. Example: AWS S3, Azure Blob, github, etc...
-2. Consul - Use this type when end-store is Consul
-3. Custom - Use this type to provide custom implementation to pull GV values from an end-store of user choice
+1. [HTTP](#http) - Use this type when end-store has an http based API to access it. Example: AWS S3, Azure Blob, github, etc...
+2. [Consul](#consul) - Use this type when end-store is Consul
+3. [Cyberark](#cyberark-conjur) - Use this type when end-store is Conjur.
+3. [Custom](#custom) - Use this type to provide custom implementation to pull GV values from an end-store of user choice
 
-While building the BE application image, use `--gv-provider` flag to select GV provider type - `http`, `consul` OR `custom name`. To add more than one GV use comma separated format ex: `"consul,http"`. While using multiple gv providers if same key/value pair present in gvs then key/value pair from last mentioned gv is considered. More details are available in their respective sections below.
+While building the BE application image, use `--gv-provider` flag to select GV provider type - `http`, `consul`, `cyberark` OR `custom name`. To add more than one GV use comma separated format ex: `"consul,http"`. While using multiple gv providers if same key/value pair present in gvs then key/value pair from last mentioned gv is considered. More details are available in their respective sections below.
 
 Note: Sample commands are given for `docker`. If you are using `buildah` replace `docker` with `buildah` in build commands. You can run with `podman` by simply replacing `docker` with `podman` command in all run commands.
 
@@ -18,6 +19,7 @@ Sample:
 ./build_image.sh \
 -i app \
 -s /home/user/tibco/installers \
+-a /home/user/tibco/app \
 --gv-provider http \
 -t fdhttp:latest
 ```
@@ -80,6 +82,7 @@ Sample:
 ./build_image.sh \
 -i app \
 -s /home/user/tibco/installers \
+-a /home/user/tibco/app \
 --gv-provider consul \
 -t fdconsul:latest
 ```
@@ -112,6 +115,49 @@ docker run \
 -e "CONSUL_CLIENT_KEY=/opt/tibco/be/ext/dc1-cli-consul-0-key.pem" \
 -p 8108:8108 --name=fdconsul fdconsul:latest
 ```
+
+## Cyberark-conjur
+
+### Prerequisites
+-   The Conjur server that is to be used as key-value store for the application global variables must already be setup. For instructions on local installation and setup, see the Conjur [Quickstart](https://www.conjur.org/get-started/quick-start/oss-environment/).In the change the varibles and policies accordingly. Use the `my_app_data` file generated for CONJUR_LOGINNAME and CONJUR_APIKEY.
+-   (Optional) For initializing Conjur client in secure mode, ensure that you have access to the CA certificate.
+
+### Procedure
+1. Get the conjur details, such as server url,account name, your login and certificates from conjur admin.
+
+2. Use complete conjur variable names in Tibco Business Events.If your variables in conjur is of the format `<Conjur-account>:variable:<GV-Key>` use only `<GV-Key>` in Application.
+For example: If a conjur variable is "myConjurAccount:variable:backend/ci/users-app/db-username" use "backend/ci/users-app/db-username" in your Tibco Business Events application.
+
+### Build
+To select this provider type, pass `cyberark` to --gv-provider flag while building the BE application image.
+Sample:
+```sh
+./build_image.sh \
+-i app \
+-s /home/user/tibco/installers \
+-a /home/user/tibco/app \
+--gv-provider "cyberark" \
+-t fdconjur:latest
+```
+
+### Run
+Following environment variables are applicable for this GV provider type:
+* CONJUR_SERVER_URL - Conjur Server URL
+* CONJUR_ACCOUNT - Account created in conjur
+* CONJUR_LOGINNAME - User or host name
+* CONJUR_APIKEY - Api key
+* CONJUR_SECURE - Set value to `true` to run conjur cli in secure mode.Also copy the CA certificate in the same folder as application EAR and CDD files.
+
+Sample run:
+```sh
+docker run \
+-e "CONJUR_SERVER_URL=<Conjur server url>" \
+-e "CONJUR_ACCOUNT=<Conjur account>" \
+-e "CONJUR_LOGINNAME=<Conjur user or host>" \
+-e "CONJUR_APIKEY=<api_key>" \
+-p 8108:8108 --name=fdconjur fdconjur:latest
+```
+Note: For initializing the Conjur client in secure mode add `CONJUR_SECURE=true` environment variable to the above command.
 
 ## Custom
 
