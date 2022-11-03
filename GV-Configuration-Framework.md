@@ -2,7 +2,7 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
 
 1. [HTTP](#http) - Use this type when end-store has an http based API to access it. Example: AWS S3, Azure Blob, github, etc...
 2. [Consul](#consul) - Use this type when end-store is Consul
-3. [Cyberark](#cyberark-conjur) - Use this type when end-store is Conjur.
+3. [Cyberark](#cyberark-conjur) - Use this type when end-store is CyberArk Conjur.
 3. [Custom](#custom) - Use this type to provide custom implementation to pull GV values from an end-store of user choice
 
 While building the BE application image, use `--gv-provider` flag to select GV provider type - `http`, `consul`, `cyberark` OR `custom name`. To add more than one GV use comma separated format ex: `"consul,http"`. While using multiple gv providers if same key/value pair present in gvs then key/value pair from last mentioned gv is considered. More details are available in their respective sections below.
@@ -116,17 +116,16 @@ docker run \
 -p 8108:8108 --name=fdconsul fdconsul:latest
 ```
 
-## Cyberark-conjur
+## CyberArk-Conjur
 
 ### Prerequisites
--   The Conjur server that is to be used as key-value store for the application global variables must already be setup. For instructions on local installation and setup, see the Conjur [Quickstart](https://www.conjur.org/get-started/quick-start/oss-environment/).In the change the varibles and policies accordingly. Use the `my_app_data` file generated for CONJUR_LOGINNAME and CONJUR_APIKEY.
--   (Optional) For initializing Conjur client in secure mode, ensure that you have access to the CA certificate.
+-   The Conjur server that is to be used as key-value store for the application global variables must already be setup. For instructions on installation and setup, Refer to [Conjur Quick Start](https://www.conjur.org/get-started/quick-start/oss-environment/).
 
 ### Procedure
-1. Get the conjur details, such as server url,account name, your login and certificates from conjur admin.
+1. Get the Conjur server details, such as server URL, Account name, Login name, API key and certificates from Conjur admin.
+2. Use complete Conjur variable names in Tibco Business Events. I.e. If your variables in Conjur is of the format `<Conjur-account>:variable:<GV-Key>` then use `<GV-Key>` in your Tibco Business Events Application.
 
-2. Use complete conjur variable names in Tibco Business Events.If your variables in conjur is of the format `<Conjur-account>:variable:<GV-Key>` use only `<GV-Key>` in Application.
-For example: If a conjur variable is "myConjurAccount:variable:backend/ci/users-app/db-username" use "backend/ci/users-app/db-username" in your Tibco Business Events application.
+   Example: If a Conjur variable is "myConjurAccount:variable:backend/ci/users-app/db-username" then use "backend/ci/users-app/db-username" as the GV key in your Tibco Business Events application.
 
 ### Build
 To select this provider type, pass `cyberark` to --gv-provider flag while building the BE application image.
@@ -143,10 +142,10 @@ Sample:
 ### Run
 Following environment variables are applicable for this GV provider type:
 * CONJUR_SERVER_URL - Conjur Server URL
-* CONJUR_ACCOUNT - Account created in conjur
+* CONJUR_ACCOUNT - Account created in Conjur
 * CONJUR_LOGINNAME - User or host name
 * CONJUR_APIKEY - Api key
-* CONJUR_SECURE - Set value to `true` to run conjur cli in secure mode.Also copy the CA certificate in the same folder as application EAR and CDD files.
+* CONJUR_SECURE - Set value to `true` to run Conjur cli in secure mode. Also copy certificates in the same folder as application EAR and CDD files.
 
 Sample run:
 ```sh
