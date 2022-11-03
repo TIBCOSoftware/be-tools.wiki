@@ -2,7 +2,7 @@
 
 Global variable values are selected at runtime using values set in the following ways, shown in order of precedence, highest to lowest:
 
-1. GV Framework ->  HTTP,CONSUL,AWS - gv provider's list mentioned in the order of left to right is given the highest priority <br>
+1. GV Framework ->  HTTP,CONSUL,CYBERARK,AWS - gv provider's list mentioned in the order of left to right is given the highest priority <br>
     Example: In the above order, gv's defined in aws is given the highest priority
 2. Global Variable's defined in the helm chart - envVars section
 3. Kuberenetes secrets mentioned in the helm chart - envVarsFromSecrets section (if there are morethan one secret, then the secret which is listed at the last is given priority)

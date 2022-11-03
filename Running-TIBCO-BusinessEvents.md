@@ -128,6 +128,11 @@ Runtime Options:
     -   **`CONSUL_CACERT`**: Specify the absolute path of the CA certificates placed in the container.
     -   **`CONSUL_CLIENT_CERT`**: Specify the absolute path of the CLI certificates placed in the container.
     -   **`CONSUL_CLIENT_KEY`**: Specify the absolute path of the client keystore file placed in the container.
+    -   **`CONJUR_SERVER_URL`**: Specify the URL of the Conjur server.
+    -   **`CONJUR_ACCOUNT`**: Specify the Conjur Account used in Conjur server.
+    -   **`CONJUR_LOGINNAME`**: Specify the Conjur user or host for retrieving variables.
+    -   **`CONJUR_APIKEY`**: Specify the Api Key for the `CONJUR_LOGINNAME`.
+    -   **`CONJUR_SECURE`**: Specify as `true` to initialize Conjur in secure mode.If you want to initialize Conjur in insecure mode you need not use the variable.
     -   ***TRA properties***: You can specify any of the BusinessEvents engine and JVM properties as an environment variable.
 
         To use the property, append `**tra.**` at the beginning of the property name. For example, to use `java.extended.properties`, provide `**tra.**java.extended.properties` and its value as environment variable. The value of the environment variable `tra.java.extended.properties` overwrites the value of the `java.extended.properties` property in the be-engine.tra file.
