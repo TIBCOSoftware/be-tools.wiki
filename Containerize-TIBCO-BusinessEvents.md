@@ -8,7 +8,7 @@ Various details regarding containerizing BE are explained in below links:
 
 2. [Running Container Image](Running-TIBCO-BusinessEvents).
 
-3. [Using GV Configuration Framework](GV-Configuration-Framework).
+3. [Using Config Provider Framework](Config-Provider-Framework).
 
 4. [Multihost Clustering on AWS EC2 Using Docker](Setting-Up-BusinessEvents-Multihost-Clustering-on-Amazon-EC2-Instances-Using-Docker).
 

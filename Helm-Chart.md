@@ -27,7 +27,7 @@ cd cloud/kubernetes
 * For setting up local mysql database, update mysql->enabled to true in values.yaml
 * If you are using external servers(FTL) or databases(ex: MySQL, Cassandra), make sure that the url's are reachable by the cluster.  
 * If you are using global variable group in cdd file, instead of the slash '`/`' delimiter between global variable group name and global variable name, use "`_gv_`". For example, `port` is a global variable which is part of the `VariableGP` global variable group, then instead of using `VariableGP/port` in values.yaml file, use `VariableGP_gv_port`. Also, ensure that you do not use the "`gv`" token in any global variable group name or global variable name.
-* If you want to use custom GV provider, you need pass appropriate environment variables under `env` section of the values.yaml. For more details refer to [GV configuration Framework](https://github.com/TIBCOSoftware/be-tools/wiki/Using-GV-Configuration-Framework).
+* If you want to use custom config provider, you need pass appropriate environment variables under `env` section of the values.yaml. For more details refer to [Config Provider Framework](Config-Provider-Framework).
 * If your clusterprovider is `awsfargate` make sure to use `beservice.type` as `NodePort`.Also the `volumes.storageClass` should not be an existing storage class, as the storage class will be created on helm deployment.
 
 To install the chart with the release name `my-release` in azure

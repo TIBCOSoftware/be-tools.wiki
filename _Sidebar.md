@@ -8,7 +8,7 @@
   * [Run](Running-TIBCO-BusinessEvents)
     * [BE Application](Running-TIBCO-BusinessEvents-Application)
     * [BE RMS](Running-TIBCO-BusinessEvents-RMS)
-  * [GV Framework](GV-Configuration-Framework)
+  * [Config Provider Framework](Config-Provider-Framework)
     * [Order of Global Variables](GlobalVariables)
   * [Multihost Clustering on AWS EC2 Using Docker](Setting-Up-BusinessEvents-Multihost-Clustering-on-Amazon-EC2-Instances-Using-Docker)
 * [Kubernetes](Kubernetes)
@@ -40,6 +40,6 @@
   * [Testing](Testing)
   * [Sample YAML Files](Sample-YAML-Files-for-Kubernetes-Cluster)
 * AWS ECS
-  * [AWS Fargate](Running-BE-on-AWS-Fargate-using-ECS)
-  * [AWS ECS](Running-TEA-on-AWS-ECS)
+  * [Run BE App on AWS Fargate](Running-BE-on-AWS-Fargate-using-ECS)
+  * [Run Teagent on AWS ECS](Running-TEA-on-AWS-ECS)
 * [Cloud Foundry(TAS)](Cloud-Foundry)
