@@ -1,5 +1,8 @@
 Your TIBCO BusinessEvents application deployed on a cloud platform can use global variables from config provider framework. This framework allows customers to configure and pull GV values from various end-stores (also referred as config provider in this document)  when running the BE application in container mode. 
 
+**NOTE**: 
+* Config Provider is formerly known as gv framework, as config provider now includes certificate manager as an additional fetaure.
+
 #### Framework supports following types of GV providers:
 
 1. [GVHTTP](#gvhttp) - Use this type when end-store has an http based API to access it. Example: AWS S3, Azure Blob, github, etc...
