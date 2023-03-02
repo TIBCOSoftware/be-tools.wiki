@@ -48,7 +48,7 @@ Create BE application task and service using the below table:
 
 Note:
 * Select the Private subnets while creating BE service. 
-* Deploy any BE application referring to [Running BE application](https://github.com/ykalidin/sampleRepo/wiki/Running-BE-on-AWS-Fargate-using-ECS#running-be-application).
+* Deploy any BE application referring to [Running BE application](Running-BE-on-AWS-Fargate-using-ECS#running-be-application).
 * Set JMX port mapping for BE container in task creation .
 
 Access the TEA server url, the agent and BE instance details will be available.

@@ -96,7 +96,7 @@ Create BE application task and service using the below table:
 | beinferencenodetask  | inference-node | PU=default* | beinferencenodeservice  | >=1 | /opt/tibco/be/6.1/rms/shared/ |
 
 #### Test RMS Application
-  * Access the Webstudio Url using the created `rmsservice`. Your Webstudio Url will be http://<External-IP>:8090/WebStudio/. Add the JMX host and port of BE application in the WebStudio deployment settings.
+  * Access the Webstudio Url using the created `rmsservice`. Your Webstudio Url will be http://External-IP:8090/WebStudio/. Add the JMX host and port of BE application in the WebStudio deployment settings.
 
   * For testing RMS example, Refer to readme.html available in example/standard/WebStudio folder.
 
@@ -126,6 +126,6 @@ Create BE application task and service using the below table:
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | beinferencenodetask  | inference-node | PU=default* | beinferencenodeservice  | >=1 |
 
-Note: Deploy any BE application referring to [Running BE application](#https://github.com/TIBCOSoftware/be-tools/wiki/Running-BE-on-AWS-Fargate-using-ECS#running-be-application).
+Note: Deploy any BE application referring to [Running BE application](Running-BE-on-AWS-Fargate-using-ECS#running-be-application).
 
 Access the TEA server url, the agent and BE instance details will be available.
