@@ -31,7 +31,7 @@ Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker doc
   -s <installers-directory/BE_HOME_location> \
   -a <apps-artifact-directory> \
   -t <app-image-name>:<app-image-version> \
-  --gv-provider <names-of-GV-providers> \
+  --config-provider <names-of-config-providers> \
   -d <Dockerfile> \
   -b <name-of-build-tool>
   ```
@@ -100,7 +100,7 @@ This method is applicable only with `docker` build tool.
   build_image -i s2ibuilder \
   -s <installers-directory/BE_HOME_location> \
   -t <app-image-name>:<app-image-version> \
-  --gv-provider <names-of-GV-providers> \
+  --config-provider <names-of-config-providers> \
   -d <Dockerfile>
   ```
 

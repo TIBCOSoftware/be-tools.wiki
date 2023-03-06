@@ -1,18 +1,23 @@
-Your TIBCO BusinessEvents application deployed on a cloud platform can use global variables from gv configuration framework. This framework allows customers to configure and pull GV values from various end-stores (also referred as GV provider in this document) when running the BE application in container mode. Framework supports following types of GV providers:
+Your TIBCO BusinessEvents application deployed on a cloud platform can use global variables from config provider framework(formerly known as gv framework). This framework allows customers to configure and pull GV values from various end-stores (also referred as config provider in this document)  when running the BE application in container mode. 
 
-1. [HTTP](#http) - Use this type when end-store has an http based API to access it. Example: AWS S3, Azure Blob, github, etc...
-2. [Consul](#consul) - Use this type when end-store is Consul
-3. [Cyberark](#cyberark-conjur) - Use this type when end-store is CyberArk Conjur.
+
+#### Framework supports following types of GV providers:
+
+1. [GVHTTP](#gvhttp) - Use this type when end-store has an http based API to access it. Example: AWS S3, Azure Blob, github, etc...
+2. [GVConsul](#cgvonsul) - Use this type when end-store is Consul
+3. [GVCyberark](#gvcyberark-conjur) - Use this type when end-store is CyberArk Conjur.
 3. [Custom](#custom) - Use this type to provide custom implementation to pull GV values from an end-store of user choice
 
-While building the BE application image, use `--gv-provider` flag to select GV provider type - `http`, `consul`, `cyberark` OR `custom name`. To add more than one GV use comma separated format ex: `"consul,http"`. While using multiple gv providers if same key/value pair present in gvs then key/value pair from last mentioned gv is considered. More details are available in their respective sections below.
+While building the BE application image, use `--config-provider` flag to select config provider type - `gvhttp`, `gvconsul`, `gvcyberark` OR `custom name`. To add more than one GV use comma separated format ex: `"gvconsul,gvhttp"`. While using multiple config providers if same key/value pair present in gvs then key/value pair from last mentioned gv is considered. More details are available in their respective sections below.
 
-Note: Sample commands are given for `docker`. If you are using `buildah` replace `docker` with `buildah` in build commands. You can run with `podman` by simply replacing `docker` with `podman` command in all run commands.
+**Note**: 
+* Sample commands are given for `docker`. If you are using `buildah` replace `docker` with `buildah` in build commands. 
+* You can run with `podman` by simply replacing `docker` with `podman` command in all run commands.
 
-## HTTP
+## GVHTTP
 
 ### Build
-To select this provider type, pass `http` to --gv-provider flag while building the BE application image.
+To select this provider type, pass `http` to --config-provider flag while building the BE application image.
 
 Sample:
 ```sh
@@ -20,12 +25,12 @@ Sample:
 -i app \
 -s /home/user/tibco/installers \
 -a /home/user/tibco/app \
---gv-provider http \
+--config-provider http \
 -t fdhttp:latest
 ```
 
 ### Run
-Following environment variables are applicable for this GV provider type:
+Following environment variables are applicable for this Config provider type:
 * GVP_HTTP_SERVER_URL - end-store URL
 * GVP_HTTP_HEADERS - Header values to access the end-store API
 
@@ -51,7 +56,7 @@ docker run \
 -p 8108:8108 --name=fdhttpazure fdhttp:latest
 ```
 
-## Consul
+## GVConsul
 
 ### Prerequisites
 -   The Consul server that is to be used as key-value store for the application global variables must already be setup. For instructions on installation and setup, see the [Consul documentation](https://www.consul.io/docs/index.html).
@@ -76,19 +81,19 @@ docker run \
 2. \(Optional\) For the secured Consul server, copy the CA and CLI certificates in the same folder as application EAR and CDD files.
 
 ### Build
-To select this provider type, pass `consul` to --gv-provider flag while building the BE application image.
+To select this provider type, pass `consul` to --config-provider flag while building the BE application image.
 Sample:
 ```sh
 ./build_image.sh \
 -i app \
 -s /home/user/tibco/installers \
 -a /home/user/tibco/app \
---gv-provider consul \
+--config-provider consul \
 -t fdconsul:latest
 ```
 
 ### Run
-Following environment variables are applicable for this GV provider type:
+Following environment variables are applicable for this Config provider type:
 * CONSUL_SERVER_URL - Consul URL
 * BE_APP_NAME - App name created in the Consul
 * APP_CONFIG_PROFILE - Profile created in the Consul
@@ -116,7 +121,7 @@ docker run \
 -p 8108:8108 --name=fdconsul fdconsul:latest
 ```
 
-## CyberArk-Conjur
+## GVCyberArk-Conjur
 
 ### Prerequisites
 -   The Conjur server that is to be used as key-value store for the application global variables must already be setup. For instructions on installation and setup, Refer to [Conjur Quick Start](https://www.conjur.org/get-started/quick-start/oss-environment/).
@@ -128,19 +133,19 @@ docker run \
    Example: If a Conjur variable is "myConjurAccount:variable:backend/ci/users-app/db-username" then use "backend/ci/users-app/db-username" as the GV key in your Tibco Business Events application.
 
 ### Build
-To select this provider type, pass `cyberark` to --gv-provider flag while building the BE application image.
+To select this provider type, pass `cyberark` to --config-provider flag while building the BE application image.
 Sample:
 ```sh
 ./build_image.sh \
 -i app \
 -s /home/user/tibco/installers \
 -a /home/user/tibco/app \
---gv-provider "cyberark" \
+--config-provider "cyberark" \
 -t fdconjur:latest
 ```
 
 ### Run
-Following environment variables are applicable for this GV provider type:
+Following environment variables are applicable for this Config provider type:
 * CONJUR_SERVER_URL - Conjur Server URL
 * CONJUR_ACCOUNT - Account created in Conjur
 * CONJUR_LOGINNAME - User or host name
@@ -161,10 +166,10 @@ Note: For initializing the Conjur client in secure mode add `CONJUR_SECURE=true`
 ## Custom
 
 ### Implementation
-To add a custom GV provider, create a new folder under `be-tools/cloud/docker/gvproviders/custom/` and name it as per your choice - lets say `CUSTOM_PROVIDER`. Provide implementation as per below instructions:
+To add a custom GV provider, create a new folder under `be-tools/cloud/docker/configproviders/custom/` and name it as per your choice - lets say `CUSTOM_PROVIDER`. Provide implementation as per below instructions:
 
-1. Add `be-tools/cloud/docker/gvproviders/custom/CUSTOM_PROVIDER/setup.sh` (setup.bat for windows). This gets invoked by the framework during BE application docker build. Provide logic to download required packages & setup environment needed for the config provider.
-2. Add `be-tools/cloud/docker/gvproviders/custom/CUSTOM_PROVIDER/run.sh` (run.bat for windows). This gets invoked by the framework during run time. Provide logic to pull GV values from the end-store, parse and write them into the JSON file at `/home/tibco/be/gvproviders/output.json`
+1. Add `be-tools/cloud/docker/configproviders/custom/CUSTOM_PROVIDER/setup.sh` (setup.bat for windows). This gets invoked by the framework during BE application docker build. Provide logic to download required packages & setup environment needed for the config provider.
+2. Add `be-tools/cloud/docker/configproviders/custom/CUSTOM_PROVIDER/run.sh` (run.bat for windows). This gets invoked by the framework during run time. Provide logic to pull GV values from the end-store, parse and write them into the JSON file at `/home/tibco/be/configproviders/output.json`
 
 Sample `output.json` for reference:
 ```json
@@ -175,20 +180,20 @@ Sample `output.json` for reference:
 ```
 
 ### Build
-To select this provider type, pass `CUSTOM_PROVIDER` to --gv-provider flag while building the BE application image.
+To select this provider type, pass `CUSTOM_PROVIDER` to --config-provider flag while building the BE application image.
 Sample:
 ```sh
 ./build_image.sh \
 -i app \
 -s /home/user/tibco/installers \
---gv-provider CUSTOM_PROVIDER \
+--config-provider CUSTOM_PROVIDER \
 -t fdcustom:latest
 ```
 
 ### Example - custom/aws
-There is a custom GV provider `aws` added as a reference example. This GV provider can pull GVs from [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/getting-started/) or [AWS S3](https://aws.amazon.com/s3/getting-started/).
+There is a custom config provider `aws` added as a reference example. This GV provider can pull GVs from [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/getting-started/) or [AWS S3](https://aws.amazon.com/s3/getting-started/).
 
-Refer to following files at `be-tools/cloud/docker/gvproviders/custom/aws` for the implementation logic:
+Refer to following files at `be-tools/cloud/docker/configproviders/custom/aws` for the implementation logic:
 ```sh
 setup.sh -> Installs aws cli & other tools
 run.sh -> Configure aws cli, pull secrets from AWS Secrets Manager
@@ -201,7 +206,7 @@ Sample command to build BE app image which uses `aws` GV provider:
 ./build_image.sh \
 -i app \
 -s /home/user/tibco/installers \
---gv-provider aws \
+--config-provider aws \
 -t fdcustom:latest
 ```
 
@@ -218,7 +223,7 @@ docker run \
 -p 8108:8108 --name=fdcustom fdcustom:latest
 ```
 
-Note: This GV provider can be easily updated to pull GVs from `S3`. Uncomment the section "Read GV values from AWS S3 into JSON_FILE" and comment "Read GV values from AWS Secrets Manager into JSON_FILE" in `be-tools/cloud/docker/gvproviders/custom/aws/run.sh`. Also update environment variable's validations and echo statements accordingly.
+Note: This GV provider can be easily updated to pull GVs from `S3`. Uncomment the section "Read GV values from AWS S3 into JSON_FILE" and comment "Read GV values from AWS Secrets Manager into JSON_FILE" in `be-tools/cloud/docker/configproviders/custom/aws/run.sh`. Also update environment variable's validations and echo statements accordingly.
 
 
 **Parent Topic:** [Containerize TIBCO BusinessEvents](Containerize-TIBCO-BusinessEvents)
