@@ -25,7 +25,7 @@ Sample:
 -i app \
 -s /home/user/tibco/installers \
 -a /home/user/tibco/app \
---config-provider http \
+--config-provider gvhttp \
 -t fdhttp:latest
 ```
 
