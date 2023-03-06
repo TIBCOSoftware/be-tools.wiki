@@ -30,7 +30,7 @@ Usage: build_image.sh
 
  [-d/--docker-file]   :    Dockerfile to be used for generating image [optional]
 
- [--config-provider]      :    Name of Config provider to be included in the image ("gvconsul"|"gvhttp"|"gvcyberark"|"custom") [optional]
+ [--config-provider]  :    Name of Config provider to be included in the image ("gvconsul"|"gvhttp"|"gvcyberark"|"custom") [optional]
                            To add more than one config provider use comma separated format ex: "gvconsul,gvhttp" 
                            Note: This flag is ignored if --image-type is "teagent"
 
