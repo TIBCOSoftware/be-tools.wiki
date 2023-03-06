@@ -4,7 +4,7 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
 #### Framework supports following types of GV providers:
 
 1. [GVHTTP](#gvhttp) - Use this type when end-store has an http based API to access it. Example: AWS S3, Azure Blob, github, etc...
-2. [GVConsul](#gvonsul) - Use this type when end-store is Consul
+2. [GVConsul](#gvconsul) - Use this type when end-store is Consul
 3. [GVCyberark](#gvcyberark-conjur) - Use this type when end-store is CyberArk Conjur.
 3. [Custom](#custom) - Use this type to provide custom implementation to pull GV values from an end-store of user choice
 
