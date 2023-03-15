@@ -168,6 +168,19 @@ Runtime Options:
 
 For more details about the `docker run` command, see [Docker Documentation](https://docs.docker.com/engine/reference/commandline/run/). Details about `podman run` command, see [Podman Documentation](http://docs.podman.io/en/latest/markdown/podman-run.1.html).
 
+### Run as nonroot user:
+
+If you want to run TIBCO BusinessEvents Container Application as nonroot user, use below command:
+```
+docker run -u <userid> <options and image name>
+```
+**Note:** If you are mounting any folders from the host machine, make sure that given userid has enough access permissions.
+
+Example:
+```
+docker run -u 1234 fdcache:v01
+```
+
 ### Details for running each component
 
 1.  [Running TIBCO BusinessEvents Application](Running-TIBCO-BusinessEvents-Application)
