@@ -30,6 +30,12 @@ cd cloud/kubernetes
 * If you want to use custom config provider, you need pass appropriate environment variables under `env` section of the values.yaml. For more details refer to [Config Provider Framework](Config-Provider-Framework).
 * If your clusterprovider is `awsfargate` make sure to use `beservice.type` as `NodePort`.Also the `volumes.storageClass` should not be an existing storage class, as the storage class will be created on helm deployment.
 
+Run helm dependency update before installing BE helm chart
+
+```
+helm dep up
+```
+
 To install the chart with the release name `my-release` in azure
 
 ```
