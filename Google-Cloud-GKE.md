@@ -1,9 +1,4 @@
-You can run any TIBCO BusinessEvents application on Google Kubernetes Engine(GKE)
-
-For details, see [Google Kubernetes Engine](https://cloud.google.com/kubernetes-engine)
-
-Note: If you build your container image using `buildah` tool, similar to docker `login`,`tag`,`push` or `pull` commands same is available with `buildah` tool.
-
+You can run any TIBCO BusinessEvents application on Google Kubernetes Engine(GKE). For GKE details, refer to [Google Kubernetes Engine](https://cloud.google.com/kubernetes-engine)
 
 ## Pre Requisites
 * Install [gcloud-cli](https://cloud.google.com/sdk/docs/install)
