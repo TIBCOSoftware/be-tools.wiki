@@ -1,4 +1,4 @@
-You can run any TIBCO BusinessEvents application on Google Kubernetes Engine(GKE). For GKE details, refer to [Google Kubernetes Engine](https://cloud.google.com/kubernetes-engine)
+You can run TIBCO BusinessEvents application on Microsoft Azure based Kubernetes cluster and monitor them by using TIBCO BusinessEvents Enterprise Administrator Agent. Also manage business rules through WebStudio by running RMS on Google Kubernetes Engine(GKE). For GKE details, refer to [Google Kubernetes Engine](https://cloud.google.com/kubernetes-engine)
 
 ## Pre Requisites
 * Install [gcloud-cli](https://cloud.google.com/sdk/docs/install)
