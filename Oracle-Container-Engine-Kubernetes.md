@@ -1,4 +1,4 @@
-You can run TIBCO BusinessEvents application on Microsoft Azure based Kubernetes cluster and monitor them by using TIBCO BusinessEvents Enterprise Administrator Agent. Also manage business rules through WebStudio by running RMS on Oracle Container Engine Kubernetes. For Oracle Kubernetes details, refer to [Oracle Kubernetes](https://www.oracle.com/in/cloud-native/container-engine-kubernetes)
+You can run TIBCO BusinessEvents application on Oracle Container Engine Kubernetes and monitor them by using TIBCO BusinessEvents Enterprise Administrator Agent. Also manage business rules through WebStudio by running RMS on Oracle Container Engine Kubernetes. For Oracle Kubernetes details, refer to [Oracle Kubernetes](https://www.oracle.com/in/cloud-native/container-engine-kubernetes)
 
 
 ## Registry Setup
