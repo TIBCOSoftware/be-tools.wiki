@@ -7,8 +7,6 @@ You can run TIBCO BusinessEvents application on Microsoft Azure based Kubernetes
     ```
     az login
     ```
-
-
 ## Registry Setup
 * Login into Azure Portal and create docker [docker registry doc](https://learn.microsoft.com/en-us/azure/container-registry/).
 * Login to [docker registry](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-get-started-docker-cli?tabs=azure-cli#log-in-to-a-registry), tag and push [docker images](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-get-started-docker-cli?tabs=azure-cli#pull-the-image-from-your-registry)
