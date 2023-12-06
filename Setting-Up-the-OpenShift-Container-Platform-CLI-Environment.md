@@ -95,7 +95,14 @@ Create the cluster using following command. This may take around ~30 mins to cre
 apiServer=$(az aro show -g $RESOURCEGROUP -n $CLUSTER --query apiserverProfile.url -o tsv)
 oc login $apiServer -u kubeadmin -p <kubeadmin password>
 ```
+### Delete the cluster
+Delete the cluster using following command. This may take around ~15 mins to delete the cluster.
 
+```
+  az aro delete \
+    --resource-group $RESOURCEGROUP \
+    --name $CLUSTER 
+```
 
 ## Setup Azure registry
 
