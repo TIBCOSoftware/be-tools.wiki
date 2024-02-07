@@ -10,7 +10,7 @@ Create ECS Cluster using below steps:
 
 1) Go to AWS Management Console → VPC. Create VPC with 2 private and 2 public subnets. If you are using AWS default option "VPC,subnets,etc." to create the required resources(VPC,Subents,Routetables,Nat gateways,etc), make sure to change the Nat gateways from 'None' to '1 per AZ' or 'In 1 AZ'.
 
-2) Go to AWS Management Console → Elastic Container Service.Create ECS cluster selecting the VPC and 2 private subnets created in step 1.
+2) Go to AWS Management Console → Elastic Container Service.Create ECS EC2 cluster selecting the VPC and 2 private subnets created in step 1.
 
 Note: Create all the tasks and services below with network as "awsvpc"
 

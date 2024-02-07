@@ -36,7 +36,5 @@
     * [Monitoring BE App](Monitoring-TIBCO-BusinessEvents-Applications)
   * [Testing](Testing)
   * [Sample YAML Files](Sample-YAML-Files-for-Kubernetes-Cluster)
-* AWS ECS
-  * [Run BE on ECS Fargate](Running-BE-on-AWS-Fargate-using-ECS)
-  * [Run Teagent on ECS EC2](Running-TEA-on-AWS-ECS)
+* [Run BE on AWS ECS(EC2/Fargate)](Running-BE-on-AWS-ECS)
 * [Cloud Foundry(TAS)](Cloud-Foundry)
