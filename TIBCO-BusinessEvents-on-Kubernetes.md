@@ -5,9 +5,9 @@ For more information about Kubernetes, see [Kubernetes documentation](https://ku
 In TIBCO BusinessEvents, to form a cluster, discovery nodes starts a cluster and other non-discovery nodes \(cache and inference\) connect to one or more discovery nodes and become members of the cluster. In Kubernetes, each TIBCO BusinessEvents node runs as a Kubernetes *pod*  which communicate with others via their IP addresses. However, due to the dynamic nature of the IP addresses, non-discovery nodes cannot always connect to discovery nodes. To resolve this, these nodes are modeled as Kubernetes *services* which reachable by its name using Kubernetes DNS. Non-discovery nodes use indirection by using the Kubernetes service to connect to discovery nodes.
 
 -   [TIBCO BusinessEvents on AWS Based Kubernetes](TIBCO-BusinessEvents-on-AWS-Based-Kubernetes)
--   [TIBCO BusinessEvents on Microsoft Azure Based Kubernetes](TIBCO-BusinessEvents-on-Microsoft-Azure-Based-Kubernetes)
+-   [TIBCO BusinessEvents on Microsoft Azure Based Kubernetes](Microsoft-Azure-Based-Kubernetes)
 -   [TIBCO BusinessEvents on OpenShift Container Platform Based Kubernetes](TIBCO-BusinessEvents-on-OpenShift-Container-Platform-Based-Kubernetes)
--   [TIBCO BusinessEvents on Pivotal Based Kubernetes](TIBCO-BusinessEvents-on-Pivotal-Based-Kubernetes)
-- [TIBCO BusinessEvents on Oracle Based Kubernetes](Oracle-Container-Engine-Kubernetes)
+-   [TIBCO BusinessEvents on TKGI Based Kubernetes](Setting-up-a-Kubernetes-Cluster-With-Enterprise-TKGI)
+-   [TIBCO BusinessEvents on Oracle Based Kubernetes](Oracle-Container-Engine-Kubernetes)
 -   [TIBCO BusinessEvents on Minikube Based Kubernetes](TIBCO-BusinessEvents-on-Minikube-Based-Kubernetes)
 
