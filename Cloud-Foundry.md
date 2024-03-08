@@ -5,11 +5,11 @@ This document describes how to deploy a `TIBCO BusinessEvents` application conta
 `TAS for VMs` is based on [Cloud Foundry](https://www.cloudfoundry.org/) and one of the `Cloud Foundry` certified distributions, which is an open-source cloud app platform, providing a choice of clouds, developer frameworks, and app services.
 
 ## Prerequisites
-* `VMware Tanzu Application Service for VMs` environment on your prefered cloud provider (`AWS`, `Azure`, `GCP`, etc) which involves installing [Ops Manager](https://docs.pivotal.io/ops-manager/2-10/install/index.html) and configuring [TAS for VMs](https://docs.pivotal.io/application-service/2-11/operating/configure-pas.html)
+* `VMware Tanzu Application Service for VMs` environment on your prefered cloud provider (`AWS`, `Azure`, `GCP`, etc) which involves installing [Ops Manager](https://docs.vmware.com/en/VMware-Tanzu-Operations-Manager/index.html) and configuring [TAS for VMs](https://docs.vmware.com/en/VMware-Tanzu-Application-Service/5.0/tas-for-vms/concepts-overview.html)
 
-Note: We have tried on `Azure` cloud platform with [Small Footprint TAS for VMs](https://docs.pivotal.io/application-service/2-11/operating/small-footprint.html) which is a repackaging of the `TAS for VMs` components into a smaller deployment with fewer virtual machines (VMs), however steps outlined in this document should work similarly with other cloud providers as well as `TAS for VMs`.
-* Install [Cloud Foundry Command Line Interface (cf CLI)](https://docs.pivotal.io/application-service/2-11/cf-cli/install-go-cli.html) on your local machine which is used to interact with Cloud Foundry environment i.e. `TAS for VMs`
-* `TIBCO BusinessEvents` application container image. For more information refer to [Building TIBCO BusinessEvents Application Docker Image](Building-TIBCO-BusinessEvents-Application).We have used Fraud Detection sample application bundled with BE release for building the images. Once you build the `TIBCO BusinessEvents` application container image, make sure to push the same on to preferred cloud Container Registry.
+Note: We have tried on `Azure` cloud platform with [Small Footprint TAS for VMs](https://docs.vmware.com/en/VMware-Tanzu-Application-Service/5.0/tas-for-vms/small-footprint.html) which is a repackaging of the `TAS for VMs` components into a smaller deployment with fewer virtual machines (VMs), however steps outlined in this document should work similarly with other cloud providers as well as `TAS for VMs`.
+* Install [Cloud Foundry Command Line Interface (cf CLI)](https://docs.cloudfoundry.org/cf-cli/install-go-cli.html) on your local machine which is used to interact with Cloud Foundry environment i.e. `TAS for VMs`
+* `TIBCO BusinessEvents` application container image. For more information refer to [Building TIBCO BusinessEvents Application Docker Image](Building-TIBCO-BusinessEvents-Application).
 
 ## Setup
 
@@ -19,10 +19,15 @@ Note: We have tried on `Azure` cloud platform with [Small Footprint TAS for VMs]
    cf login -a API-URL -u USERNAME -p PASSWORD
    ```
 
-   * `API-URL` is your API endpoint, the URL of the Cloud Controller in your TAS for VMs instance.
+example
+
+    ```
+    cf login -a api.system.example.com -u admin -p <password>
+    ```
+   * `API-URL` is your API endpoint, the URL of the Cloud Controller in your TAS for VMs instance, which is the system domain defined in domains section of TAS tile.
    * `USERNAME` and `PASSWORD` are the Admin credentials in UAA section from TAS tile Credentials tab.
    
-   For more information on command line options refer [here](https://docs.pivotal.io/application-service/2-10/cf-cli/getting-started.html).
+   For more information on command line options refer [here](https://docs.cloudfoundry.org/cf-cli/getting-started.html).
  
 2. Target a specific organization and space. 
      
@@ -58,7 +63,7 @@ Follow below steps to deploy BE application image with single cache and inferenc
     * Update BE Docker image. If your docker image is in a Private repository update Docker username. While pushing the application append CF_DOCKER_PASSWORD=PASSWORD to the cf push command (in Step 3) as below:
    
       ```sh
-       CF_DOCKER_PASSWORD=PASSWORD cf push <APP-NAME> -u process
+       CF_DOCKER_PASSWORD=$PASSWORD cf push <APP-NAME> -u process
       ```
     Note: If your Private repository is AWS ECR refer [here](https://docs.cloudfoundry.org/devguide/deploy-apps/push-docker.html#ecr). Google Container registry refer [here](https://docs.cloudfoundry.org/devguide/deploy-apps/push-docker.html#gcr).
 
@@ -133,3 +138,21 @@ Add Route for the application port:
     ```sh
     cf logs <APP_NAME> --recent
     ```
+## Delete App
+
+1. Delete app with below command
+    
+    ```
+    cf delete <APPNAME>
+    ```
+  example:
+  * To delete app only, execute below command
+
+     ```
+    cf delete cache
+    ```
+   * To delete app and routes without confirmation, execute below command
+     ```
+     cf delete -rf cache
+     ```
+Note: If you wish not to delete route, omit `r` from the above command
