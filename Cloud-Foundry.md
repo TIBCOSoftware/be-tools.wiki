@@ -19,7 +19,7 @@ Note: We have tried on `Azure` cloud platform with [Small Footprint TAS for VMs]
    cf login -a API-URL -u USERNAME -p PASSWORD
    ```
 
-example
+* For example
 
     ```
     cf login -a api.system.example.com -u admin -p <password>
