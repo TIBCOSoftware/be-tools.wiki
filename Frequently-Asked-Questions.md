@@ -1,4 +1,3 @@
-# Frequently Asked Questions
 - [SPI communication exception between EC2 nodes provisioned using AMS](#spi-communication-exception-between-ec2-nodes)
 - [Ignite clustering not working on Rancher Kubernetes](#ignite-clustering-not-working-on-rancher-kubernetes)
 
