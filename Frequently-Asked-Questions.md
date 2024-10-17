@@ -1,10 +1,16 @@
-The FAQs lists the common problems faced in BE cloud deployments.
+# Frequently Asked Questions
+- [SPI communication exception between EC2 nodes provisioned using AMS](spi-communication-exception-between-ec2-nodes)
+- [Ignite clustering not working on Rancher Kubernetes](ignite-clustering-not-working-on-rancher-kubernetes)
 
-1.  Establishing connection between Ignite nodes in AWS different AWS boxes gives spi communication exception
+## SPI communication exception between EC2 nodes
+- You may observe SPI communication exception between BE Ignite nodes deployed on EC2 boxes provisioned using Amazon Managed Service (AMS).
+- Solution: Remove short name aliases (if any) from /etc/hosts file for the loopback IP entry i.e 127.0.0.1
 
-      * Solution: When the EC2 is created using AMS, remove all short name entries to 127.0.0.1 in the hostfile.
+## Ignite clustering not working on Rancher Kubernetes
+If node is not able to join the cluster try adding below annotations to the deployments:
 
-2.  Ignite clustering not working on Rancher Kubernetes
-      * Solution: If node is not able to join the cluster add below properties:
-   
-        traffic.sidecar.istio.io/excludeInboundPorts: "47100,47500" traffic.sidecar.istio.io/excludeOutboundPorts: "47100,47500"
+```sh
+traffic.sidecar.istio.io/excludeInboundPorts: "47100,47500"
+
+traffic.sidecar.istio.io/excludeOutboundPorts: "47100,47500"
+```
