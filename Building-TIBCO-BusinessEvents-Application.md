@@ -83,8 +83,103 @@ Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker doc
     -t fdapp
     ```
 
+#### Method Two - Building BE Application image from Base image
 
-#### Method Two - Building using Source-to-Image (S2I) toolkit
+First prepare Base image. Go to the `BE_HOME/cloud/docker` folder and run the `build_image` script.
+
+  **Syntax:**
+
+  ```
+  build_image -i base \
+  -s <installers-directory/BE_HOME_location> \
+  -t <base-image-name>:<base-image-version> \
+  --config-provider <names-of-config-providers> \
+  -d <Dockerfile> \
+  -b <name-of-build-tool>
+  ```
+
+-   **Using Software Installers**
+    
+    The source type should be installers directory location to build image using the installers.
+    
+    **Example Using Docker**
+    ```
+    ./build_image.sh -i base \
+    -s /home/user/tibco/installers \
+    -t base:6.3
+    ```
+
+    **Example Using Buildah**
+    ```
+    ./build_image.sh -i base \
+    -s /home/user/tibco/installers \
+    -b buildah \
+    -t base:6.3
+    ```
+    **Note:** `buildah` supported only in linux
+
+
+-   **\(*Windows and Linux Only*\) Using Existing TIBCO BusinessEvents Installation**
+
+     The source type should be BE_HOME location to build image from the installation.
+
+    **Example Using Docker**
+
+    ```
+    ./build_image.sh -i base \
+    -s /home/user/tibco/be/6.3 \
+    -t base:6.3
+    ```
+    **Note:** For the Windows platform, use `build_image.bat` script and enclose all arguments in double quotes \("\).
+
+    **Example Using Buildah(Linux Only)**
+
+    ```
+    ./build_image.sh -i base \
+    -s /home/user/tibco/be/6.3 \
+    -b buildah \
+    -t base:6.3
+    ```
+
+**Marshall application artifacts ready for build**
+
+  Copy BE Application EAR, CDD and any 3rd Party JAR files to a folder that will be referenced as the `apps-artifact-directory` value.
+
+  Go to the `BE_HOME/cloud/docker` folder and run the `build_image` script.
+
+  **Syntax:**
+
+  ```
+  build_image -i app \
+  -s <base-image-name>:<base-image-version> \
+  -a <apps-artifact-directory> \
+  -t <app-image-name>:<app-image-version> \
+  -b <name-of-build-tool>
+  ```
+
+-   **Using Base image**
+    
+    The source type should be base image name and tag.
+    
+    **Example Using Docker**
+    ```
+    ./build_image.sh -i app \
+    -s base:6.3 \
+    -a /home/user/tibco/be/6.3/examples/standard/FraudDetection \
+    -t fdapp
+    ```
+
+    **Example Using Buildah**
+    ```
+    ./build_image.sh -i app \
+    -s base:6.3 \
+    -a /home/user/tibco/be/6.3/examples/standard/FraudDetection \
+    -b buildah \
+    -t fdapp
+    ```
+    **Note:** `buildah` supported only in linux
+
+#### Method Three - Building using Source-to-Image (S2I) toolkit
 
 This method is applicable only with `docker` build tool.
 

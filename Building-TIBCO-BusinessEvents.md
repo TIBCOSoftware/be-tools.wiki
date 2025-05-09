@@ -10,6 +10,7 @@ You can build [OCI](https://opencontainers.org/) container images for TIBCO Busi
 TIBCO BusinessEvents provides the `build_image` script for building images of TIBCO BusinessEvents application and its components at `BE_HOME\cloud\docker`. Use the `--image-type` as below for the respective images:
 
 -   `app` - To build the Container image for your TIBCO BusinessEvents application.
+-   `base` - To build the base image for your TIBCO BusinessEvents application.
 -   `s2ibuilder` - To build the S2I Container image for your TIBCO BusinessEvents application.
 -   `rms` - To build the Container image for RMS.
 -   `teagent` - To build the Container image for TIBCO BusinessEvents Enterprise Administrator Agent.
@@ -17,24 +18,25 @@ TIBCO BusinessEvents provides the `build_image` script for building images of TI
 ```sh
 Usage: build_image.sh
 
- [-i/--image-type]    :    Type of the image to build ("app"|"rms"|"teagent"|"s2ibuilder") [required]
+ [-i/--image-type]    :    Type of the image to build ("app"|"rms"|"teagent"|"s2ibuilder"|"base") [required]
 
  [-a/--app-location]  :    Path to BE application where cdd, ear & optional supporting jars are present
                            Note: Required if --image-type is "app"
                                  Optional if --image-type is "rms"
-                                 Ignored  if --image-type is "teagent" or "s2ibuilder"
+                                 Ignored  if --image-type is "teagent","s2ibuilder" or "base"
 
  [-s/--source]        :    Path to BE_HOME or TIBCO installers (BusinessEvents, Activespaces or FTL) are present (default "../../")
+                           Note: Alternatively, use the base docker image name, applicable only if --image-type is app
 
  [-t/--tag]           :    Name and optionally a tag in the 'name:tag' format [optional]
 
  [-d/--docker-file]   :    Dockerfile to be used for generating image [optional]
 
- [--config-provider]  :    Name of Config provider to be included in the image ("gvconsul"|"gvhttp"|"gvcyberark"|"custom") [optional]
-                           To add more than one config provider use comma separated format ex: "gvconsul,gvhttp" 
+ [--config-provider]  :    Name of Config Provider to be included in the image ("gvconsul"|"gvhttp"|"gvcyberark"|"cmcncf"|"custom") [optional]
+                           To add more than one Config Provider use comma separated format ex: "gvconsul,gvhttp"
                            Note: This flag is ignored if --image-type is "teagent"
 
- [--disable-tests]    :    Disables docker unit tests on created image (applicable only for "app" and "s2ibuilder" image types) [optional]
+ [--disable-tests]    :    Disables docker unit tests on created image (applicable only for "app" , "base" and "s2ibuilder" image types) [optional]
 
  [-b/--build-tool]    :    Build tool to be used ("docker"|"buildah") (default is "docker")
                            Note: s2ibuilder image and docker unit tests not supported for buildah.
@@ -44,9 +46,9 @@ Usage: build_image.sh
                                  OpenJDK can be downloaded from https://jdk.java.net/java-se-ri/11.
 
  [--optimize]         :    Enables container image size optimization [optional]
-                           When CDD/EAR available, most of the modules are identified automatically. 
-                           Additional module names can be passed as comma separated string. Ex: "process,query,pattern,analytics" 
-                           Supported modules: analytics, as2, as4, cassandra, eclipse, ftl, http, ignite, influx, kafka, kinesis, liveview, mqtt, opentelemetry, pattern, process, query, soap, sqlserver, store & streambase.
+                           When CDD/EAR available, most of the modules are identified automatically.
+                           Additional module names can be passed as comma separated string. Ex: "process,query,pattern,analytics"
+                           Supported modules: analytics, as2, as4, cassandra, eclipse, ftl, http, ignite, influx, kafka, kinesis, liveview, mqtt, opentelemetry, pattern, process, pulsar, query, soap, sqlserver, store & streambase.
 
  [-h/--help]          :    Print the usage of script [optional]
 
