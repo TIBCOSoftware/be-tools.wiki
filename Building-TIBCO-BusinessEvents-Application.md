@@ -6,7 +6,9 @@ You can build the Container image by two methods:
 
 1) Building Application image using BE cloud tools + downloaded software installers/installed BE product + Application artifacts
 
-2) Building S2I assemble image Using BE cloud tools + downloaded software installers/installed BE product + Source-to-Image (S2I) toolkit + Application artifacts
+2) Building Base image Using BE cloud tools + downloaded software installers/installed BE product + Application artifacts
+
+3) Building S2I assemble image Using BE cloud tools + downloaded software installers/installed BE product + Source-to-Image (S2I) toolkit + Application artifacts
 
 ### Prerequisites
 - Check the complete information provided in [Building TIBCO BusinessEvents](Building-TIBCO-BusinessEvents).
