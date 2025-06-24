@@ -174,10 +174,10 @@ Note: For initializing the Conjur client in secure mode add `CONJUR_SECURE=true`
 ## Custom
 
 ### Implementation
-To add a custom GV provider, create a new folder under `be-tools/cloud/docker/configproviders/custom/` and name it as per your choice - lets say `CUSTOM_PROVIDER`. Provide implementation as per below instructions:
+To add a custom GV provider, create a new folder under `be-tools/cloud/docker/configproviders/custom/` and name it as per your choice - lets say `gvCUSTOM_PROVIDER`. The name should be prefixed with `gv`. Provide implementation as per below instructions:
 
-1. Add `be-tools/cloud/docker/configproviders/custom/CUSTOM_PROVIDER/setup.sh` (setup.bat for windows). This gets invoked by the framework during BE application docker build. Provide logic to download required packages & setup environment needed for the config provider.
-2. Add `be-tools/cloud/docker/configproviders/custom/CUSTOM_PROVIDER/run.sh` (run.bat for windows). This gets invoked by the framework during run time. Provide logic to pull GV values from the end-store, parse and write them into the JSON file at `/home/tibco/be/configproviders/output.json`
+1. Add `be-tools/cloud/docker/configproviders/custom/gvCUSTOM_PROVIDER/setup.sh` (setup.bat for windows). This gets invoked by the framework during BE application docker build. Provide logic to download required packages & setup environment needed for the config provider.
+2. Add `be-tools/cloud/docker/configproviders/custom/gvCUSTOM_PROVIDER/run.sh` (run.bat for windows). This gets invoked by the framework during run time. Provide logic to pull GV values from the end-store, parse and write them into the JSON file at `/home/tibco/be/configproviders/output.json`
 
 Sample `output.json` for reference:
 ```json
@@ -188,13 +188,13 @@ Sample `output.json` for reference:
 ```
 
 ### Build
-To select this provider type, pass `CUSTOM_PROVIDER` to --config-provider flag while building the BE application image.
+To select this provider type, pass `gvCUSTOM_PROVIDER` to --config-provider flag while building the BE application image.
 Sample:
 ```sh
 ./build_image.sh \
 -i app \
 -s /home/user/tibco/installers \
---config-provider CUSTOM_PROVIDER \
+--config-provider gvCUSTOM_PROVIDER \
 -t fdcustom:latest
 ```
 
