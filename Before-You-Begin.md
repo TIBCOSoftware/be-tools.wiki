@@ -23,6 +23,7 @@ Before you begin, you must be familiar with the following concepts and services:
 
 Ensure that you have the following infrastructure in place:
 
+-   TIBCO BusinessEvents Enterprise Edition must be activated with a valid license before it can start. For more information, see the [Activation](Activation)
 -   TIBCO BusinessEvents installation and a TIBCO BusinessEvents project that you want to deploy and run on the cloud. For installation instructions, see the *TIBCO BusinessEvents Installation Guide* at [TIBCO BusinessEvents Documentation](https://docs.tibco.com/products/tibco-businessevents-enterprise-edition).
 -   Clone or download the `cloud` folder from the [TIBCO BusinessEvents GitHub repository](https://github.com/TIBCOSoftware/be-tools) to your system. You can download the `cloud` folder to any location on your system. The `cloud` folder contains utilities to deploy and monitor your TIBCO BusinessEvents applications on different cloud platforms.
 
