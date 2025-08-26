@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Before You Begin](Before-You-Begin)
+* [Activation](Activation)
 * [Containerize](Containerize-TIBCO-BusinessEvents)
   * [Build](Building-TIBCO-BusinessEvents)
     * [BE Application](Building-TIBCO-BusinessEvents-Application)
