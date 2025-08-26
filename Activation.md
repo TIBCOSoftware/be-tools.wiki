@@ -6,7 +6,7 @@ For activation instructions, refer to the *TIBCO BusinessEvents Getting Started 
 
 1. **In-Product Activation (Local Activation)**
 
-    Mount the folder containing the license file into the container and set the TIB_ACTIVATION environment variable to the license file path.
+    Mount the folder containing the license file into the container and set the **TIB_ACTIVATION** tra property to the license file path.
 
         Example:
         docker run -e tra.java.property.TIB_ACTIVATION=/license/file/path <dockerimage>
@@ -15,7 +15,7 @@ For activation instructions, refer to the *TIBCO BusinessEvents Getting Started 
 
 2. **TIBCO Activation Service (Remote Activation)**
 
-    Set the TIB_ACTIVATION environment variable to the Activation Service URL when running the container.
+    Set the **TIB_ACTIVATION** tra property to the Activation Service URL when running the container.
 
         Example:
         docker run -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> <dockerimage>
