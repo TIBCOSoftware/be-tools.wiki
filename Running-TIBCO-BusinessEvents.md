@@ -12,6 +12,7 @@ You can use `Docker` or `Podman` for running the TIBCO BusinessEvents Container 
 docker run --net=<NETWORK_NAME> \
 -p <CONTAINER_PORT>:<HOST_PORT> \
 -v <LOCAL_DIRECTORIES>:<CONTAINER_DIRECTORIES> \
+-e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
 -e <ENVIRONMENT_VARIABLES> \
 <IMAGE_NAME>:<IMAGE_VERSION>
 ```
@@ -21,6 +22,7 @@ docker run --net=<NETWORK_NAME> \
 podman run --net=<NETWORK_NAME> \
 -p <CONTAINER_PORT>:<HOST_PORT> \
 -v <LOCAL_DIRECTORIES>:<CONTAINER_DIRECTORIES> \
+-e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
 -e <ENVIRONMENT_VARIABLES> \
 <IMAGE_NAME>:<IMAGE_VERSION>
 ```
@@ -54,6 +56,7 @@ Runtime Options:
         --name=inference \
         -e AS_DISCOVER_URL=tcp://cache:50000 \
         -e PU=default \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
         -p 8109:8109 \
         fdcache:v01
         ```
@@ -68,13 +71,15 @@ Runtime Options:
         -e PU=cache \
         -e JMX_PORT=5556 \
         -e ENGINE_NAME=be-engine-ascache \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
         fdcache:v01
         ```
         Running inferance agent in root less mode:
         ```
         podman run --network=host \
         -e AS_DISCOVER_URL="tcp://127.0.0.1:50000" \
-        -e AS_LISTEN_PORT=51000 \        
+        -e AS_LISTEN_PORT=51000 \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \        
         fdcache:v01
         ```
 
@@ -84,6 +89,7 @@ Runtime Options:
         docker run --net=be_network \
         --name=cacheagent \
         -e PU=cache \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
         fdcache:v01
         ```
 
@@ -94,6 +100,7 @@ Runtime Options:
         --name=cacheagent \
         -e PU=cache \
         –e LOG_LEVEL=\*:debug \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
         fdcache:v01
         ```
 
@@ -105,6 +112,7 @@ Runtime Options:
         -p 5555:5555 \
         -e PU=default \
         -e DOCKER_HOST=10.97.123.56 \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
         sample:v01
         ```
 
@@ -152,6 +160,7 @@ Runtime Options:
         -e "tra.java.heap.size.max=1024m" \
         -e "tra.java.stack.size=2m" \
         -e="tra.java.extended.properties=-server -Xms512m -Xmx512m -javaagent:%BE_HOME%/lib/cep-base.jar -XX:MaxMetaspaceSize=256m -XX:+UseParNewGC -XX:+UseConcMarkSweepGC" \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
         com.tibco.be.fd:v016
         ```
 
