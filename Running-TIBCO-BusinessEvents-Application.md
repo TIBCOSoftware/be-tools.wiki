@@ -12,6 +12,7 @@ Syntax Using Docker:
 docker run --net=<NETWORK_NAME> \
 -p <CONTAINER_PORT>:<HOST_PORT> \
 -v <LOCAL_DIRECTORIES>:<CONTAINER_DIRECTORIES> \
+-e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
 -e <ENVIRONMENT_VARIABLES> \
 <IMAGE_NAME>:<IMAGE_VERSION>
 ```
@@ -21,6 +22,7 @@ Syntax Using Podman:
 podman run --net=<NETWORK_NAME> \
 -p <CONTAINER_PORT>:<HOST_PORT> \
 -v <LOCAL_DIRECTORIES>:<CONTAINER_DIRECTORIES> \
+-e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
 -e <ENVIRONMENT_VARIABLES> \
 <IMAGE_NAME>:<IMAGE_VERSION>
 ```
@@ -30,7 +32,7 @@ podman run --net=<NETWORK_NAME> \
 #### Running inmemory Application
 
 ```
-docker run -p 8110:8110 -e PU=default "HOSTNAME=localhost" httpapp 
+docker run -p 8110:8110 -e PU=default "HOSTNAME=localhost" -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> httpapp 
 ```
 
 #### Running Activespaces Legacy Cache Application
@@ -55,6 +57,7 @@ Example Using Docker.
     docker run --net=net1 \
     -e PU=cache \
     --name=cacheagent \
+    -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
     be6dascache:v1
     ```
     
@@ -63,6 +66,7 @@ Example Using Docker.
     docker run --net=net1 \
     -e PU=default \
     -e AS_DISCOVER_URL=tcp://cacheagent:50000 \
+    -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
     --name=inferenceagent \
     -p 8109:8109 \
     be6dascache:v1
@@ -89,6 +93,7 @@ With podman we can create network only in root user mode. If you like to run in 
         -e PU=cache \
         -e JMX_PORT=5556 \
         -e ENGINE_NAME=be-engine-ascache  \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
         be6dascache:v1
         ```
     
@@ -98,6 +103,7 @@ With podman we can create network only in root user mode. If you like to run in 
         -e PU=default \
         -e AS_LISTEN_PORT=51000 \
         -e AS_DISCOVER_URL=tcp://127.0.0.1:50000 \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
         be6dascache:v1
         ```
 
@@ -121,6 +127,7 @@ With podman we can create network only in root user mode. If you like to run in 
         ```
         sudo podman run --net=net1 \
         -e PU=cache \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
         be6dascache:v1
         ```
 
@@ -134,6 +141,7 @@ With podman we can create network only in root user mode. If you like to run in 
         sudo podman run --net=net1 \
         -e PU=default \
         -e AS_DISCOVER_URL=tcp://<cache-ip>:50000 \
+        -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> \
         -p 8109:8109 \
         be6dascache:v1
         ```
