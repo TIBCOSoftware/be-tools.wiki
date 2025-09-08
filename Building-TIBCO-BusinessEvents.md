@@ -20,7 +20,7 @@ Usage: build_image.sh
 
  [-i/--image-type]    :    Type of the image to build ("app"|"rms"|"teagent"|"s2ibuilder"|"base") [required]
 
- [-a/--app-location]  :    Path to BE application where cdd, ear & optional supporting jars are present
+ [-a/--app-location]  :    Path to BE application directory with cdd, ear & optional JARs/license file
                            Note: Required if --image-type is "app"
                                  Optional if --image-type is "rms"
                                  Ignored  if --image-type is "teagent","s2ibuilder" or "base"
