@@ -2,23 +2,17 @@ TIBCO BusinessEvents provides `build_image` script file to build a Container ima
 
 **Note:** When building the Red Hat Enterprise Linux based Container image, update the dockerfile \(`Dockerfile.rhel`\) with your subscribed Red Hat Container image before running the build script. In the Dockerfile, replace the `<RHEL_IMAGE>` placeholder with the Red Hat Enterprise Linux Container image name.
 
-You can build the Container image by two methods: 
+You can build the Container image by three methods: 
 
-1) Building Application image using BE cloud tools + downloaded software installers/installed BE product + Application artifacts
+1. **Build the application image directly** using installers or an existing BE installation.
+2. **Build from a base image**, which is itself created via installers or installation.
+3. **Use Source-to‑Image (S2I)** tooling to assemble builder and application images.
 
-2) Building Base image Using BE cloud tools + downloaded software installers/installed BE product + Application artifacts
-
-3) Building S2I assemble image Using BE cloud tools + downloaded software installers/installed BE product + Source-to-Image (S2I) toolkit + Application artifacts
-
-### Prerequisites
+#### Prerequisites
 - Check the complete information provided in [Building TIBCO BusinessEvents](Building-TIBCO-BusinessEvents).
+- Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker documentation User Manual on how to share resources.
 
-Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker documentation User Manual on how to share resources.
-
-
-### Procedure
-
-#### Method One - Building BE Application image
+### Method One - Build the application image
 
 **Marshall application artifacts ready for build**
 
@@ -85,7 +79,7 @@ Share `BE_HOME/cloud/docker/tests` folder with the Docker Daemon. See Docker doc
     -t fdapp
     ```
 
-#### Method Two - Building BE Application image from Base image
+### Method Two - Build from a base image
 
 First prepare Base image. Go to the `BE_HOME/cloud/docker` folder and run the `build_image` script.
 
@@ -181,7 +175,7 @@ First prepare Base image. Go to the `BE_HOME/cloud/docker` folder and run the `b
     ```
     **Note:** `buildah` supported only in linux
 
-#### Method Three - Building using Source-to-Image (S2I) toolkit
+### Method Three - Build using Source-to‑Image (S2I)
 
 This method is applicable only with `docker` build tool.
 
