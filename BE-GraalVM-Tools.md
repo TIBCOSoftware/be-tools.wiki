@@ -45,7 +45,11 @@ Run this step for all processing units and thoroughly test the application to co
 
 #### Example
 ```sh
-./be_graal.sh -m -s ~/tibco640/be/6.4 -a ~/tibco640/be/6.4/examples/standard/FraudDetection/cddear -u default -e ~/extjars
+./be_graal.sh -m \ 
+-s ~/tibco640/be/6.4 \ 
+-a ~/tibco640/be/6.4/examples/standard/FraudDetection/cddear \ 
+-u default \ 
+-e ~/extjars
 ```
 
 ### Clean meta-data
@@ -61,7 +65,8 @@ Run this step to remove Graal metadata.
 #### Example
 
 ```sh
-./be_graal.sh -c -a ~/tibco640/be/6.4/examples/standard/FraudDetection/cddear
+./be_graal.sh -c \ 
+-a ~/tibco640/be/6.4/examples/standard/FraudDetection/cddear
 
 ```
 
@@ -77,7 +82,10 @@ Create a native executable binary for your BE application as shown below. Note t
 ```
 #### Example
 ```sh
-./be_graal.sh -n -s ~/tibco640/be/6.4 -a ~/tibco640/be/6.4/examples/standard/FraudDetection/cddear -u default -e ~/extjars
+./be_graal.sh -n \ 
+-s ~/tibco640/be/6.4 \ 
+-a ~/tibco640/be/6.4/examples/standard/FraudDetection/cddear \ 
+-e ~/extjars
 ```
 
 ### Run the application
@@ -93,7 +101,11 @@ You can run the application as shown below.
 ```
 #### Example
 ```sh
-./be_graal.sh -r -s ~/tibco640/be/6.4 -a ~/tibco640/be/6.4/examples/standard/FraudDetection/cddear -u default -e ~/extjars
+./be_graal.sh -r \ 
+-s ~/tibco640/be/6.4 \ 
+-a ~/tibco640/be/6.4/examples/standard/FraudDetection/cddear \ 
+-u default \ 
+-e ~/extjars
 ```
 
 ### Docker image from native binary
@@ -109,5 +121,8 @@ You can create the docker image from native binary as shown below.
 
 #### Example
 ```sh
-./be_graal.sh -d -s ~/tibco640/be/6.4 -a ~/tibco640/be/6.4/examples/standard/FraudDetection/cddear -t be-graal-fd-image:6.4.0
+./be_graal.sh -d \ 
+-s ~/tibco640/be/6.4 \ 
+-a ~/tibco640/be/6.4/examples/standard/FraudDetection/cddear \ 
+-t be-graal-fd-image:6.4.0
 ```
