@@ -1,6 +1,6 @@
 # `Graal` Tools
 
-[GraalVM](https://www.graalvm.org) accelerates application performance while consuming fewer resources—improving application efficiency. It achieves this by compiling your Java application ahead of time into a native binary.
+[GraalVM](https://www.graalvm.org) accelerates Java application performance and efficiency by compiling them into fast, lightweight native binaries with instant startup, lower resource usage, and low latency.
 
 By using the scripts provided in the graal folder, you can generate native binary for your BE application.
 
@@ -108,9 +108,9 @@ You can run the application as shown below.
 -e ~/extjars
 ```
 
-### Docker image from native binary
+### Create Docker image
 
-You can create the docker image from native binary as shown below.
+You can create the Docker image from native binary as shown below.
 
 ```sh
 ./be_graal.sh -d \
