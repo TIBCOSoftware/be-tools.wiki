@@ -38,6 +38,10 @@ Ensure that you have the following infrastructure in place:
 
     **Note:** You do not need to unzip the installers.
 
+    **Note (BE 6.5.0 and above):** The RMS image needs only the TIBCO BusinessEvents installer. TIBCO ActiveSpaces and TIBCO FTL are not required for it. Building the RMS image downloads Maven from `archive.apache.org`, so the build machine needs internet access.
+
+    **Note (base images):** The Linux images are now based on Ubuntu 26.04 LTS (earlier: 20.04) and the Windows images on Windows Server Core `ltsc2022` (earlier: `ltsc2019`). A Windows container host must be compatible with `ltsc2022`.
+
     For more details, see the `Optional Software Requirements` section in *TIBCO BusinessEvents Installation Guide* at [TIBCO BusinessEvents Documentation](https://docs.tibco.com/products/tibco-businessevents-enterprise-edition) <br>
 
 

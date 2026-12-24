@@ -22,7 +22,7 @@ Usage: build_image.sh
 
  [-a/--app-location]  :    Path to BE application directory with cdd, ear & optional JARs/license file
                            Note: Required if --image-type is "app"
-                                 Optional if --image-type is "rms"
+                                 Optional if --image-type is "rms" (ignored for BE 6.5.0 and above)
                                  Ignored  if --image-type is "teagent","s2ibuilder" or "base"
 
  [-s/--source]        :    Path to BE_HOME or TIBCO installers (BusinessEvents, Activespaces or FTL) are present (default "../../")
@@ -49,6 +49,7 @@ Usage: build_image.sh
                            When CDD/EAR available, most of the modules are identified automatically.
                            Additional module names can be passed as comma separated string. Ex: "process,query,pattern,analytics"
                            Supported modules: analytics, as2, as4, cassandra, eclipse, ftl, http, ignite, influx, kafka, kinesis, liveview, mqtt, opentelemetry, pattern, process, pulsar, query, soap, sqlserver, store & streambase.
+                           Note: Ignored for the RMS image of BE 6.5.0 and above.
 
  [-h/--help]          :    Print the usage of script [optional]
 

@@ -58,6 +58,26 @@ TIBCO BusinessEvents provides `build_image` script file to build the RMS Contain
   -b buildah
   ```
 
+### BE 6.5.0 and above
+
+From BE 6.5.0, RMS is a Quarkus application and the RMS image is built with its own Dockerfile (`dockerfiles/Dockerfile-rms-quarkus`, or `Dockerfile-rms-quarkus.win` on Windows), which `build_image` selects automatically. Note the following differences from earlier versions:
+
+-   The image can be built **only from the TIBCO installers**. Building from an existing installation (BE_HOME) is not supported and fails with an error.
+-   `-a/--app-location` is ignored (with a warning). RMS 6.5.0 does not use `RMS.cdd` and `RMS.ear`.
+-   `--optimize` is ignored (with a warning). Container image size optimization is not supported for the RMS image.
+-   TIBCO ActiveSpaces and TIBCO FTL are **not required** for the RMS image.
+-   RMS builds EARs with Maven, so Maven is installed into the image during the build. The build machine needs internet access to download it from `archive.apache.org`.
+-   On Windows, `build_image.bat` builds the RMS image only from the Windows installers. To build the Linux RMS image, use `build_image.sh`.
+-   The image has no database or license. PostgreSQL and a license must be provided when you run it. See [Running TIBCO BusinessEvents RMS](Running-TIBCO-BusinessEvents-RMS#be-650-and-above-running-rms-and-webstudio).
+
+**Example (Linux installers)**
+
+```
+./build_image.sh -i rms \
+-s /home/user/tibco/installers \
+-t be-rms:6.5.0
+```
+
 **Next Topic:** [Running TIBCO BusinessEvents RMS](Running-TIBCO-BusinessEvents-RMS)
 
 **Parent Topic:** [Building TIBCO BusinessEvents](Building-TIBCO-BusinessEvents)

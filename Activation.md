@@ -19,3 +19,19 @@ For activation instructions, refer to the *TIBCO BusinessEvents Getting Started 
 
         Example:
         docker run -e tra.java.property.TIB_ACTIVATION=https://<license-service-url> <dockerimage>
+
+### RMS for BE 6.5.0 and above
+
+The RMS image of BE 6.5.0 and above (Quarkus based RMS) does not read tra properties. Set the **`TIB_ACTIVATION`** environment variable (without the `tra.java.property.` prefix) instead:
+
+-   **Local activation:** mount the folder that contains the license file and set `TIB_ACTIVATION` to the **folder** path, not to a single license file. Pointing it at a file is rejected with `NO_ENTITLEMENT`.
+
+        Example:
+        docker run -v <license-folder>:/licenses:ro -e TIB_ACTIVATION=/licenses <rms-image>
+
+-   **TIBCO Activation Service:** set `TIB_ACTIVATION` to the Activation Service URL.
+
+        Example:
+        docker run -e TIB_ACTIVATION=https://<license-service-url> <rms-image>
+
+For the complete steps, see [Running TIBCO BusinessEvents RMS](Running-TIBCO-BusinessEvents-RMS#be-650-and-above-running-rms-and-webstudio).
